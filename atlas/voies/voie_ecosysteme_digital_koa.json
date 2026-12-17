@@ -1,0 +1,3271 @@
+{
+  "schema_version": "UCC-ATLAS-1.0",
+  "voie_id": "voie_ecosysteme_digital_koa",
+  "code": "KOA",
+  "nom": "Voie de la Théologie, de l’Écriture et de la Tradition",
+  "domaine_operatoire": "Théologie et tradition documentaire",
+  "niveau_vise": "Puissance opératoire",
+  "titre_symbolique": "Lecteur des sources et de la Tradition",
+  "parchemin": "Parchemin UCC — Théologie, Écriture et Tradition",
+  "definition_courte": "Parcourir les grands ensembles théologiques du corpus catholique à partir des Écritures, de la Tradition, des doctrines, de leur réception et de leurs sources.",
+  "angle_fondamental": "Relier chaque affirmation à sa provenance, son statut épistémique, son histoire et ses éventuelles controverses.",
+  "competence_centrale": "Lire et comparer les sources théologiques, reconstruire les positions et documenter leur niveau de certitude et leur réception.",
+  "seuils_progression": [
+    {
+      "seuil_id": "orientation",
+      "nom": "Orientation",
+      "fonction": "Acquérir le vocabulaire, les repères et les distinctions fondamentales de la voie."
+    },
+    {
+      "seuil_id": "lecture_sources",
+      "nom": "Lecture des sources",
+      "fonction": "Relier concepts, positions et arguments à leur provenance et à leur contexte."
+    },
+    {
+      "seuil_id": "synthese_application",
+      "nom": "Synthèse et application",
+      "fonction": "Construire une synthèse argumentée ou un artefact documenté mobilisant plusieurs parties du corpus."
+    }
+  ],
+  "cours_conceptuels": [
+    {
+      "cours_id": "KOA101",
+      "ordre": 1,
+      "nom": "Lire l’Écriture : texte, canon et interprétation",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_lecture_de_lecriture",
+        "nom": "Lecture de l’Écriture",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier lecture de l’écriture à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier lecture de l’écriture aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_hermeneutique",
+          "nom": "Hermeneutique",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_tradition_et_raison",
+          "nom": "Tradition et raison",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "carte_argumentaire",
+        "nom": "Dossier — Lire l’Écriture : texte, canon et interprétation",
+        "description": "Produire un travail sourcé sur « Lire l’Écriture : texte, canon et interprétation » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:ecriture",
+            "urn:theophile:theme:hermeneutique",
+            "urn:theophile:theme:tradition_et_raison",
+            "urn:theophile:theme:reception"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA101"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-101",
+      "legacy_course_id": "KOA101",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:ecriture",
+            "label": "ecriture",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:hermeneutique",
+            "label": "hermeneutique",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:tradition_et_raison",
+            "label": "tradition_et_raison",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B002",
+            "E005",
+            "E006",
+            "H110",
+            "H111",
+            "H112",
+            "H113",
+            "H215",
+            "H216",
+            "S002",
+            "V003",
+            "V004"
+          ],
+          "source_ids": [
+            "aug_doctrine",
+            "dv",
+            "francis_testament",
+            "macintyre",
+            "mt5",
+            "teilhard_warning"
+          ],
+          "argument_refs": [
+            {
+              "id": "G001",
+              "title": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            },
+            {
+              "id": "G002",
+              "title": "Qu’est-ce qu’une affirmation vraie ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q13",
+              "question": "Chaque chrétien doit-il vendre tous ses biens ?",
+              "matched_themes": [
+                "ecriture"
+              ]
+            },
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "ecriture"
+              ]
+            },
+            {
+              "id": "Q19",
+              "question": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            },
+            {
+              "id": "Q20",
+              "question": "Qu’est-ce qu’une affirmation vraie ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 62,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 6,
+          "argument_count": 2,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Lire l’Écriture : texte, canon et interprétation » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer ecriture dans le contexte du cours.",
+          "Analyser des sources et positions reliant ecriture à hermeneutique, tradition et raison.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Lire l’Écriture : texte, canon et interprétation."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:ecriture",
+          "urn:theophile:theme:hermeneutique",
+          "urn:theophile:theme:tradition_et_raison",
+          "urn:theophile:theme:reception"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q09",
+            "Q13",
+            "Q15",
+            "Q19",
+            "Q20"
+          ],
+          "argument_ids": [
+            "G001",
+            "G002"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA102",
+      "ordre": 2,
+      "nom": "Révélation, Tradition et développement doctrinal",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_tradition_et_doctrine",
+        "nom": "Tradition et doctrine",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier tradition et doctrine à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier tradition et doctrine aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_histoire_des_doctrines",
+          "nom": "Histoire des doctrines",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_tradition_et_raison",
+          "nom": "Tradition et raison",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_developpement",
+          "nom": "Developpement",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_sources",
+        "nom": "Dossier — Révélation, Tradition et développement doctrinal",
+        "description": "Produire un travail sourcé sur « Révélation, Tradition et développement doctrinal » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:dogme",
+            "urn:theophile:theme:histoire_des_doctrines",
+            "urn:theophile:theme:tradition_et_raison",
+            "urn:theophile:theme:developpement"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA102"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-102",
+      "legacy_course_id": "KOA102",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:dogme",
+            "label": "dogme",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:histoire_des_doctrines",
+            "label": "histoire_des_doctrines",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:tradition_et_raison",
+            "label": "tradition_et_raison",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:developpement",
+            "label": "developpement",
+            "role": "context",
+            "assertion_count": 9
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "D001",
+            "D002",
+            "D010",
+            "D011",
+            "D013",
+            "H215",
+            "H216",
+            "H236",
+            "H237",
+            "H238",
+            "H239",
+            "H254",
+            "H255",
+            "H256",
+            "H257",
+            "H258",
+            "N004",
+            "N005",
+            "V001"
+          ],
+          "source_ids": [
+            "ccc_dogma",
+            "cdf1998",
+            "cti1989",
+            "dv",
+            "galileo1992",
+            "galileo_sentence",
+            "macintyre",
+            "newman_development",
+            "pp"
+          ],
+          "argument_refs": [
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "developpement",
+                "dogme"
+              ]
+            },
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "developpement"
+              ]
+            },
+            {
+              "id": "G031",
+              "title": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "developpement"
+              ]
+            },
+            {
+              "id": "G033",
+              "title": "Que révèle réellement le conflit sur l’héliocentrisme ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "developpement"
+              ]
+            },
+            {
+              "id": "G039",
+              "title": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "developpement",
+                "dogme"
+              ]
+            },
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "dogme"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "developpement"
+              ]
+            },
+            {
+              "id": "Q49",
+              "question": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "developpement"
+              ]
+            },
+            {
+              "id": "Q51",
+              "question": "Que révèle réellement le conflit sur l’héliocentrisme ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "developpement"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 84,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 19,
+          "source_count": 9,
+          "argument_count": 6,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Révélation, Tradition et développement doctrinal » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer dogme dans le contexte du cours.",
+          "Analyser des sources et positions reliant dogme à histoire des doctrines, tradition et raison.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Révélation, Tradition et développement doctrinal."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:dogme",
+          "urn:theophile:theme:histoire_des_doctrines",
+          "urn:theophile:theme:tradition_et_raison",
+          "urn:theophile:theme:developpement"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q52",
+            "Q01",
+            "Q40",
+            "Q49",
+            "Q51",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G034",
+            "G022",
+            "G031",
+            "G033",
+            "G038",
+            "G039"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA103",
+      "ordre": 3,
+      "nom": "Trinité et langage sur Dieu",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_trinite",
+        "nom": "Trinité",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier trinité à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier trinité aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_theologie_naturelle",
+          "nom": "Theologie naturelle",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_langage",
+          "nom": "Langage",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_mystere_et_presence",
+          "nom": "Mystere et presence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "commentaire_critique",
+        "nom": "Dossier — Trinité et langage sur Dieu",
+        "description": "Produire un travail sourcé sur « Trinité et langage sur Dieu » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:trinite",
+            "urn:theophile:theme:theologie_naturelle",
+            "urn:theophile:theme:langage",
+            "urn:theophile:theme:mystere_et_presence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA103"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-103",
+      "legacy_course_id": "KOA103",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:trinite",
+            "label": "trinite",
+            "role": "core",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:theologie_naturelle",
+            "label": "theologie_naturelle",
+            "role": "context",
+            "assertion_count": 14
+          },
+          {
+            "theme_ref": "urn:theophile:theme:langage",
+            "label": "langage",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:mystere_et_presence",
+            "label": "mystere_et_presence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "D003",
+            "H001",
+            "H002",
+            "H003",
+            "H004",
+            "H005",
+            "H006",
+            "H013",
+            "H014",
+            "H015",
+            "H131",
+            "H132",
+            "H133",
+            "H134",
+            "H147",
+            "H148",
+            "H149",
+            "H150",
+            "H208",
+            "H209",
+            "H210"
+          ],
+          "source_ids": [
+            "anselm",
+            "ccc_trinity",
+            "marcel10",
+            "scotus",
+            "st1002",
+            "st1013"
+          ],
+          "argument_refs": [
+            {
+              "id": "G007",
+              "title": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "langage",
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "G001",
+              "title": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "G005",
+              "title": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "G006",
+              "title": "Pourquoi existe-t-il quelque chose plutôt que rien ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "mystere_et_presence"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q25",
+              "question": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "langage",
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "Q17",
+              "question": "Que dit Duns Scot sur l’Immaculée Conception ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "Q18",
+              "question": "Que signifie high pour une affirmation religieuse ici ?",
+              "matched_themes": [
+                "trinite"
+              ]
+            },
+            {
+              "id": "Q19",
+              "question": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "Q23",
+              "question": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            },
+            {
+              "id": "Q24",
+              "question": "Pourquoi existe-t-il quelque chose plutôt que rien ?",
+              "matched_themes": [
+                "theologie_naturelle"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 82,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 21,
+          "source_count": 6,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Trinité et langage sur Dieu » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer trinite dans le contexte du cours.",
+          "Analyser des sources et positions reliant trinite à theologie naturelle, langage.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Trinité et langage sur Dieu."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:trinite",
+          "urn:theophile:theme:theologie_naturelle",
+          "urn:theophile:theme:langage",
+          "urn:theophile:theme:mystere_et_presence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q25",
+            "Q17",
+            "Q18",
+            "Q19",
+            "Q23",
+            "Q24"
+          ],
+          "argument_ids": [
+            "G007",
+            "G001",
+            "G005",
+            "G006",
+            "G032"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA104",
+      "ordre": 4,
+      "nom": "Christologie : personne, incarnation et salut",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_christologie",
+        "nom": "Christologie",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier christologie à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier christologie aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_salut",
+          "nom": "Salut",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_grace",
+          "nom": "Grace",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_personnalisme",
+          "nom": "Personnalisme",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "comparaison_positions",
+        "nom": "Dossier — Christologie : personne, incarnation et salut",
+        "description": "Produire un travail sourcé sur « Christologie : personne, incarnation et salut » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:christologie",
+            "urn:theophile:theme:salut",
+            "urn:theophile:theme:grace",
+            "urn:theophile:theme:personnalisme"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA104"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-104",
+      "legacy_course_id": "KOA104",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:christologie",
+            "label": "christologie",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:salut",
+            "label": "salut",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:grace",
+            "label": "grace",
+            "role": "context",
+            "assertion_count": 10
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personnalisme",
+            "label": "personnalisme",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A002",
+            "A003",
+            "A007",
+            "B004",
+            "B007",
+            "B013",
+            "B014",
+            "B017",
+            "B018",
+            "B019",
+            "B022",
+            "B025",
+            "B029",
+            "B030",
+            "D004",
+            "D008",
+            "D009",
+            "H265",
+            "H266",
+            "H267",
+            "H268",
+            "V005"
+          ],
+          "source_ids": [
+            "1co15",
+            "aug_grace",
+            "ccc_christ",
+            "ga5",
+            "jc2",
+            "jn1",
+            "lg",
+            "limbo",
+            "mc10",
+            "mounier",
+            "mt25",
+            "rm3",
+            "rm8"
+          ],
+          "argument_refs": [
+            {
+              "id": "G011",
+              "title": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "christologie"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q03",
+              "question": "Les limbes étaient-ils un dogme ensuite aboli ?",
+              "matched_themes": [
+                "salut"
+              ]
+            },
+            {
+              "id": "Q06",
+              "question": "Paul et Jacques se contredisent-ils sur les œuvres ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "Q07",
+              "question": "Augustin nie-t-il toute liberté humaine ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "Q29",
+              "question": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "christologie"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 83,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 22,
+          "source_count": 13,
+          "argument_count": 3,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Christologie : personne, incarnation et salut » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer christologie dans le contexte du cours.",
+          "Analyser des sources et positions reliant christologie à salut, grace.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Christologie : personne, incarnation et salut."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:christologie",
+          "urn:theophile:theme:salut",
+          "urn:theophile:theme:grace",
+          "urn:theophile:theme:personnalisme"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q03",
+            "Q06",
+            "Q07",
+            "Q29",
+            "Q42",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G011",
+            "G024",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA105",
+      "ordre": 5,
+      "nom": "Grâce, salut et résurrection",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_salut_et_esperance",
+        "nom": "Salut et espérance",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier salut et espérance à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier salut et espérance aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_salut",
+          "nom": "Salut",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_resurrection",
+          "nom": "Resurrection",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_esperance",
+          "nom": "Esperance",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "fiche_distinctions",
+        "nom": "Dossier — Grâce, salut et résurrection",
+        "description": "Produire un travail sourcé sur « Grâce, salut et résurrection » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:grace",
+            "urn:theophile:theme:salut",
+            "urn:theophile:theme:resurrection",
+            "urn:theophile:theme:esperance"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA105"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-105",
+      "legacy_course_id": "KOA105",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:grace",
+            "label": "grace",
+            "role": "core",
+            "assertion_count": 10
+          },
+          {
+            "theme_ref": "urn:theophile:theme:salut",
+            "label": "salut",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:resurrection",
+            "label": "resurrection",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:esperance",
+            "label": "esperance",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A002",
+            "A003",
+            "A007",
+            "B004",
+            "B005",
+            "B007",
+            "B017",
+            "B018",
+            "B019",
+            "B021",
+            "B022",
+            "B026",
+            "B027",
+            "B029",
+            "B030",
+            "B031",
+            "B033",
+            "B034",
+            "B035",
+            "B036",
+            "D008",
+            "D009",
+            "P005",
+            "V005"
+          ],
+          "source_ids": [
+            "1co15",
+            "aug_grace",
+            "ga5",
+            "jc2",
+            "jn20",
+            "lc24",
+            "lg",
+            "limbo",
+            "mc10",
+            "mc16",
+            "mt25",
+            "mt28",
+            "rm3",
+            "rm8",
+            "ss"
+          ],
+          "argument_refs": [
+            {
+              "id": "G011",
+              "title": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "esperance"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q03",
+              "question": "Les limbes étaient-ils un dogme ensuite aboli ?",
+              "matched_themes": [
+                "salut"
+              ]
+            },
+            {
+              "id": "Q06",
+              "question": "Paul et Jacques se contredisent-ils sur les œuvres ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "Q07",
+              "question": "Augustin nie-t-il toute liberté humaine ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "resurrection"
+              ]
+            },
+            {
+              "id": "Q29",
+              "question": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "grace"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "esperance"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 84,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 24,
+          "source_count": 15,
+          "argument_count": 2,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Grâce, salut et résurrection » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer grace dans le contexte du cours.",
+          "Analyser des sources et positions reliant grace à salut, resurrection.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Grâce, salut et résurrection."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:grace",
+          "urn:theophile:theme:salut",
+          "urn:theophile:theme:resurrection",
+          "urn:theophile:theme:esperance"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q03",
+            "Q06",
+            "Q07",
+            "Q15",
+            "Q29",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G011",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA106",
+      "ordre": 6,
+      "nom": "Eucharistie, liturgie et présence",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_eucharistie_et_liturgie",
+        "nom": "Eucharistie et liturgie",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier eucharistie et liturgie à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier eucharistie et liturgie aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_culture_et_liturgie",
+          "nom": "Culture et liturgie",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_mystere_et_presence",
+          "nom": "Mystere et presence",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_foi",
+          "nom": "Foi",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "etude_controverse",
+        "nom": "Dossier — Eucharistie, liturgie et présence",
+        "description": "Produire un travail sourcé sur « Eucharistie, liturgie et présence » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:eucharistie",
+            "urn:theophile:theme:culture_et_liturgie",
+            "urn:theophile:theme:mystere_et_presence",
+            "urn:theophile:theme:foi"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA106"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-106",
+      "legacy_course_id": "KOA106",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:eucharistie",
+            "label": "eucharistie",
+            "role": "core",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:culture_et_liturgie",
+            "label": "culture_et_liturgie",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:mystere_et_presence",
+            "label": "mystere_et_presence",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:foi",
+            "label": "foi",
+            "role": "context",
+            "assertion_count": 1
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B037",
+            "D014",
+            "H208",
+            "H209",
+            "H210",
+            "H217",
+            "H218",
+            "H219",
+            "H220"
+          ],
+          "source_ids": [
+            "cdf1998",
+            "guardini",
+            "jn20",
+            "marcel10"
+          ],
+          "argument_refs": [
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "culture_et_liturgie"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "mystere_et_presence"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "foi"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "culture_et_liturgie"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "mystere_et_presence"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "partial",
+        "coverage_score": 50,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 9,
+          "source_count": 4,
+          "argument_count": 2,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Eucharistie, liturgie et présence » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer eucharistie dans le contexte du cours.",
+          "Analyser des sources et positions reliant eucharistie à culture et liturgie, mystere et presence.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Eucharistie, liturgie et présence."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:eucharistie",
+          "urn:theophile:theme:culture_et_liturgie",
+          "urn:theophile:theme:mystere_et_presence",
+          "urn:theophile:theme:foi"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q15",
+            "Q48",
+            "Q50"
+          ],
+          "argument_ids": [
+            "G030",
+            "G032"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA107",
+      "ordre": 7,
+      "nom": "Marie et mariologie",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_mariologie",
+        "nom": "Mariologie",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier mariologie à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier mariologie aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_foi",
+          "nom": "Foi",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_esperance",
+          "nom": "Esperance",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_historique",
+        "nom": "Dossier — Marie et mariologie",
+        "description": "Produire un travail sourcé sur « Marie et mariologie » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:mariologie",
+            "urn:theophile:theme:reception",
+            "urn:theophile:theme:foi",
+            "urn:theophile:theme:esperance"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA107"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-107",
+      "legacy_course_id": "KOA107",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:mariologie",
+            "label": "mariologie",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:foi",
+            "label": "foi",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:esperance",
+            "label": "esperance",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B005",
+            "B021",
+            "B026",
+            "B027",
+            "B037",
+            "D005",
+            "D006",
+            "D007",
+            "E005",
+            "E006",
+            "P005",
+            "T005"
+          ],
+          "source_ids": [
+            "1co15",
+            "assumption1997",
+            "ccc_mary",
+            "jn20",
+            "md",
+            "mt25",
+            "rm8",
+            "ss",
+            "teilhard_warning",
+            "th_mary"
+          ],
+          "argument_refs": [
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "mariologie"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "esperance"
+              ]
+            },
+            {
+              "id": "G039",
+              "title": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "mariologie"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q02",
+              "question": "Thomas d’Aquin enseignait-il déjà l’Immaculée Conception telle que définie en 1854 ?",
+              "matched_themes": [
+                "mariologie"
+              ]
+            },
+            {
+              "id": "Q04",
+              "question": "L’Assomption définit-elle que Marie est morte ?",
+              "matched_themes": [
+                "mariologie"
+              ]
+            },
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "foi"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "mariologie"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "esperance"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 67,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 10,
+          "argument_count": 3,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Marie et mariologie » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer mariologie dans le contexte du cours.",
+          "Analyser des sources et positions reliant mariologie à reception, foi.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Marie et mariologie."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:mariologie",
+          "urn:theophile:theme:reception",
+          "urn:theophile:theme:foi",
+          "urn:theophile:theme:esperance"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q02",
+            "Q04",
+            "Q09",
+            "Q15",
+            "Q52",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G034",
+            "G038",
+            "G039"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA108",
+      "ordre": 8,
+      "nom": "Autorité, doctrine et réception",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_autorite_doctrinale",
+        "nom": "Autorité doctrinale",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier autorité doctrinale à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier autorité doctrinale aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_dogme",
+          "nom": "Dogme",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_histoire_des_doctrines",
+          "nom": "Histoire des doctrines",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_doctrinale",
+        "nom": "Dossier — Autorité, doctrine et réception",
+        "description": "Produire un travail sourcé sur « Autorité, doctrine et réception » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:autorite",
+            "urn:theophile:theme:dogme",
+            "urn:theophile:theme:reception",
+            "urn:theophile:theme:histoire_des_doctrines"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA108"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-108",
+      "legacy_course_id": "KOA108",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:autorite",
+            "label": "autorite",
+            "role": "core",
+            "assertion_count": 8
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dogme",
+            "label": "dogme",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:histoire_des_doctrines",
+            "label": "histoire_des_doctrines",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B008",
+            "B015",
+            "D001",
+            "D010",
+            "D011",
+            "D012",
+            "E005",
+            "E006",
+            "H254",
+            "H255",
+            "H256",
+            "H257",
+            "H258",
+            "N002",
+            "S004",
+            "V002",
+            "V006",
+            "V007"
+          ],
+          "source_ids": [
+            "ccc_dogma",
+            "cdf1998",
+            "dv",
+            "francis_testament",
+            "galileo1992",
+            "galileo_sentence",
+            "jn13",
+            "lg",
+            "mc10",
+            "newman_conscience",
+            "teilhard_warning"
+          ],
+          "argument_refs": [
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite",
+                "dogme"
+              ]
+            },
+            {
+              "id": "G033",
+              "title": "Que révèle réellement le conflit sur l’héliocentrisme ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            },
+            {
+              "id": "G039",
+              "title": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "autorite",
+                "dogme"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite",
+                "dogme"
+              ]
+            },
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q51",
+              "question": "Que révèle réellement le conflit sur l’héliocentrisme ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            },
+            {
+              "id": "Q57",
+              "question": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 76,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 18,
+          "source_count": 11,
+          "argument_count": 3,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Autorité, doctrine et réception » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer autorite dans le contexte du cours.",
+          "Analyser des sources et positions reliant autorite à dogme, reception.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Autorité, doctrine et réception."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:autorite",
+          "urn:theophile:theme:dogme",
+          "urn:theophile:theme:reception",
+          "urn:theophile:theme:histoire_des_doctrines"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q01",
+            "Q52",
+            "Q09",
+            "Q51",
+            "Q57"
+          ],
+          "argument_ids": [
+            "G034",
+            "G033",
+            "G039"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA109",
+      "ordre": 9,
+      "nom": "Mystique, contemplation et vie intérieure",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_vie_contemplative",
+        "nom": "Vie contemplative",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier vie contemplative à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier vie contemplative aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_contemplation",
+          "nom": "Contemplation",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_interiorite",
+          "nom": "Interiorite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_mystere_et_presence",
+          "nom": "Mystere et presence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "seminaire_sources",
+        "nom": "Dossier — Mystique, contemplation et vie intérieure",
+        "description": "Produire un travail sourcé sur « Mystique, contemplation et vie intérieure » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:mystique",
+            "urn:theophile:theme:contemplation",
+            "urn:theophile:theme:interiorite",
+            "urn:theophile:theme:mystere_et_presence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA109"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-109",
+      "legacy_course_id": "KOA109",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:mystique",
+            "label": "mystique",
+            "role": "core",
+            "assertion_count": 10
+          },
+          {
+            "theme_ref": "urn:theophile:theme:contemplation",
+            "label": "contemplation",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:interiorite",
+            "label": "interiorite",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:mystere_et_presence",
+            "label": "mystere_et_presence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B010",
+            "B024",
+            "H100",
+            "H101",
+            "H102",
+            "H103",
+            "H143",
+            "H144",
+            "H145",
+            "H146",
+            "H208",
+            "H209",
+            "H210",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S011",
+            "S012",
+            "V008"
+          ],
+          "source_ids": [
+            "aug_conf10",
+            "bonaventure_full",
+            "clare3",
+            "clare4",
+            "ga5",
+            "john_cross",
+            "lc10",
+            "lg",
+            "marcel10",
+            "teresa"
+          ],
+          "argument_refs": [
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "contemplation",
+                "mystere_et_presence",
+                "mystique"
+              ]
+            },
+            {
+              "id": "G013",
+              "title": "Pourquoi sommes-nous parfois opaques à nous-mêmes ?",
+              "matched_themes": [
+                "interiorite"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "mystique"
+              ]
+            },
+            {
+              "id": "G037",
+              "title": "La nature vaut-elle seulement par son utilité pour nous ?",
+              "matched_themes": [
+                "contemplation"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "contemplation",
+                "mystere_et_presence",
+                "mystique"
+              ]
+            },
+            {
+              "id": "Q11",
+              "question": "La contemplation dispense-t-elle d’agir ?",
+              "matched_themes": [
+                "mystique"
+              ]
+            },
+            {
+              "id": "Q12",
+              "question": "Tout assèchement intérieur est-il une nuit mystique ?",
+              "matched_themes": [
+                "mystique"
+              ]
+            },
+            {
+              "id": "Q31",
+              "question": "Pourquoi sommes-nous parfois opaques à nous-mêmes ?",
+              "matched_themes": [
+                "interiorite"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "mystique"
+              ]
+            },
+            {
+              "id": "Q55",
+              "question": "La nature vaut-elle seulement par son utilité pour nous ?",
+              "matched_themes": [
+                "contemplation"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 82,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 21,
+          "source_count": 10,
+          "argument_count": 4,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Mystique, contemplation et vie intérieure » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer mystique dans le contexte du cours.",
+          "Analyser des sources et positions reliant mystique à contemplation, interiorite.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Mystique, contemplation et vie intérieure."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:mystique",
+          "urn:theophile:theme:contemplation",
+          "urn:theophile:theme:interiorite",
+          "urn:theophile:theme:mystere_et_presence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q50",
+            "Q11",
+            "Q12",
+            "Q31",
+            "Q53",
+            "Q55"
+          ],
+          "argument_ids": [
+            "G032",
+            "G013",
+            "G035",
+            "G037"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "KOA110",
+      "ordre": 10,
+      "nom": "Projet : dossier théologique sourcé",
+      "concept_maitre": {
+        "concept_id": "ucc_koa_dossier_theologique",
+        "nom": "Dossier théologique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier dossier théologique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier dossier théologique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "koa_raison_et_foi",
+          "nom": "Raison et foi",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_critique_des_preuves",
+          "nom": "Critique des preuves",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "koa_certitude",
+          "nom": "Certitude",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_kristal",
+        "nom": "Dossier — Projet : dossier théologique sourcé",
+        "description": "Produire un travail sourcé sur « Projet : dossier théologique sourcé » adapté au domaine KonnectED, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:foi",
+            "urn:theophile:theme:raison_et_foi",
+            "urn:theophile:theme:critique_des_preuves",
+            "urn:theophile:theme:certitude"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KonnectED",
+          "related": [
+            "Kreative",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "KOA110"
+        }
+      ],
+      "ucc_course_id": "UCC-THE-110",
+      "legacy_course_id": "KOA110",
+      "domain_id": "konnected",
+      "primary_surface": "KonnectED",
+      "related_surfaces": [
+        "Kreative",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:foi",
+            "label": "foi",
+            "role": "core",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:raison_et_foi",
+            "label": "raison_et_foi",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:critique_des_preuves",
+            "label": "critique_des_preuves",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:certitude",
+            "label": "certitude",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B037",
+            "H114",
+            "H115",
+            "H116",
+            "H135",
+            "H136",
+            "H137",
+            "H175",
+            "H176",
+            "H177",
+            "H178",
+            "H179",
+            "H269",
+            "H270"
+          ],
+          "source_ids": [
+            "anselm_reply",
+            "gaunilo",
+            "jn20",
+            "justin2",
+            "newman_assent",
+            "newman_inference"
+          ],
+          "argument_refs": [
+            {
+              "id": "G001",
+              "title": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "raison_et_foi"
+              ]
+            },
+            {
+              "id": "G002",
+              "title": "Qu’est-ce qu’une affirmation vraie ?",
+              "matched_themes": [
+                "certitude"
+              ]
+            },
+            {
+              "id": "G004",
+              "title": "Comment croire raisonnablement sans preuve formelle complète ?",
+              "matched_themes": [
+                "certitude"
+              ]
+            },
+            {
+              "id": "G005",
+              "title": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "critique_des_preuves"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "certitude"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "foi"
+              ]
+            },
+            {
+              "id": "Q19",
+              "question": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "raison_et_foi"
+              ]
+            },
+            {
+              "id": "Q20",
+              "question": "Qu’est-ce qu’une affirmation vraie ?",
+              "matched_themes": [
+                "certitude"
+              ]
+            },
+            {
+              "id": "Q22",
+              "question": "Comment croire raisonnablement sans preuve formelle complète ?",
+              "matched_themes": [
+                "certitude"
+              ]
+            },
+            {
+              "id": "Q23",
+              "question": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "critique_des_preuves"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "certitude"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 72,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 14,
+          "source_count": 6,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Projet : dossier théologique sourcé » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer foi dans le contexte du cours.",
+          "Analyser des sources et positions reliant foi à raison et foi, critique des preuves.",
+          "Produire un travail propre à la voie « Voie de la Théologie, de l’Écriture et de la Tradition » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Projet : dossier théologique sourcé."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:foi",
+          "urn:theophile:theme:raison_et_foi",
+          "urn:theophile:theme:critique_des_preuves",
+          "urn:theophile:theme:certitude"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction conceptuelle",
+          "analyse de source",
+          "reconstruction et critique d’argument"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q15",
+            "Q19",
+            "Q20",
+            "Q22",
+            "Q23",
+            "Q36"
+          ],
+          "argument_ids": [
+            "G001",
+            "G002",
+            "G004",
+            "G005",
+            "G018"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    }
+  ],
+  "projet_final": {
+    "type": "projet_integrateur_ucc",
+    "nom": "Projet : dossier théologique sourcé",
+    "description": "Projet intégrateur de la voie « Théologie, Écriture et Tradition » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à KonnectED.",
+    "livrables": [
+      "Carte des concepts Kristal mobilisés",
+      "Bibliographie ou corpus de sources",
+      "Dossier argumenté ou artefact principal",
+      "Note de provenance et limites",
+      "Réflexion sur les liens avec les autres voies UCC"
+    ]
+  },
+  "limites_ethiques": [
+    "Ne pas présenter une interprétation comme un fait établi sans source suffisante.",
+    "Distinguer explicitement doctrine, opinion, reconstruction, hypothèse et contexte historique lorsque la distinction est pertinente.",
+    "Respecter la dignité, la vie privée et les limites professionnelles des personnes et institutions étudiées.",
+    "Ne pas inférer l’appartenance religieuse d’une personne contemporaine sans source publique appropriée.",
+    "Conserver la provenance et les limites du corpus au lieu de transformer le Kristal en autorité automatique."
+  ],
+  "relations_intervoies": [
+    {
+      "voie_id": "voie_metaphysique",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans KonnectED."
+    },
+    {
+      "voie_id": "voie_ecologie",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans KonnectED."
+    }
+  ],
+  "tags": [
+    "ucc",
+    "univers-cite-catho",
+    "konnected",
+    "comprendre",
+    "theologie_et_tradition_documentaire",
+    "ucc-v1",
+    "the"
+  ],
+  "statut": "Voie UCC",
+  "ucc_voie_id": "ucc:voie:theologie-tradition",
+  "ucc_code": "THE",
+  "legacy_identity": {
+    "voie_id": "voie_ecosysteme_digital_koa",
+    "code": "KOA",
+    "category_idnumber": "UCKK-KOA",
+    "compatibility_status": "supported_alias"
+  },
+  "domain_id": "konnected",
+  "primary_surface": "KonnectED",
+  "related_surfaces": [
+    "Kreative",
+    "Ethikos"
+  ],
+  "universe": "ucc",
+  "kristal_contract": {
+    "corpus_id": "corpus-catholique-theophile-v0.2.1",
+    "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+    "artifact_status": "working",
+    "schema_version": "1.0",
+    "binding": "read_only_semantic_projection",
+    "authority_note": "Le Kristal fournit les références sémantiques et la provenance; UCC/UCKK demeure autorité pédagogique et Moodle demeure surface d’exécution."
+  },
+  "corpus_readiness": {
+    "method": "UCC-COVERAGE-1.0",
+    "average_score": 74.2,
+    "minimum_score": 50,
+    "maximum_score": 84,
+    "course_levels": {
+      "developed": 3,
+      "strong": 6,
+      "partial": 1
+    }
+  },
+  "version": "1.0.0"
+}

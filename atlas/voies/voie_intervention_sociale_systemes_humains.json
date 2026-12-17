@@ -1,0 +1,3111 @@
+{
+  "schema_version": "UCC-ATLAS-1.0",
+  "voie_id": "voie_intervention_sociale_systemes_humains",
+  "code": "IS",
+  "nom": "Voie de la Santé, du soin et de la dignité",
+  "domaine_operatoire": "Santé et œuvres cliniques",
+  "niveau_vise": "Puissance opératoire",
+  "titre_symbolique": "Serviteur de la dignité dans le soin",
+  "parchemin": "Parchemin UCC — Santé, soin et dignité",
+  "definition_courte": "Étudier le soin, la vulnérabilité, le corps, la dignité et les institutions cliniques catholiques comme réalités humaines et organisationnelles.",
+  "angle_fondamental": "Documenter les pratiques et institutions sans substituer le curriculum aux professions réglementées ni aux protocoles cliniques.",
+  "competence_centrale": "Relier concepts de dignité et de soin à des situations, institutions et sources documentées, avec limites professionnelles explicites.",
+  "seuils_progression": [
+    {
+      "seuil_id": "orientation",
+      "nom": "Orientation",
+      "fonction": "Acquérir le vocabulaire, les repères et les distinctions fondamentales de la voie."
+    },
+    {
+      "seuil_id": "lecture_sources",
+      "nom": "Lecture des sources",
+      "fonction": "Relier concepts, positions et arguments à leur provenance et à leur contexte."
+    },
+    {
+      "seuil_id": "synthese_application",
+      "nom": "Synthèse et application",
+      "fonction": "Construire une synthèse argumentée ou un artefact documenté mobilisant plusieurs parties du corpus."
+    }
+  ],
+  "cours_conceptuels": [
+    {
+      "cours_id": "IS101",
+      "ordre": 1,
+      "nom": "Dignité de la personne et relation de soin",
+      "concept_maitre": {
+        "concept_id": "ucc_is_dignite_dans_le_soin",
+        "nom": "Dignité dans le soin",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier dignité dans le soin à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier dignité dans le soin aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_vie_et_soin",
+          "nom": "Vie et soin",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_personnalisme",
+          "nom": "Personnalisme",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "etude_institution",
+        "nom": "Dossier — Dignité de la personne et relation de soin",
+        "description": "Produire un travail sourcé sur « Dignité de la personne et relation de soin » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:dignite",
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:personnalisme",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS101"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-101",
+      "legacy_course_id": "IS101",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personnalisme",
+            "label": "personnalisme",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H049",
+            "H050",
+            "H051",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H244",
+            "H245",
+            "H246",
+            "H247",
+            "H265",
+            "H266",
+            "H267",
+            "H268"
+          ],
+          "source_ids": [
+            "ev",
+            "mounier",
+            "nyssa",
+            "st2006"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            },
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            },
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 61,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 15,
+          "source_count": 4,
+          "argument_count": 3,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Dignité de la personne et relation de soin » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer dignite dans le contexte du cours.",
+          "Analyser des sources et positions reliant dignite à vie et soin, personnalisme.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Dignité de la personne et relation de soin."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:dignite",
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:personnalisme",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q37",
+            "Q42",
+            "Q46"
+          ],
+          "argument_ids": [
+            "G019",
+            "G024",
+            "G028"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS102",
+      "ordre": 2,
+      "nom": "Corps, vulnérabilité et souffrance",
+      "concept_maitre": {
+        "concept_id": "ucc_is_vulnerabilite_corporelle",
+        "nom": "Vulnérabilité corporelle",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier vulnérabilité corporelle à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier vulnérabilité corporelle aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_condition_humaine",
+          "nom": "Condition humaine",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_vie_et_soin",
+          "nom": "Vie et soin",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_misericorde",
+          "nom": "Misericorde",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "cartographie_service",
+        "nom": "Dossier — Corps, vulnérabilité et souffrance",
+        "description": "Produire un travail sourcé sur « Corps, vulnérabilité et souffrance » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:corps_vecu",
+            "urn:theophile:theme:condition_humaine",
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:misericorde"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS102"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-102",
+      "legacy_course_id": "IS102",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:corps_vecu",
+            "label": "corps_vecu",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:condition_humaine",
+            "label": "condition_humaine",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:misericorde",
+            "label": "misericorde",
+            "role": "context",
+            "assertion_count": 2
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B011",
+            "B012",
+            "H158",
+            "H159",
+            "H160",
+            "H161",
+            "H162",
+            "H202",
+            "H203",
+            "H204",
+            "H244",
+            "H245",
+            "H246",
+            "H247"
+          ],
+          "source_ids": [
+            "ev",
+            "lc15",
+            "marcel5",
+            "pascal"
+          ],
+          "argument_refs": [
+            {
+              "id": "G012",
+              "title": "Sommes-nous un esprit dans une machine corporelle ?",
+              "matched_themes": [
+                "corps_vecu"
+              ]
+            },
+            {
+              "id": "G015",
+              "title": "Une vie heureuse se mesure-t-elle à la réussite ?",
+              "matched_themes": [
+                "condition_humaine"
+              ]
+            },
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q30",
+              "question": "Sommes-nous un esprit dans une machine corporelle ?",
+              "matched_themes": [
+                "corps_vecu"
+              ]
+            },
+            {
+              "id": "Q33",
+              "question": "Une vie heureuse se mesure-t-elle à la réussite ?",
+              "matched_themes": [
+                "condition_humaine"
+              ]
+            },
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 59,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 14,
+          "source_count": 4,
+          "argument_count": 3,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Corps, vulnérabilité et souffrance » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer corps vecu dans le contexte du cours.",
+          "Analyser des sources et positions reliant corps vecu à condition humaine, vie et soin.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Corps, vulnérabilité et souffrance."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:corps_vecu",
+          "urn:theophile:theme:condition_humaine",
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:misericorde"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q30",
+            "Q33",
+            "Q46"
+          ],
+          "argument_ids": [
+            "G012",
+            "G015",
+            "G028"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS103",
+      "ordre": 3,
+      "nom": "Présence, empathie et accompagnement",
+      "concept_maitre": {
+        "concept_id": "ucc_is_relation_daccompagnement",
+        "nom": "Relation d’accompagnement",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier relation d’accompagnement à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier relation d’accompagnement aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_amour",
+          "nom": "Amour",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_misericorde",
+          "nom": "Misericorde",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_prudence",
+          "nom": "Prudence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "audit_pratique",
+        "nom": "Dossier — Présence, empathie et accompagnement",
+        "description": "Produire un travail sourcé sur « Présence, empathie et accompagnement » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:autrui_et_empathie",
+            "urn:theophile:theme:amour",
+            "urn:theophile:theme:misericorde",
+            "urn:theophile:theme:prudence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS103"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-103",
+      "legacy_course_id": "IS103",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:autrui_et_empathie",
+            "label": "autrui_et_empathie",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:amour",
+            "label": "amour",
+            "role": "context",
+            "assertion_count": 6
+          },
+          {
+            "theme_ref": "urn:theophile:theme:misericorde",
+            "label": "misericorde",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B003",
+            "B009",
+            "B011",
+            "B012",
+            "B016",
+            "H074",
+            "H075",
+            "H076",
+            "H198",
+            "H199",
+            "H200",
+            "H201",
+            "P001",
+            "P002",
+            "S010"
+          ],
+          "source_ids": [
+            "dce",
+            "jn13",
+            "lc10",
+            "lc15",
+            "mt5",
+            "st3047",
+            "stein",
+            "teresa"
+          ],
+          "argument_refs": [
+            {
+              "id": "G014",
+              "title": "Comment comprendre autrui sans parler à sa place ?",
+              "matched_themes": [
+                "autrui_et_empathie"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "G027",
+              "title": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "amour"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q11",
+              "question": "La contemplation dispense-t-elle d’agir ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "Q32",
+              "question": "Comment comprendre autrui sans parler à sa place ?",
+              "matched_themes": [
+                "autrui_et_empathie"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "Q45",
+              "question": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "amour"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 75,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 15,
+          "source_count": 8,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Présence, empathie et accompagnement » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer autrui et empathie dans le contexte du cours.",
+          "Analyser des sources et positions reliant autrui et empathie à amour, misericorde.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Présence, empathie et accompagnement."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:autrui_et_empathie",
+          "urn:theophile:theme:amour",
+          "urn:theophile:theme:misericorde",
+          "urn:theophile:theme:prudence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q11",
+            "Q32",
+            "Q36",
+            "Q45",
+            "Q50",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G014",
+            "G018",
+            "G027",
+            "G032",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS104",
+      "ordre": 4,
+      "nom": "Vie, violence et décisions difficiles",
+      "concept_maitre": {
+        "concept_id": "ucc_is_vie_et_responsabilite",
+        "nom": "Vie et responsabilité",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier vie et responsabilité à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier vie et responsabilité aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_vie_et_soin",
+          "nom": "Vie et soin",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_morale",
+          "nom": "Morale",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_prudence",
+          "nom": "Prudence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "etude_cas",
+        "nom": "Dossier — Vie, violence et décisions difficiles",
+        "description": "Produire un travail sourcé sur « Vie, violence et décisions difficiles » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:vie_et_violence",
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:morale",
+            "urn:theophile:theme:prudence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS104"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-104",
+      "legacy_course_id": "IS104",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_violence",
+            "label": "vie_et_violence",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:morale",
+            "label": "morale",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H074",
+            "H075",
+            "H076",
+            "H082",
+            "H083",
+            "H084",
+            "H244",
+            "H245",
+            "H246",
+            "H247",
+            "P008",
+            "P009"
+          ],
+          "source_ids": [
+            "ev",
+            "st3047",
+            "st3064",
+            "vs"
+          ],
+          "argument_refs": [
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin",
+                "vie_et_violence"
+              ]
+            },
+            {
+              "id": "G016",
+              "title": "Une bonne intention suffit-elle à rendre un acte bon ?",
+              "matched_themes": [
+                "vie_et_violence"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "G027",
+              "title": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "vie_et_violence"
+              ]
+            },
+            {
+              "id": "G039",
+              "title": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "vie_et_violence"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin",
+                "vie_et_violence"
+              ]
+            },
+            {
+              "id": "Q14",
+              "question": "Amoris laetitia supprime-t-elle les normes morales ?",
+              "matched_themes": [
+                "morale"
+              ]
+            },
+            {
+              "id": "Q34",
+              "question": "Une bonne intention suffit-elle à rendre un acte bon ?",
+              "matched_themes": [
+                "vie_et_violence"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "Q45",
+              "question": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "vie_et_violence"
+              ]
+            },
+            {
+              "id": "Q57",
+              "question": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "vie_et_violence"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 68,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 4,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Vie, violence et décisions difficiles » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer vie et violence dans le contexte du cours.",
+          "Analyser des sources et positions reliant vie et violence à vie et soin, morale.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Vie, violence et décisions difficiles."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:vie_et_violence",
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:morale",
+          "urn:theophile:theme:prudence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q46",
+            "Q14",
+            "Q34",
+            "Q36",
+            "Q45",
+            "Q57"
+          ],
+          "argument_ids": [
+            "G028",
+            "G016",
+            "G018",
+            "G027",
+            "G039"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS105",
+      "ordre": 5,
+      "nom": "Pauvreté et déterminants sociaux du soin",
+      "concept_maitre": {
+        "concept_id": "ucc_is_pauvrete_et_soin",
+        "nom": "Pauvreté et soin",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier pauvreté et soin à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier pauvreté et soin aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_justice_sociale",
+          "nom": "Justice sociale",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_vie_et_soin",
+          "nom": "Vie et soin",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_dignite",
+          "nom": "Dignite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "protocole_analyse",
+        "nom": "Dossier — Pauvreté et déterminants sociaux du soin",
+        "description": "Produire un travail sourcé sur « Pauvreté et déterminants sociaux du soin » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:pauvrete",
+            "urn:theophile:theme:justice_sociale",
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:dignite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS105"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-105",
+      "legacy_course_id": "IS105",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:pauvrete",
+            "label": "pauvrete",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice_sociale",
+            "label": "justice_sociale",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B001",
+            "B006",
+            "B028",
+            "F009",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H126",
+            "H127",
+            "H128",
+            "H129",
+            "H130",
+            "H244",
+            "H245",
+            "H246",
+            "H247",
+            "S001"
+          ],
+          "source_ids": [
+            "ambrose",
+            "chrysostom",
+            "ev",
+            "francis_testament",
+            "ft",
+            "jc2",
+            "mc10",
+            "mt5",
+            "nyssa"
+          ],
+          "argument_refs": [
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q13",
+              "question": "Chaque chrétien doit-il vendre tous ses biens ?",
+              "matched_themes": [
+                "pauvrete"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 72,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 18,
+          "source_count": 9,
+          "argument_count": 3,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Pauvreté et déterminants sociaux du soin » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer pauvrete dans le contexte du cours.",
+          "Analyser des sources et positions reliant pauvrete à justice sociale, vie et soin.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Pauvreté et déterminants sociaux du soin."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:pauvrete",
+          "urn:theophile:theme:justice_sociale",
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:dignite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q13",
+            "Q40",
+            "Q46",
+            "Q50"
+          ],
+          "argument_ids": [
+            "G022",
+            "G028",
+            "G032"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS106",
+      "ordre": 6,
+      "nom": "Crise, deuil et continuité de vie",
+      "concept_maitre": {
+        "concept_id": "ucc_is_accompagnement_de_la_crise",
+        "nom": "Accompagnement de la crise",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier accompagnement de la crise à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier accompagnement de la crise aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_esperance",
+          "nom": "Esperance",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_misericorde",
+          "nom": "Misericorde",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_acces",
+        "nom": "Dossier — Crise, deuil et continuité de vie",
+        "description": "Produire un travail sourcé sur « Crise, deuil et continuité de vie » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:condition_humaine",
+            "urn:theophile:theme:esperance",
+            "urn:theophile:theme:misericorde",
+            "urn:theophile:theme:personne_et_communaute"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS106"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-106",
+      "legacy_course_id": "IS106",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:condition_humaine",
+            "label": "condition_humaine",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:esperance",
+            "label": "esperance",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:misericorde",
+            "label": "misericorde",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B005",
+            "B011",
+            "B012",
+            "B021",
+            "B026",
+            "B027",
+            "H158",
+            "H159",
+            "H160",
+            "H161",
+            "H162",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "P005"
+          ],
+          "source_ids": [
+            "1co15",
+            "lc15",
+            "maritain_person",
+            "mt25",
+            "pascal",
+            "rm8",
+            "ss"
+          ],
+          "argument_refs": [
+            {
+              "id": "G015",
+              "title": "Une vie heureuse se mesure-t-elle à la réussite ?",
+              "matched_themes": [
+                "condition_humaine"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "esperance"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q33",
+              "question": "Une vie heureuse se mesure-t-elle à la réussite ?",
+              "matched_themes": [
+                "condition_humaine"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "esperance"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 70,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 16,
+          "source_count": 7,
+          "argument_count": 4,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Crise, deuil et continuité de vie » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer condition humaine dans le contexte du cours.",
+          "Analyser des sources et positions reliant condition humaine à esperance, misericorde.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Crise, deuil et continuité de vie."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:condition_humaine",
+          "urn:theophile:theme:esperance",
+          "urn:theophile:theme:misericorde",
+          "urn:theophile:theme:personne_et_communaute"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q33",
+            "Q42",
+            "Q53",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G015",
+            "G024",
+            "G035",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS107",
+      "ordre": 7,
+      "nom": "Vieillissement, handicap et inclusion",
+      "concept_maitre": {
+        "concept_id": "ucc_is_vulnerabilite_et_inclusion",
+        "nom": "Vulnérabilité et inclusion",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier vulnérabilité et inclusion à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier vulnérabilité et inclusion aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_personnalisme",
+          "nom": "Personnalisme",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "diagnostic_organisation",
+        "nom": "Dossier — Vieillissement, handicap et inclusion",
+        "description": "Produire un travail sourcé sur « Vieillissement, handicap et inclusion » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:dignite",
+            "urn:theophile:theme:personnalisme",
+            "urn:theophile:theme:personne_et_communaute",
+            "urn:theophile:theme:justice"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS107"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-107",
+      "legacy_course_id": "IS107",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personnalisme",
+            "label": "personnalisme",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "H265",
+            "H266",
+            "H267",
+            "H268"
+          ],
+          "source_ids": [
+            "maritain_person",
+            "mounier",
+            "nyssa",
+            "st3058",
+            "st3061"
+          ],
+          "argument_refs": [
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme",
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme",
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 64,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 17,
+          "source_count": 5,
+          "argument_count": 3,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Vieillissement, handicap et inclusion » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer dignite dans le contexte du cours.",
+          "Analyser des sources et positions reliant dignite à personnalisme, personne et communaute.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Vieillissement, handicap et inclusion."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:dignite",
+          "urn:theophile:theme:personnalisme",
+          "urn:theophile:theme:personne_et_communaute",
+          "urn:theophile:theme:justice"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q42",
+            "Q39",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G024",
+            "G021",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS108",
+      "ordre": 8,
+      "nom": "Hôpitaux, cliniques et gouvernance du soin",
+      "concept_maitre": {
+        "concept_id": "ucc_is_institution_clinique",
+        "nom": "Institution clinique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier institution clinique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier institution clinique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_autorite",
+          "nom": "Autorite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_subsidiarite",
+          "nom": "Subsidiarite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_terrain",
+        "nom": "Dossier — Hôpitaux, cliniques et gouvernance du soin",
+        "description": "Produire un travail sourcé sur « Hôpitaux, cliniques et gouvernance du soin » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:autorite",
+            "urn:theophile:theme:responsabilite",
+            "urn:theophile:theme:subsidiarite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS108"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-108",
+      "legacy_course_id": "IS108",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:autorite",
+            "label": "autorite",
+            "role": "context",
+            "assertion_count": 8
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:subsidiarite",
+            "label": "subsidiarite",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B008",
+            "B015",
+            "D012",
+            "H049",
+            "H050",
+            "H051",
+            "H227",
+            "H228",
+            "H229",
+            "H230",
+            "H244",
+            "H245",
+            "H246",
+            "H247",
+            "N002",
+            "S004",
+            "V002",
+            "V006",
+            "V007"
+          ],
+          "source_ids": [
+            "cdf1998",
+            "dv",
+            "ev",
+            "francis_testament",
+            "jn13",
+            "lg",
+            "mc10",
+            "newman_conscience",
+            "qa",
+            "st2006"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G025",
+              "title": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            },
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q43",
+              "question": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 80,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 19,
+          "source_count": 10,
+          "argument_count": 4,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Hôpitaux, cliniques et gouvernance du soin » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer vie et soin dans le contexte du cours.",
+          "Analyser des sources et positions reliant vie et soin à autorite, responsabilite.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Hôpitaux, cliniques et gouvernance du soin."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:autorite",
+          "urn:theophile:theme:responsabilite",
+          "urn:theophile:theme:subsidiarite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q01",
+            "Q37",
+            "Q43",
+            "Q46",
+            "Q52"
+          ],
+          "argument_ids": [
+            "G019",
+            "G025",
+            "G028",
+            "G034"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS109",
+      "ordre": 9,
+      "nom": "Œuvres catholiques de santé dans le monde",
+      "concept_maitre": {
+        "concept_id": "ucc_is_uvres_cliniques_catholiques",
+        "nom": "Œuvres cliniques catholiques",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier œuvres cliniques catholiques à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier œuvres cliniques catholiques aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_vie_et_soin",
+          "nom": "Vie et soin",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "atlas_institutions",
+        "nom": "Dossier — Œuvres catholiques de santé dans le monde",
+        "description": "Produire un travail sourcé sur « Œuvres catholiques de santé dans le monde » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:mission",
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:personne_et_communaute",
+            "urn:theophile:theme:reception"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS109"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-109",
+      "legacy_course_id": "IS109",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:mission",
+            "label": "mission",
+            "role": "core",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B032",
+            "E005",
+            "E006",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "H244",
+            "H245",
+            "H246",
+            "H247"
+          ],
+          "source_ids": [
+            "ev",
+            "maritain_person",
+            "mt28",
+            "teilhard_warning"
+          ],
+          "argument_refs": [
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "mission"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 61,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 11,
+          "source_count": 4,
+          "argument_count": 3,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Œuvres catholiques de santé dans le monde » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer mission dans le contexte du cours.",
+          "Analyser des sources et positions reliant mission à vie et soin, personne et communaute.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Œuvres catholiques de santé dans le monde."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:mission",
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:personne_et_communaute",
+          "urn:theophile:theme:reception"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q09",
+            "Q15",
+            "Q42",
+            "Q46",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G024",
+            "G028",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IS110",
+      "ordre": 10,
+      "nom": "Projet : atlas mondial des œuvres cliniques catholiques",
+      "concept_maitre": {
+        "concept_id": "ucc_is_atlas_clinique_keenkonnect",
+        "nom": "Atlas clinique KeenKonnect",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier atlas clinique keenkonnect à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier atlas clinique keenkonnect aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "is_dignite",
+          "nom": "Dignite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_mission",
+          "nom": "Mission",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "is_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "projet_service",
+        "nom": "Dossier — Projet : atlas mondial des œuvres cliniques catholiques",
+        "description": "Produire un travail sourcé sur « Projet : atlas mondial des œuvres cliniques catholiques » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:vie_et_soin",
+            "urn:theophile:theme:dignite",
+            "urn:theophile:theme:mission",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IS110"
+        }
+      ],
+      "ucc_course_id": "UCC-SAN-110",
+      "legacy_course_id": "IS110",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:vie_et_soin",
+            "label": "vie_et_soin",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:mission",
+            "label": "mission",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B032",
+            "H049",
+            "H050",
+            "H051",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H244",
+            "H245",
+            "H246",
+            "H247"
+          ],
+          "source_ids": [
+            "ev",
+            "mt28",
+            "nyssa",
+            "st2006"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G028",
+              "title": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "mission"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q46",
+              "question": "Respecter la vie exige-t-il de prolonger tout traitement ?",
+              "matched_themes": [
+                "vie_et_soin"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "partial",
+        "coverage_score": 54,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 4,
+          "argument_count": 2,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Projet : atlas mondial des œuvres cliniques catholiques » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer vie et soin dans le contexte du cours.",
+          "Analyser des sources et positions reliant vie et soin à dignite, mission.",
+          "Produire un travail propre à la voie « Voie de la Santé, du soin et de la dignité » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Projet : atlas mondial des œuvres cliniques catholiques."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:vie_et_soin",
+          "urn:theophile:theme:dignite",
+          "urn:theophile:theme:mission",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q15",
+            "Q37",
+            "Q46"
+          ],
+          "argument_ids": [
+            "G019",
+            "G028"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    }
+  ],
+  "projet_final": {
+    "type": "projet_integrateur_ucc",
+    "nom": "Projet : atlas mondial des œuvres cliniques catholiques",
+    "description": "Projet intégrateur de la voie « Santé, soin et dignité » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à KeenKonnect.",
+    "livrables": [
+      "Carte des concepts Kristal mobilisés",
+      "Bibliographie ou corpus de sources",
+      "Dossier argumenté ou artefact principal",
+      "Note de provenance et limites",
+      "Réflexion sur les liens avec les autres voies UCC"
+    ]
+  },
+  "limites_ethiques": [
+    "Ne pas présenter une interprétation comme un fait établi sans source suffisante.",
+    "Distinguer explicitement doctrine, opinion, reconstruction, hypothèse et contexte historique lorsque la distinction est pertinente.",
+    "Respecter la dignité, la vie privée et les limites professionnelles des personnes et institutions étudiées.",
+    "Ne pas inférer l’appartenance religieuse d’une personne contemporaine sans source publique appropriée.",
+    "Conserver la provenance et les limites du corpus au lieu de transformer le Kristal en autorité automatique."
+  ],
+  "relations_intervoies": [
+    {
+      "voie_id": "voie_ia_gouvernable",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans KeenKonnect."
+    },
+    {
+      "voie_id": "voie_architecture_sociotechnique",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans KeenKonnect."
+    },
+    {
+      "voie_id": "voie_metaphysique",
+      "relation_type": "pont_corpus",
+      "description": "Pont transversal par les concepts partagés du Kristal catholique."
+    }
+  ],
+  "tags": [
+    "ucc",
+    "univers-cite-catho",
+    "keenkonnect",
+    "servir",
+    "sante_et_uvres_cliniques",
+    "ucc-v1",
+    "san"
+  ],
+  "statut": "Voie UCC",
+  "ucc_voie_id": "ucc:voie:sante-soin",
+  "ucc_code": "SAN",
+  "legacy_identity": {
+    "voie_id": "voie_intervention_sociale_systemes_humains",
+    "code": "IS",
+    "category_idnumber": "UCKK-IS",
+    "compatibility_status": "supported_alias"
+  },
+  "domain_id": "keenkonnect",
+  "primary_surface": "KeenKonnect",
+  "related_surfaces": [
+    "KonnectED",
+    "Ethikos"
+  ],
+  "universe": "ucc",
+  "kristal_contract": {
+    "corpus_id": "corpus-catholique-theophile-v0.2.1",
+    "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+    "artifact_status": "working",
+    "schema_version": "1.0",
+    "binding": "read_only_semantic_projection",
+    "authority_note": "Le Kristal fournit les références sémantiques et la provenance; UCC/UCKK demeure autorité pédagogique et Moodle demeure surface d’exécution."
+  },
+  "corpus_readiness": {
+    "method": "UCC-COVERAGE-1.0",
+    "average_score": 66.4,
+    "minimum_score": 54,
+    "maximum_score": 80,
+    "course_levels": {
+      "developed": 7,
+      "strong": 2,
+      "partial": 1
+    }
+  },
+  "version": "1.0.0"
+}

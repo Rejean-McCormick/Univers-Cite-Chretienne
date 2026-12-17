@@ -1,0 +1,3228 @@
+{
+  "schema_version": "UCC-ATLAS-1.0",
+  "voie_id": "voie_ia_gouvernable",
+  "code": "IA",
+  "nom": "Voie de l’Éducation, des universités et de la transmission",
+  "domaine_operatoire": "Éducation et enseignement",
+  "niveau_vise": "Puissance opératoire",
+  "titre_symbolique": "Bâtisseur de lieux de transmission",
+  "parchemin": "Parchemin UCC — Éducation, universités et transmission",
+  "definition_courte": "Explorer l’éducation comme œuvre de transmission : écoles, universités, formation, recherche, accès au savoir et responsabilités institutionnelles.",
+  "angle_fondamental": "Relier les finalités éducatives à la dignité de la personne, aux sources, aux méthodes et aux conditions concrètes d’accès.",
+  "competence_centrale": "Documenter, comparer et concevoir des dispositifs éducatifs catholiques sans confondre affiliation, qualité pédagogique et autorité doctrinale.",
+  "seuils_progression": [
+    {
+      "seuil_id": "orientation",
+      "nom": "Orientation",
+      "fonction": "Acquérir le vocabulaire, les repères et les distinctions fondamentales de la voie."
+    },
+    {
+      "seuil_id": "lecture_sources",
+      "nom": "Lecture des sources",
+      "fonction": "Relier concepts, positions et arguments à leur provenance et à leur contexte."
+    },
+    {
+      "seuil_id": "synthese_application",
+      "nom": "Synthèse et application",
+      "fonction": "Construire une synthèse argumentée ou un artefact documenté mobilisant plusieurs parties du corpus."
+    }
+  ],
+  "cours_conceptuels": [
+    {
+      "cours_id": "IA101",
+      "ordre": 1,
+      "nom": "Finalités de l’éducation et formation de la personne",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_finalites_de_leducation",
+        "nom": "Finalités de l’éducation",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier finalités de l’éducation à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier finalités de l’éducation aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_personnalisme",
+          "nom": "Personnalisme",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_devenir_humain",
+          "nom": "Devenir humain",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_vertus",
+          "nom": "Vertus",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "etude_institution",
+        "nom": "Dossier — Finalités de l’éducation et formation de la personne",
+        "description": "Produire un travail sourcé sur « Finalités de l’éducation et formation de la personne » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:personnalisme",
+            "urn:theophile:theme:devenir_humain",
+            "urn:theophile:theme:vertus"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA101"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-101",
+      "legacy_course_id": "IA101",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personnalisme",
+            "label": "personnalisme",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:devenir_humain",
+            "label": "devenir_humain",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:vertus",
+            "label": "vertus",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H061",
+            "H062",
+            "H063",
+            "H064",
+            "H065",
+            "H117",
+            "H118",
+            "H119",
+            "H180",
+            "H181",
+            "H182",
+            "H265",
+            "H266",
+            "H267",
+            "H268"
+          ],
+          "source_ids": [
+            "irenee38",
+            "mounier",
+            "newman_education",
+            "st2055",
+            "st2057"
+          ],
+          "argument_refs": [
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education",
+                "vertus"
+              ]
+            },
+            {
+              "id": "G009",
+              "title": "Comment penser le mal sans le nier ?",
+              "matched_themes": [
+                "devenir_humain"
+              ]
+            },
+            {
+              "id": "G017",
+              "title": "Devenir vertueux, est-ce supprimer ses émotions ?",
+              "matched_themes": [
+                "vertus"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "vertus"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education",
+                "vertus"
+              ]
+            },
+            {
+              "id": "Q27",
+              "question": "Comment penser le mal sans le nier ?",
+              "matched_themes": [
+                "devenir_humain"
+              ]
+            },
+            {
+              "id": "Q35",
+              "question": "Devenir vertueux, est-ce supprimer ses émotions ?",
+              "matched_themes": [
+                "vertus"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "vertus"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 72,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 15,
+          "source_count": 5,
+          "argument_count": 5,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Finalités de l’éducation et formation de la personne » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à personnalisme, devenir humain.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Finalités de l’éducation et formation de la personne."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:personnalisme",
+          "urn:theophile:theme:devenir_humain",
+          "urn:theophile:theme:vertus"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q48",
+            "Q27",
+            "Q35",
+            "Q36",
+            "Q42"
+          ],
+          "argument_ids": [
+            "G030",
+            "G009",
+            "G017",
+            "G018",
+            "G024"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA102",
+      "ordre": 2,
+      "nom": "Histoire des écoles catholiques",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_ecoles_et_histoire",
+        "nom": "Écoles et histoire",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier écoles et histoire à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier écoles et histoire aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_histoire_des_doctrines",
+          "nom": "Histoire des doctrines",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "cartographie_service",
+        "nom": "Dossier — Histoire des écoles catholiques",
+        "description": "Produire un travail sourcé sur « Histoire des écoles catholiques » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:histoire_des_doctrines",
+            "urn:theophile:theme:reception",
+            "urn:theophile:theme:personne_et_communaute"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA102"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-102",
+      "legacy_course_id": "IA102",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:histoire_des_doctrines",
+            "label": "histoire_des_doctrines",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "E005",
+            "E006",
+            "H180",
+            "H181",
+            "H182",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "H254",
+            "H255",
+            "H256",
+            "H257",
+            "H258"
+          ],
+          "source_ids": [
+            "galileo1992",
+            "galileo_sentence",
+            "maritain_person",
+            "newman_education",
+            "teilhard_warning"
+          ],
+          "argument_refs": [
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "G033",
+              "title": "Que révèle réellement le conflit sur l’héliocentrisme ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G039",
+              "title": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "Q51",
+              "question": "Que révèle réellement le conflit sur l’héliocentrisme ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q57",
+              "question": "Reconnaître un grand auteur oblige-t-il à défendre toutes ses positions ?",
+              "matched_themes": [
+                "histoire_des_doctrines"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 71,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 14,
+          "source_count": 5,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Histoire des écoles catholiques » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à histoire des doctrines, reception.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Histoire des écoles catholiques."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:histoire_des_doctrines",
+          "urn:theophile:theme:reception",
+          "urn:theophile:theme:personne_et_communaute"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q09",
+            "Q42",
+            "Q48",
+            "Q51",
+            "Q53",
+            "Q57"
+          ],
+          "argument_ids": [
+            "G024",
+            "G030",
+            "G033",
+            "G035",
+            "G039"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA103",
+      "ordre": 3,
+      "nom": "Universités catholiques, recherche et savoir",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_universite_et_recherche",
+        "nom": "Université et recherche",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier université et recherche à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier université et recherche aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_connaissance",
+          "nom": "Connaissance",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_science",
+          "nom": "Science",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_raison_et_foi",
+          "nom": "Raison et foi",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "audit_pratique",
+        "nom": "Dossier — Universités catholiques, recherche et savoir",
+        "description": "Produire un travail sourcé sur « Universités catholiques, recherche et savoir » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:connaissance",
+            "urn:theophile:theme:science",
+            "urn:theophile:theme:raison_et_foi"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA103"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-103",
+      "legacy_course_id": "IA103",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:connaissance",
+            "label": "connaissance",
+            "role": "context",
+            "assertion_count": 13
+          },
+          {
+            "theme_ref": "urn:theophile:theme:science",
+            "label": "science",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:raison_et_foi",
+            "label": "raison_et_foi",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H040",
+            "H041",
+            "H042",
+            "H043",
+            "H044",
+            "H045",
+            "H104",
+            "H105",
+            "H106",
+            "H114",
+            "H115",
+            "H116",
+            "H163",
+            "H164",
+            "H165",
+            "H166",
+            "H180",
+            "H181",
+            "H182",
+            "P010",
+            "P011",
+            "P012",
+            "V013"
+          ],
+          "source_ids": [
+            "aug_city11",
+            "descartes",
+            "fr",
+            "gs",
+            "justin2",
+            "newman_education",
+            "st1084",
+            "st1085"
+          ],
+          "argument_refs": [
+            {
+              "id": "G001",
+              "title": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "raison_et_foi",
+                "science"
+              ]
+            },
+            {
+              "id": "G003",
+              "title": "Les idées générales correspondent-elles à des réalités ?",
+              "matched_themes": [
+                "connaissance"
+              ]
+            },
+            {
+              "id": "G010",
+              "title": "Que sont le temps et l’éternité ?",
+              "matched_themes": [
+                "connaissance"
+              ]
+            },
+            {
+              "id": "G012",
+              "title": "Sommes-nous un esprit dans une machine corporelle ?",
+              "matched_themes": [
+                "connaissance"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q19",
+              "question": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "raison_et_foi",
+                "science"
+              ]
+            },
+            {
+              "id": "Q21",
+              "question": "Les idées générales correspondent-elles à des réalités ?",
+              "matched_themes": [
+                "connaissance"
+              ]
+            },
+            {
+              "id": "Q28",
+              "question": "Que sont le temps et l’éternité ?",
+              "matched_themes": [
+                "connaissance"
+              ]
+            },
+            {
+              "id": "Q30",
+              "question": "Sommes-nous un esprit dans une machine corporelle ?",
+              "matched_themes": [
+                "connaissance"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 86,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 23,
+          "source_count": 8,
+          "argument_count": 5,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Universités catholiques, recherche et savoir » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à connaissance, science.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Universités catholiques, recherche et savoir."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:connaissance",
+          "urn:theophile:theme:science",
+          "urn:theophile:theme:raison_et_foi"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q19",
+            "Q21",
+            "Q28",
+            "Q30",
+            "Q48"
+          ],
+          "argument_ids": [
+            "G001",
+            "G003",
+            "G010",
+            "G012",
+            "G030"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA104",
+      "ordre": 4,
+      "nom": "Pédagogie, liberté et conscience",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_pedagogie_de_la_personne",
+        "nom": "Pédagogie de la personne",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier pédagogie de la personne à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier pédagogie de la personne aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_liberte",
+          "nom": "Liberte",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_conscience",
+          "nom": "Conscience",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "etude_cas",
+        "nom": "Dossier — Pédagogie, liberté et conscience",
+        "description": "Produire un travail sourcé sur « Pédagogie, liberté et conscience » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:liberte",
+            "urn:theophile:theme:conscience",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA104"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-104",
+      "legacy_course_id": "IA104",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:liberte",
+            "label": "liberte",
+            "role": "context",
+            "assertion_count": 6
+          },
+          {
+            "theme_ref": "urn:theophile:theme:conscience",
+            "label": "conscience",
+            "role": "context",
+            "assertion_count": 9
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A001",
+            "B023",
+            "F007",
+            "H037",
+            "H038",
+            "H039",
+            "H049",
+            "H050",
+            "H051",
+            "H180",
+            "H181",
+            "H182",
+            "N001",
+            "N003",
+            "P007",
+            "T001",
+            "T002",
+            "V009",
+            "V010",
+            "V011",
+            "V012"
+          ],
+          "source_ids": [
+            "al",
+            "aug_grace",
+            "dh",
+            "ga5",
+            "gs",
+            "newman_conscience",
+            "newman_education",
+            "st1083",
+            "st2006",
+            "th_conscience",
+            "vs"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "conscience",
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G036",
+              "title": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "conscience",
+                "liberte"
+              ]
+            },
+            {
+              "id": "G011",
+              "title": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "conscience",
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q54",
+              "question": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "conscience",
+                "liberte"
+              ]
+            },
+            {
+              "id": "Q05",
+              "question": "Suivre sa conscience rend-il toujours un acte bon ?",
+              "matched_themes": [
+                "conscience"
+              ]
+            },
+            {
+              "id": "Q07",
+              "question": "Augustin nie-t-il toute liberté humaine ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "Q14",
+              "question": "Amoris laetitia supprime-t-elle les normes morales ?",
+              "matched_themes": [
+                "conscience"
+              ]
+            },
+            {
+              "id": "Q29",
+              "question": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 83,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 21,
+          "source_count": 11,
+          "argument_count": 4,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Pédagogie, liberté et conscience » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à liberte, conscience.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Pédagogie, liberté et conscience."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:liberte",
+          "urn:theophile:theme:conscience",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q37",
+            "Q54",
+            "Q05",
+            "Q07",
+            "Q14",
+            "Q29"
+          ],
+          "argument_ids": [
+            "G019",
+            "G036",
+            "G011",
+            "G030"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA105",
+      "ordre": 5,
+      "nom": "Enseigner les humanités et la théologie",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_transmission_des_humanites",
+        "nom": "Transmission des humanités",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier transmission des humanités à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier transmission des humanités aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_tradition_et_raison",
+          "nom": "Tradition et raison",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_langage",
+          "nom": "Langage",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_hermeneutique",
+          "nom": "Hermeneutique",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "protocole_analyse",
+        "nom": "Dossier — Enseigner les humanités et la théologie",
+        "description": "Produire un travail sourcé sur « Enseigner les humanités et la théologie » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:tradition_et_raison",
+            "urn:theophile:theme:langage",
+            "urn:theophile:theme:hermeneutique"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA105"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-105",
+      "legacy_course_id": "IA105",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:tradition_et_raison",
+            "label": "tradition_et_raison",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:langage",
+            "label": "langage",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:hermeneutique",
+            "label": "hermeneutique",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H013",
+            "H014",
+            "H015",
+            "H110",
+            "H111",
+            "H112",
+            "H113",
+            "H180",
+            "H181",
+            "H182",
+            "H215",
+            "H216"
+          ],
+          "source_ids": [
+            "aug_doctrine",
+            "macintyre",
+            "newman_education",
+            "st1013"
+          ],
+          "argument_refs": [
+            {
+              "id": "G001",
+              "title": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            },
+            {
+              "id": "G002",
+              "title": "Qu’est-ce qu’une affirmation vraie ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            },
+            {
+              "id": "G007",
+              "title": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "langage"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q19",
+              "question": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            },
+            {
+              "id": "Q20",
+              "question": "Qu’est-ce qu’une affirmation vraie ?",
+              "matched_themes": [
+                "hermeneutique"
+              ]
+            },
+            {
+              "id": "Q25",
+              "question": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "langage"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 62,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 4,
+          "argument_count": 4,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Enseigner les humanités et la théologie » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à tradition et raison, langage.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Enseigner les humanités et la théologie."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:tradition_et_raison",
+          "urn:theophile:theme:langage",
+          "urn:theophile:theme:hermeneutique"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q19",
+            "Q20",
+            "Q25",
+            "Q48"
+          ],
+          "argument_ids": [
+            "G001",
+            "G002",
+            "G007",
+            "G030"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA106",
+      "ordre": 6,
+      "nom": "Sciences et formation professionnelle",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_formation_scientifique",
+        "nom": "Formation scientifique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier formation scientifique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier formation scientifique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_science",
+          "nom": "Science",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_travail",
+          "nom": "Travail",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_progres",
+          "nom": "Progres",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_acces",
+        "nom": "Dossier — Sciences et formation professionnelle",
+        "description": "Produire un travail sourcé sur « Sciences et formation professionnelle » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:science",
+            "urn:theophile:theme:travail",
+            "urn:theophile:theme:progres"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA106"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-106",
+      "legacy_course_id": "IA106",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:science",
+            "label": "science",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:travail",
+            "label": "travail",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:progres",
+            "label": "progres",
+            "role": "context",
+            "assertion_count": 1
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H180",
+            "H181",
+            "H182",
+            "P004",
+            "P010",
+            "P011",
+            "P012",
+            "P013",
+            "P014",
+            "S003",
+            "V013"
+          ],
+          "source_ids": [
+            "fr",
+            "francis_testament",
+            "gs",
+            "le",
+            "newman_education",
+            "ss"
+          ],
+          "argument_refs": [
+            {
+              "id": "G001",
+              "title": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "science"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "G031",
+              "title": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "progres"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q10",
+              "question": "Le progrès technique garantit-il le progrès spirituel ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "Q19",
+              "question": "Une philosophie peut-elle être catholique et rationnellement autonome ?",
+              "matched_themes": [
+                "science"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "Q49",
+              "question": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "progres"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 65,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 11,
+          "source_count": 6,
+          "argument_count": 4,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Sciences et formation professionnelle » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à science, travail.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Sciences et formation professionnelle."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:science",
+          "urn:theophile:theme:travail",
+          "urn:theophile:theme:progres"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q10",
+            "Q19",
+            "Q48",
+            "Q49",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G001",
+            "G030",
+            "G031",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA107",
+      "ordre": 7,
+      "nom": "Langues, culture et transmission",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_transmission_culturelle",
+        "nom": "Transmission culturelle",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier transmission culturelle à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier transmission culturelle aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_langage",
+          "nom": "Langage",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_culture_et_liturgie",
+          "nom": "Culture et liturgie",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "diagnostic_organisation",
+        "nom": "Dossier — Langues, culture et transmission",
+        "description": "Produire un travail sourcé sur « Langues, culture et transmission » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:langage",
+            "urn:theophile:theme:culture_et_liturgie",
+            "urn:theophile:theme:reception"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA107"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-107",
+      "legacy_course_id": "IA107",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:langage",
+            "label": "langage",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:culture_et_liturgie",
+            "label": "culture_et_liturgie",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "E005",
+            "E006",
+            "H013",
+            "H014",
+            "H015",
+            "H180",
+            "H181",
+            "H182",
+            "H217",
+            "H218",
+            "H219",
+            "H220"
+          ],
+          "source_ids": [
+            "guardini",
+            "newman_education",
+            "st1013",
+            "teilhard_warning"
+          ],
+          "argument_refs": [
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "culture_et_liturgie",
+                "education"
+              ]
+            },
+            {
+              "id": "G007",
+              "title": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "langage"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "culture_et_liturgie",
+                "education"
+              ]
+            },
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q25",
+              "question": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "langage"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "partial",
+        "coverage_score": 54,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 4,
+          "argument_count": 2,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Langues, culture et transmission » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à langage, culture et liturgie.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Langues, culture et transmission."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:langage",
+          "urn:theophile:theme:culture_et_liturgie",
+          "urn:theophile:theme:reception"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q48",
+            "Q09",
+            "Q25"
+          ],
+          "argument_ids": [
+            "G030",
+            "G007"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA108",
+      "ordre": 8,
+      "nom": "Pauvreté, accès et justice éducative",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_acces_a_leducation",
+        "nom": "Accès à l’éducation",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier accès à l’éducation à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier accès à l’éducation aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_pauvrete",
+          "nom": "Pauvrete",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_justice_sociale",
+          "nom": "Justice sociale",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_dignite",
+          "nom": "Dignite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_terrain",
+        "nom": "Dossier — Pauvreté, accès et justice éducative",
+        "description": "Produire un travail sourcé sur « Pauvreté, accès et justice éducative » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:pauvrete",
+            "urn:theophile:theme:justice_sociale",
+            "urn:theophile:theme:dignite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA108"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-108",
+      "legacy_course_id": "IA108",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:pauvrete",
+            "label": "pauvrete",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice_sociale",
+            "label": "justice_sociale",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B001",
+            "B006",
+            "B028",
+            "F009",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H126",
+            "H127",
+            "H128",
+            "H129",
+            "H130",
+            "H180",
+            "H181",
+            "H182",
+            "S001"
+          ],
+          "source_ids": [
+            "ambrose",
+            "chrysostom",
+            "francis_testament",
+            "ft",
+            "jc2",
+            "mc10",
+            "mt5",
+            "newman_education",
+            "nyssa"
+          ],
+          "argument_refs": [
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q13",
+              "question": "Chaque chrétien doit-il vendre tous ses biens ?",
+              "matched_themes": [
+                "pauvrete"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 70,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 17,
+          "source_count": 9,
+          "argument_count": 3,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Pauvreté, accès et justice éducative » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à pauvrete, justice sociale.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Pauvreté, accès et justice éducative."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:pauvrete",
+          "urn:theophile:theme:justice_sociale",
+          "urn:theophile:theme:dignite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q13",
+            "Q40",
+            "Q48",
+            "Q50"
+          ],
+          "argument_ids": [
+            "G022",
+            "G030",
+            "G032"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA109",
+      "ordre": 9,
+      "nom": "Apprentissage numérique, IA et responsabilité",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_technologies_educatives",
+        "nom": "Technologies éducatives",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier technologies éducatives à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier technologies éducatives aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_progres",
+          "nom": "Progres",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_limites_de_la_connaissance",
+          "nom": "Limites de la connaissance",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "atlas_institutions",
+        "nom": "Dossier — Apprentissage numérique, IA et responsabilité",
+        "description": "Produire un travail sourcé sur « Apprentissage numérique, IA et responsabilité » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:progres",
+            "urn:theophile:theme:responsabilite",
+            "urn:theophile:theme:limites_de_la_connaissance"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA109"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-109",
+      "legacy_course_id": "IA109",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:progres",
+            "label": "progres",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:limites_de_la_connaissance",
+            "label": "limites_de_la_connaissance",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H049",
+            "H050",
+            "H051",
+            "H180",
+            "H181",
+            "H182",
+            "H261",
+            "H262",
+            "H263",
+            "H264",
+            "P004"
+          ],
+          "source_ids": [
+            "cusa_text",
+            "newman_education",
+            "ss",
+            "st2006"
+          ],
+          "argument_refs": [
+            {
+              "id": "G007",
+              "title": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "limites_de_la_connaissance"
+              ]
+            },
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "G031",
+              "title": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "G037",
+              "title": "La nature vaut-elle seulement par son utilité pour nous ?",
+              "matched_themes": [
+                "limites_de_la_connaissance"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "progres"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q10",
+              "question": "Le progrès technique garantit-il le progrès spirituel ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "Q25",
+              "question": "Peut-on parler de Dieu sans le réduire à une créature ?",
+              "matched_themes": [
+                "limites_de_la_connaissance"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "Q49",
+              "question": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "Q55",
+              "question": "La nature vaut-elle seulement par son utilité pour nous ?",
+              "matched_themes": [
+                "limites_de_la_connaissance"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 69,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 11,
+          "source_count": 4,
+          "argument_count": 6,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Apprentissage numérique, IA et responsabilité » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à progres, responsabilite.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Apprentissage numérique, IA et responsabilité."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:progres",
+          "urn:theophile:theme:responsabilite",
+          "urn:theophile:theme:limites_de_la_connaissance"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q10",
+            "Q25",
+            "Q37",
+            "Q48",
+            "Q49",
+            "Q55"
+          ],
+          "argument_ids": [
+            "G007",
+            "G019",
+            "G030",
+            "G031",
+            "G037",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "IA110",
+      "ordre": 10,
+      "nom": "Projet : cartographie mondiale des œuvres éducatives catholiques",
+      "concept_maitre": {
+        "concept_id": "ucc_ia_atlas_educatif_keenkonnect",
+        "nom": "Atlas éducatif KeenKonnect",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier atlas éducatif keenkonnect à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier atlas éducatif keenkonnect aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ia_mission",
+          "nom": "Mission",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ia_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "projet_service",
+        "nom": "Dossier — Projet : cartographie mondiale des œuvres éducatives catholiques",
+        "description": "Produire un travail sourcé sur « Projet : cartographie mondiale des œuvres éducatives catholiques » adapté au domaine KeenKonnect, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:education",
+            "urn:theophile:theme:mission",
+            "urn:theophile:theme:personne_et_communaute",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "KeenKonnect",
+          "related": [
+            "KonnectED",
+            "Ethikos"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "IA110"
+        }
+      ],
+      "ucc_course_id": "UCC-EDU-110",
+      "legacy_course_id": "IA110",
+      "domain_id": "keenkonnect",
+      "primary_surface": "KeenKonnect",
+      "related_surfaces": [
+        "KonnectED",
+        "Ethikos"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:education",
+            "label": "education",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:mission",
+            "label": "mission",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B032",
+            "H049",
+            "H050",
+            "H051",
+            "H180",
+            "H181",
+            "H182",
+            "H183",
+            "H184",
+            "H185",
+            "H186"
+          ],
+          "source_ids": [
+            "maritain_person",
+            "mt28",
+            "newman_education",
+            "st2006"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G030",
+              "title": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "mission"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q48",
+              "question": "La beauté et le savoir doivent-ils être utiles ?",
+              "matched_themes": [
+                "education"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 64,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 11,
+          "source_count": 4,
+          "argument_count": 4,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Projet : cartographie mondiale des œuvres éducatives catholiques » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer education dans le contexte du cours.",
+          "Analyser des sources et positions reliant education à mission, personne et communaute.",
+          "Produire un travail propre à la voie « Voie de l’Éducation, des universités et de la transmission » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Projet : cartographie mondiale des œuvres éducatives catholiques."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:education",
+          "urn:theophile:theme:mission",
+          "urn:theophile:theme:personne_et_communaute",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "analyse de cas",
+          "diagnostic institutionnel",
+          "justification sourcée d’une proposition de service"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q15",
+            "Q37",
+            "Q42",
+            "Q48",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G019",
+            "G024",
+            "G030",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    }
+  ],
+  "projet_final": {
+    "type": "projet_integrateur_ucc",
+    "nom": "Projet : cartographie mondiale des œuvres éducatives catholiques",
+    "description": "Projet intégrateur de la voie « Éducation, universités et transmission » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à KeenKonnect.",
+    "livrables": [
+      "Carte des concepts Kristal mobilisés",
+      "Bibliographie ou corpus de sources",
+      "Dossier argumenté ou artefact principal",
+      "Note de provenance et limites",
+      "Réflexion sur les liens avec les autres voies UCC"
+    ]
+  },
+  "limites_ethiques": [
+    "Ne pas présenter une interprétation comme un fait établi sans source suffisante.",
+    "Distinguer explicitement doctrine, opinion, reconstruction, hypothèse et contexte historique lorsque la distinction est pertinente.",
+    "Respecter la dignité, la vie privée et les limites professionnelles des personnes et institutions étudiées.",
+    "Ne pas inférer l’appartenance religieuse d’une personne contemporaine sans source publique appropriée.",
+    "Conserver la provenance et les limites du corpus au lieu de transformer le Kristal en autorité automatique."
+  ],
+  "relations_intervoies": [
+    {
+      "voie_id": "voie_intervention_sociale_systemes_humains",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans KeenKonnect."
+    },
+    {
+      "voie_id": "voie_architecture_sociotechnique",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans KeenKonnect."
+    },
+    {
+      "voie_id": "voie_metaphysique",
+      "relation_type": "pont_corpus",
+      "description": "Pont transversal par les concepts partagés du Kristal catholique."
+    }
+  ],
+  "tags": [
+    "ucc",
+    "univers-cite-catho",
+    "keenkonnect",
+    "servir",
+    "education_et_enseignement",
+    "ucc-v1",
+    "edu"
+  ],
+  "statut": "Voie UCC",
+  "ucc_voie_id": "ucc:voie:education-universites",
+  "ucc_code": "EDU",
+  "legacy_identity": {
+    "voie_id": "voie_ia_gouvernable",
+    "code": "IA",
+    "category_idnumber": "UCKK-IA",
+    "compatibility_status": "supported_alias"
+  },
+  "domain_id": "keenkonnect",
+  "primary_surface": "KeenKonnect",
+  "related_surfaces": [
+    "KonnectED",
+    "Ethikos"
+  ],
+  "universe": "ucc",
+  "kristal_contract": {
+    "corpus_id": "corpus-catholique-theophile-v0.2.1",
+    "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+    "artifact_status": "working",
+    "schema_version": "1.0",
+    "binding": "read_only_semantic_projection",
+    "authority_note": "Le Kristal fournit les références sémantiques et la provenance; UCC/UCKK demeure autorité pédagogique et Moodle demeure surface d’exécution."
+  },
+  "corpus_readiness": {
+    "method": "UCC-COVERAGE-1.0",
+    "average_score": 69.6,
+    "minimum_score": 54,
+    "maximum_score": 86,
+    "course_levels": {
+      "developed": 7,
+      "strong": 2,
+      "partial": 1
+    }
+  },
+  "version": "1.0.0"
+}

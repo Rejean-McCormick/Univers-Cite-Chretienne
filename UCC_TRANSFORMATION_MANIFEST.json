@@ -1,0 +1,1199 @@
+{
+  "schema_version": "UCC-TRANSFORMATION-2.0",
+  "release": "2.0.0-UCC",
+  "date": "2026-09-24",
+  "source": {
+    "repo": "uckk",
+    "technical_component": "local_uckk",
+    "root": "C:/mycode/UCKK/uckk-moodle/local/uckk"
+  },
+  "target": {
+    "universe_id": "ucc",
+    "name": "Univers-Cité Catho"
+  },
+  "counts": {
+    "domains": 4,
+    "voies": 10,
+    "courses": 100,
+    "kristal_themes": 99,
+    "changed_files": 215,
+    "new_files": 17
+  },
+  "canonical_contracts": [
+    "UCC-ATLAS-1.0",
+    "UCC-ATLAS-MANIFEST-1.0",
+    "UCC-DOMAINS-1.0",
+    "UCC-CURRICULUM-1.0",
+    "UCC-CERT-1.0",
+    "UCC-CHALLENGES-1.0"
+  ],
+  "compatibility": {
+    "moodle_component": "local_uckk",
+    "legacy_ids": "supported_alias",
+    "king_klown_layer": "legacy_opt_in_disabled_by_default"
+  },
+  "new_files": [
+    {
+      "path": "UCC_VALIDATION_REPORT.md",
+      "sha256": "ea7220117f1a4d4f1025f8d7c77380cdfef247e82a3da758561518200959b034",
+      "size": 1647
+    },
+    {
+      "path": "UCC_MIGRATION.md",
+      "sha256": "6d87970b60ba8b53fa04d22f670e2df39915e9cb1414c6b3b4f989d952deb8d8",
+      "size": 2444
+    },
+    {
+      "path": "UCC_COVERAGE_REPORT.md",
+      "sha256": "402a1990682649a30b324cbb503947275a4432c99d025d260312d9358205849c",
+      "size": 2331
+    },
+    {
+      "path": "UCC_CURRICULUM.md",
+      "sha256": "f91e142cef5eb897cfca46237e1c6a5ea6eb618646a1ec7fdc8a34433d8ec0b2",
+      "size": 12921
+    },
+    {
+      "path": "UCC_RELEASE_NOTES.md",
+      "sha256": "ee98ed9233debf1ece64ccf55c90744bd64ab49a80bb84992dae58737cda04b6",
+      "size": 1734
+    },
+    {
+      "path": "UCC_ARCHITECTURE_FINAL.md",
+      "sha256": "f3527a01bc106375edb4e4fa06ca5f320e5d408fed98d0209a4a3d7073a14620",
+      "size": 3588
+    },
+    {
+      "path": "tests/ucc_curriculum_registry_test.php",
+      "sha256": "8b2ab4a88f8077ba24608a0e64ac5dd8f4fbc1437bd2ccaca56de571f19461cc",
+      "size": 1493
+    },
+    {
+      "path": "tests/ucc_domain_registry_test.php",
+      "sha256": "bf7c84252d64e35298c54f55b7ce9f9a4d5bcc017ab8945cf26360ba002c6aeb",
+      "size": 1145
+    },
+    {
+      "path": "atlas/ucc_curriculum_registry.json",
+      "sha256": "cc2ec507390cf174948d0f6520772002a6b499077b6b8a5d91bc31d05f641c2b",
+      "size": 113707
+    },
+    {
+      "path": "atlas/ucc_domains.json",
+      "sha256": "371bed37c44758036bd8d248e5cb6620ee113b78d237ea0ddb3c5330ca661557",
+      "size": 2597
+    },
+    {
+      "path": "atlas/ucc_legacy_aliases.json",
+      "sha256": "ad020fa680156697ee36c3895479751cdc6ebd7b392c91ff09b2a87115bc6cfc",
+      "size": 26464
+    },
+    {
+      "path": "atlas/ucc_glossary_map.json",
+      "sha256": "af64f1638bdb2fcd10419e305e34785e3478ecbadba1d9b24e855d1d63d51bbb",
+      "size": 103071
+    },
+    {
+      "path": "atlas/ucc_universe.json",
+      "sha256": "4a24594fc34359593a96f0cb6ad979b458b40d75c467be4f1427d868286e5af7",
+      "size": 2554
+    },
+    {
+      "path": "classes/external/get_ucc_course.php",
+      "sha256": "cb91bc1a0927ead0fb090854fadf69346b5f550aefb0bed25f79db7c27c594a3",
+      "size": 3083
+    },
+    {
+      "path": "classes/external/get_ucc_domains.php",
+      "sha256": "0ce1f5ec416ccf8c73713aa70504aef03336250d00fcab3440e012b982ee378c",
+      "size": 2614
+    },
+    {
+      "path": "classes/local/atlas/ucc_curriculum_registry.php",
+      "sha256": "d9b312ee1a7f6725e13eb62b3a0e8a7b77b80bdaa8044e0c04460f2d83062c4d",
+      "size": 4933
+    },
+    {
+      "path": "classes/local/atlas/ucc_domain_registry.php",
+      "sha256": "d011ce485feba9537181c24d10ff7a5839faaa3f95b7fed61f0a488c44e882ae",
+      "size": 4335
+    }
+  ],
+  "changed_files": [
+    {
+      "path": "pathways.php",
+      "sha256": "180658837476fe96e320bc609b8b9f668924edeb15090b05e03daa4f65d05538",
+      "size": 29785
+    },
+    {
+      "path": "mediatheque_add.php",
+      "sha256": "fd2407e554163c8dd52c78ceb96e753ef8c64f817ced04e8b2908876db8a31e1",
+      "size": 4187
+    },
+    {
+      "path": "faculty_validate.php",
+      "sha256": "609ed6e4b7eca9da372a64bf1331c963de839480d55929cb5515404e84ea3d56",
+      "size": 23466
+    },
+    {
+      "path": "lib.php",
+      "sha256": "24af7e4dba21ab22b4cebcbe89688a33e4354bdaca414251770d3bfe9d623c18",
+      "size": 17086
+    },
+    {
+      "path": "locallib.php",
+      "sha256": "b5b8c742af40642dacd1df8459b7b15f2a8ee52936d06f5fd3f686f2457804f0",
+      "size": 40293
+    },
+    {
+      "path": "version.php",
+      "sha256": "1dcba0f434f2f004baec5f63f55215c0809c3fb6794bc4b9f1792e3425b572d1",
+      "size": 1472
+    },
+    {
+      "path": "canon.php",
+      "sha256": "54213a0ce5f152400403a7a8e3bddc045cd0b5e136e13b3e7abec7b066394d19",
+      "size": 16784
+    },
+    {
+      "path": "faculty_cache.php",
+      "sha256": "ff64d7de2e333723150b6344ad4a69f9df9cf663b9dfff9d74f1130598c75749",
+      "size": 24821
+    },
+    {
+      "path": "styles.css",
+      "sha256": "4f289be2162dab9588136d1b241df487ce822b5dd08b8670121cb3768695fc47",
+      "size": 100486
+    },
+    {
+      "path": "index.php",
+      "sha256": "b3fef36b4fdbf1c42e6c008fafa97aca15bbe823996a90182e0bd7997abad8fe",
+      "size": 1547
+    },
+    {
+      "path": "programs.php",
+      "sha256": "694e588a6eb15eb706021c82a175e1ca08ae532f178062af2b2d40faf7b8793c",
+      "size": 1610
+    },
+    {
+      "path": "challenges.php",
+      "sha256": "edf3c42cc04e324283582f8d42e78a8a29481e8f446bfe4f83bc3097817a0f84",
+      "size": 1198
+    },
+    {
+      "path": "about.php",
+      "sha256": "f1347402c8133b7954c929eb3b24736e234d6db7dfa13f189e0cd173690a48f9",
+      "size": 1400
+    },
+    {
+      "path": "integrity.php",
+      "sha256": "57ef31f7063f9b4bebeef51db5afaa281a946c2a1fa50db9b5de5f3ad35ababf",
+      "size": 1489
+    },
+    {
+      "path": "mediatheque.php",
+      "sha256": "c9fcf3eddde2656f873255eb578248f4fc19451f27de74a59f3d66fd41d544c3",
+      "size": 12696
+    },
+    {
+      "path": "archives.php",
+      "sha256": "698a80e235bd2426cddb68636c52ec3c4427d6f91df23cb7ca78df5039acb7de",
+      "size": 1173
+    },
+    {
+      "path": "faculty_sync.php",
+      "sha256": "ec451af6c812c0ff6fa92a520b034187d2bb4230343892afdb12ebbb75bc23af",
+      "size": 51799
+    },
+    {
+      "path": "contact.php",
+      "sha256": "7eb5f5d57ec72963ab95b2565905d442c29e0b47a200503435ea003eaf5ce7df",
+      "size": 1361
+    },
+    {
+      "path": "courses.php",
+      "sha256": "fed4a35bb9757af2da196a17e24586d36ef6e7c244657d3a058fbf8b88e76bca",
+      "size": 32301
+    },
+    {
+      "path": "assemblies.php",
+      "sha256": "0afdad818ea1899136e4816b3eb1186e8ab4377e912ce2d8fafd845dfdb30db0",
+      "size": 1257
+    },
+    {
+      "path": "campus.php",
+      "sha256": "bf3eb93bd35ed3215202d20c3b976e09b43d32bf0f9ba0b584155a1b1a917d5f",
+      "size": 11371
+    },
+    {
+      "path": "settings.php",
+      "sha256": "ed58acf60cdd47b4af7fb25e48e89080a625c33672d40d9d5d83e1c80e126f70",
+      "size": 22867
+    },
+    {
+      "path": "faculty.php",
+      "sha256": "9fa2539f7e1302e77bc7c7c8b6ab3da856c267c5f05084a5c40868fd04ba6e4c",
+      "size": 6498
+    },
+    {
+      "path": "news.php",
+      "sha256": "b6ecf9db02df8ac39bf907a56caebd2f5e66784951bd65bfa696ddfdb1587450",
+      "size": 1281
+    },
+    {
+      "path": "templates/faculty_hero.mustache",
+      "sha256": "f68aacb2fa023d60384a9f450ce3740f2b9159f20a3e2da13022e3aff820cfcf",
+      "size": 3598
+    },
+    {
+      "path": "templates/faculty_contact.mustache",
+      "sha256": "5ff13128cce2d8acd91a52e84a9167ac14b3904762638535f72771f4e78f44c4",
+      "size": 2720
+    },
+    {
+      "path": "templates/faculty_navigation.mustache",
+      "sha256": "9423b2d316f51132b54750b028edeef54d3b3adb75a235fe6d5b1d7a2670a306",
+      "size": 1511
+    },
+    {
+      "path": "templates/faculty_faq.mustache",
+      "sha256": "1bfbf6a319ca6da93670c0629527aef255899fe348bfcefb8da400ff6cb5aa70",
+      "size": 1338
+    },
+    {
+      "path": "templates/canon_panel.mustache",
+      "sha256": "54248c2bc26c11890135b7dc91f6f0e072717c95125d474f2a91b76d30a276fa",
+      "size": 14277
+    },
+    {
+      "path": "templates/status_badge.mustache",
+      "sha256": "69b325aa65bf2947f3c29336a7a53e51471dc358021086a735e2699300e32e8c",
+      "size": 2260
+    },
+    {
+      "path": "templates/faculty_notice.mustache",
+      "sha256": "c4b6ec23a75c16dab5d18ed3927ba12a364e55823f62c5007dbb0d16761adaea",
+      "size": 1464
+    },
+    {
+      "path": "templates/faculty_dynamic_block.mustache",
+      "sha256": "6944872b7e7c4232df967a85b89d3b844e61b1ac6938c33a2119346f29ce91a7",
+      "size": 9210
+    },
+    {
+      "path": "templates/program_card.mustache",
+      "sha256": "e4ed049e0f4146db4ba00fd724752c561ff4c03e73a07f9d169184c664785559",
+      "size": 8228
+    },
+    {
+      "path": "templates/public_page.mustache",
+      "sha256": "66cca60abd77c375b9572d94de4083593ceb3d20a25777d5a6a1faab5e4174b1",
+      "size": 21945
+    },
+    {
+      "path": "templates/faculty_course_card.mustache",
+      "sha256": "fb48ebe48baa03b0707ed024ef0053a3ed4f8f88a77f139bbcffa70c21a3a10c",
+      "size": 4265
+    },
+    {
+      "path": "templates/dashboard.mustache",
+      "sha256": "567247304c2b3cd2f574b23c611b56d84555ebc39b2ce990022bc58a4641128d",
+      "size": 13179
+    },
+    {
+      "path": "templates/player_profile.mustache",
+      "sha256": "939ad82c7280c4b1b23bbe8a2a216950485ae1929664a1e93b9d4629683b0750",
+      "size": 12014
+    },
+    {
+      "path": "templates/pathway_card.mustache",
+      "sha256": "45973bde5d78e07f7d47e6d9cdfed2c2c743b864fe470f77ed710c2362b87d04",
+      "size": 6846
+    },
+    {
+      "path": "templates/faculty_page.mustache",
+      "sha256": "2235ac2b3834e7ffcb93ccb5c30602f38d5950e4cc667386bc6de1bb318ffd62",
+      "size": 17504
+    },
+    {
+      "path": "templates/faculty_sections.mustache",
+      "sha256": "0316fdc4f56cc70937c5a57da8dd589c9dff52e86d4aeab0d728127db162768a",
+      "size": 2139
+    },
+    {
+      "path": "templates/faculty_atlas_projection.mustache",
+      "sha256": "e11fc82ca81113fa81c874b1fc666abcf6ba8664e2fb60e657467151a7f1935a",
+      "size": 4153
+    },
+    {
+      "path": "tests/voie_repository_test.php",
+      "sha256": "3ce1efbbbfda51ea23334cc0ee9c365f7881df6deeaac15270a90920d183aabe",
+      "size": 16482
+    },
+    {
+      "path": "tests/atlas_manifest_test.php",
+      "sha256": "c400f03e7e50e2ad2c18fb9a041d5ac2002eadc4ff6d0a8b4253363fce2d750f",
+      "size": 14392
+    },
+    {
+      "path": "tests/program_api_test.php",
+      "sha256": "4911f36e6090306eaf0fe4ed63a16ce42c3b896f5c09b550a29dfa367807cea1",
+      "size": 19468
+    },
+    {
+      "path": "tests/voie_validator_test.php",
+      "sha256": "f3eed55574239c071554b0ef2f8844aaaa57bc67a0098f2caab5153606080d3a",
+      "size": 21869
+    },
+    {
+      "path": "tests/pathway_api_test.php",
+      "sha256": "c28ece2b00c00de5a3dd7ba53964d37f08e7847c60c6243085c27d9976e95f9e",
+      "size": 19616
+    },
+    {
+      "path": "tests/faculty_repository_test.php",
+      "sha256": "177d993dfec64873ac8d7c59cac23357d06bba7a96934aa20abdb0b99d2eb4fd",
+      "size": 28002
+    },
+    {
+      "path": "tests/faculty_cache_test.php",
+      "sha256": "012b6ad7fcae2fe4b14e34d0a666daf23b260eadc0374586ad61ae76409b78c3",
+      "size": 17270
+    },
+    {
+      "path": "tests/faculty_manifest_test.php",
+      "sha256": "f7e821010dcd48b7ca4f0ace0badaa5fea3a1072f1622d533234b0c2e0efbce8",
+      "size": 22827
+    },
+    {
+      "path": "tests/player_profile_test.php",
+      "sha256": "51cb3de70d644e25f1430679d07d3ea005ea2f6739eebb364ddc5362e3b1da0e",
+      "size": 16410
+    },
+    {
+      "path": "tests/mediatheque_page_test.php",
+      "sha256": "046d369fc73b6c9d92ce24880dac0c20f850652a20f657572e8a9797caf5d666",
+      "size": 22039
+    },
+    {
+      "path": "tests/faculty_moodle_mapper_test.php",
+      "sha256": "bf3ca6beffc9a3e12460a2ae46ccc7675aefa7fc0aea13382382c7176c73a4b9",
+      "size": 22776
+    },
+    {
+      "path": "tests/faculty_validator_test.php",
+      "sha256": "41116e77f823b4bb7bff2dfc9e1eef2f6a20c1b02a4183ac4c19bace62554326",
+      "size": 39983
+    },
+    {
+      "path": "tests/voie_normalizer_test.php",
+      "sha256": "19ab603a7d09eb935bac9229b085fcf2bf7032953e615573fbc14ccae1ee4ffc",
+      "size": 21062
+    },
+    {
+      "path": "tests/faculty_dynamic_block_provider_test.php",
+      "sha256": "849cc7662cf763d03381519f7055aad9c77158f6d166eacb42e88aa08cdb6569",
+      "size": 29296
+    },
+    {
+      "path": "tests/faculty_registry_test.php",
+      "sha256": "3720c0c28808581d39ecfc287017097d68b8406a044dd04fbb3641dd699c0869",
+      "size": 22657
+    },
+    {
+      "path": "tests/faculty_page_builder_test.php",
+      "sha256": "e6f57f9f6b23e804cb42f8c5048fd24c8ff95199bca61cb4bfe4af2a991abb6c",
+      "size": 33659
+    },
+    {
+      "path": "atlas/atlas_schema.json",
+      "sha256": "254cb4c3f948e9df9c9de55c2ca94a0c5708deb4e251f0cdceeb6bf6be6ecded",
+      "size": 17970
+    },
+    {
+      "path": "atlas/atlas_manifest.json",
+      "sha256": "31531598683545ad20a6023f60e98534f51505b2e6de31ffb6a7082d2fd7dfca",
+      "size": 5347
+    },
+    {
+      "path": "db/events.php",
+      "sha256": "98049336706ab5d07b413c96f9da30dc331f9a98eb89b1f553b668101708255d",
+      "size": 2047
+    },
+    {
+      "path": "db/caches.php",
+      "sha256": "47b30d1034766c1a7f7262e4ede379a91ff61c9b6070c1849fe4252848996c92",
+      "size": 4057
+    },
+    {
+      "path": "db/tasks.php",
+      "sha256": "5eaefd90bf2de15cacc8d0b06f7ac20174b6f9f37d9e8184908147f5c82ca06d",
+      "size": 1324
+    },
+    {
+      "path": "db/upgrade.php",
+      "sha256": "56c3dc6b48e5a4636180118050130a757bc1d0e8204cf6cfc24a7e1f8824789a",
+      "size": 1544
+    },
+    {
+      "path": "db/hooks.php",
+      "sha256": "1edf732da9ca85d38dcb34f5e334b38ace0e1ef7a560e3439593db9868eeb0bd",
+      "size": 784
+    },
+    {
+      "path": "db/access.php",
+      "sha256": "d2d3d6a63222f1ff847debab18bb3c355835c9b0c2c1b44c86be52c5ab4e4e7a",
+      "size": 9713
+    },
+    {
+      "path": "db/services.php",
+      "sha256": "5c1b4c65ffec7d879ceb1b7ae03adec24dd23978bf003ae818d4859745a075cc",
+      "size": 8374
+    },
+    {
+      "path": "data/challenges.json",
+      "sha256": "c1cbefe3898424e1392883d9f635151aeea1ee96724c008c7187ef85c2e97f9b",
+      "size": 2353
+    },
+    {
+      "path": "data/calls.json",
+      "sha256": "95d74ba2c4d80cc8c489e700ade18e7af6ba7a2ec3df2e1308ba428344bf1673",
+      "size": 18951
+    },
+    {
+      "path": "data/archives.json",
+      "sha256": "6f1ad3211e5f4e8d54ae01018149198c05dc1bada2153f073eb7c345848af28b",
+      "size": 23568
+    },
+    {
+      "path": "data/news.json",
+      "sha256": "f1c70fbfe510e29daa60b7a6f9f9bf81ec0b318c49b8c941156f8240bb1b9a16",
+      "size": 13345
+    },
+    {
+      "path": "cli/purge_faculty_cache.php",
+      "sha256": "2054ee08edf547b4980cd404070cbbf183f09b6e4160b32798534c6adcfae1fa",
+      "size": 21871
+    },
+    {
+      "path": "cli/sync_atlas.php",
+      "sha256": "d827a2cbd14675ca7140508dbf25c6b781717cd2535b0f60d9443d9b029af107",
+      "size": 57995
+    },
+    {
+      "path": "cli/validate_faculties.php",
+      "sha256": "ae391c28b5bea9b25c41e815aa3d835c7923b4e771c819b1bcd6053f3ff8735d",
+      "size": 76035
+    },
+    {
+      "path": "lang/fr/local_uckk.php",
+      "sha256": "75880852bf44ac4ad462152b2ab8236d3a725b4ceba4c478b746ae398e88cbd5",
+      "size": 77161
+    },
+    {
+      "path": "lang/en/local_uckk.php",
+      "sha256": "28960dd715b2447654e90d8623ae6a2b00d9ce9d26efe5c41960220063f1f23c",
+      "size": 73400
+    },
+    {
+      "path": "amd/src/canon.js",
+      "sha256": "dd6b6c70b04a8c4a02b4389110bc8ce572906e96f5e4d8396a2cd0dd5750d493",
+      "size": 10538
+    },
+    {
+      "path": "amd/src/pathway.js",
+      "sha256": "094b523e6cb24b3a1bd6058bf9adc88ad2bdb902509af2018b1ae071dfcb9f33",
+      "size": 9368
+    },
+    {
+      "path": "amd/src/faculty_page.js",
+      "sha256": "8351b69e3482d0bd82b540005e62a9eee4d54739fd1a118a7cf220755b2b61e7",
+      "size": 13704
+    },
+    {
+      "path": "amd/src/profile.js",
+      "sha256": "f8afe31c72f0df89b9951ce04aaea7231dae399e10de8e7834663047960f982e",
+      "size": 8824
+    },
+    {
+      "path": "amd/src/dashboard.js",
+      "sha256": "bc8fa7d96ca00c9749eb17648fecba96fc934b36cb2e1780003a8d07429a6ec9",
+      "size": 10254
+    },
+    {
+      "path": "amd/src/faculty_dynamic_blocks.js",
+      "sha256": "0c59dbc62682f5793fd7355420331acff5db0d87f4c30074c809981bfd95cc50",
+      "size": 21631
+    },
+    {
+      "path": "amd/src/faculty_courses.js",
+      "sha256": "d99d233a6a5d2ab89f83c83e5bfc70b05303d508c25dbc931dc5772c1ca9813f",
+      "size": 19885
+    },
+    {
+      "path": "amd/src/mediatheque_explorer.js",
+      "sha256": "81ac48e95bd13d9ef0b262ba17734374efacb6e9798440a843fa387b859f9aa9",
+      "size": 26691
+    },
+    {
+      "path": "amd/src/course_explorer.js",
+      "sha256": "45e9fd2b94b6c6913d3d0ad7b155c99f9055eec1ed04457d1d3e10bf76845b23",
+      "size": 17631
+    },
+    {
+      "path": "content/faculties/metaphysique.faculty.json",
+      "sha256": "e0f9ab36b7b0e27e22d1407347b92b1f45f1a49a2e18e056ef3ca2461943c394",
+      "size": 8996
+    },
+    {
+      "path": "content/faculties/grand-jeu-social.faculty.json",
+      "sha256": "5d712014266298ae728d2381dfd9a7f1a281f61853b6f2c7a8b21da71875e05b",
+      "size": 9201
+    },
+    {
+      "path": "content/faculties/faculty_schema.json",
+      "sha256": "b48979fe7270abb6ad56115a03c0eb81d4a19e49d0d57309d8719c23f43f9d2b",
+      "size": 26666
+    },
+    {
+      "path": "content/faculties/economie.faculty.json",
+      "sha256": "5627c2b44b26e71f1b7841ed3809087ab7b05ff9e1f644625074ca9cbc06c816",
+      "size": 9248
+    },
+    {
+      "path": "content/faculties/faculty_manifest.json",
+      "sha256": "5d14148ad3cd88ddf65825ed914cd8a18c48cc05fd6093e6d9abaf657f1c50e2",
+      "size": 4176
+    },
+    {
+      "path": "content/faculties/intervention-sociale-systemes-humains.faculty.json",
+      "sha256": "ab1443fef66b8392dcb8804a06aee7c0966415c5efe6712aed8b847d49b628dd",
+      "size": 9074
+    },
+    {
+      "path": "content/faculties/ecosysteme-digital-koa.faculty.json",
+      "sha256": "3881d613ad5439098968ae7ccc4f61def62e46f30c3d241562511a7f7a72c0ae",
+      "size": 8709
+    },
+    {
+      "path": "content/faculties/linguistique-architecture-du-sens.faculty.json",
+      "sha256": "d97daeface3b82bf21b60ba96a2872a8e3c84fd073173e3c952d6135a45868ff",
+      "size": 9005
+    },
+    {
+      "path": "content/faculties/ia-gouvernable.faculty.json",
+      "sha256": "b08e17ddca32b338681dcd60eedcfbe2456bafdd2dcdd04cacfe6ba1f5e58c45",
+      "size": 9003
+    },
+    {
+      "path": "content/faculties/ecologie.faculty.json",
+      "sha256": "a719e6cd9d1b0c9a02d7c7bb765d51f2d830b8379b6b3a06474d190a8c44f032",
+      "size": 8957
+    },
+    {
+      "path": "content/faculties/sciences-politiques.faculty.json",
+      "sha256": "81a3f425e92d4859a9cc8de91eb55a864ec89475a3b7c3a18ccd8113858c2d74",
+      "size": 9101
+    },
+    {
+      "path": "content/faculties/architecture-sociotechnique.faculty.json",
+      "sha256": "b31dfa93b890d869a300bdab6deb4ef668ae37f3c8473ffa885cb2c34d8c32aa",
+      "size": 9380
+    },
+    {
+      "path": "classes/api/program_api.php",
+      "sha256": "a3cf74330765115ae3f130b01e0b8c6e3bd294671cd675b478a30598dd3c12b9",
+      "size": 28973
+    },
+    {
+      "path": "classes/api/pathway_api.php",
+      "sha256": "26ec5fc4d258fcfacdd568095d31b9b93e53d72e36e3c0a01f5ff955449c7205",
+      "size": 34646
+    },
+    {
+      "path": "classes/api/badge_api.php",
+      "sha256": "6114b29ecf25ad78580ca5856e234cc3ecc22481bd53aa8e4fef040dafa5d4b2",
+      "size": 37417
+    },
+    {
+      "path": "classes/api/profile_api.php",
+      "sha256": "9231d8129297530541eb3490cf4b8133b04a20acbacefcde5db81c355282c6cf",
+      "size": 35085
+    },
+    {
+      "path": "classes/api/competency_api.php",
+      "sha256": "67680725f845f4c76c88e687c1450faab2f82e7d592d499c9f35cda890efee9e",
+      "size": 35615
+    },
+    {
+      "path": "classes/api/canon_api.php",
+      "sha256": "b6127c12ac2f268da7c015d76509a8146ff9190b464deae3f98357fe045c3da6",
+      "size": 46261
+    },
+    {
+      "path": "classes/local/program.php",
+      "sha256": "2f08fb265ce90cb84258906ec6980bdefceee6d33302d2c8a15f0e8b1344944e",
+      "size": 27239
+    },
+    {
+      "path": "classes/local/public_pages.php",
+      "sha256": "bf53ba6b6f61c542227049b7bbf8b3c932ed6a80f9dfc4b9f102f1e4925171d8",
+      "size": 70964
+    },
+    {
+      "path": "classes/local/player_profile.php",
+      "sha256": "a21f5fb64ea0e21a0a1eba74fa666d486fc436356d269cb24a9f1568c04c6ad2",
+      "size": 35354
+    },
+    {
+      "path": "classes/local/constants.php",
+      "sha256": "f4f0ff69be93d9606dfa8f692a41b36246416b6a4b9316039cf27039cc18d95d",
+      "size": 7953
+    },
+    {
+      "path": "classes/local/canon_item.php",
+      "sha256": "99a8520beca76b1072e15d1d6b8959bc9e536b9a79330bf6bb0d0a05da66eb9a",
+      "size": 37499
+    },
+    {
+      "path": "classes/local/visibility.php",
+      "sha256": "aac875afc83afcca1cc31df45097aa7ad1fc8ac4dfd23fb05ba7cf29085142fb",
+      "size": 32298
+    },
+    {
+      "path": "classes/local/pathway.php",
+      "sha256": "c0b4535a05024b988c244c6aa078b13097a81faee0afdc13242f2d1c58805db7",
+      "size": 42392
+    },
+    {
+      "path": "classes/local/status.php",
+      "sha256": "3bb501f8ceff96521afb57ecdd40a4454a5a24dca3872ff19999cb1400a19951",
+      "size": 28217
+    },
+    {
+      "path": "classes/local/symbolic_role.php",
+      "sha256": "278ca3df1db048bbb3a1c4d7e1d85d49a543917950018fdbf40be18a3cf7d0e6",
+      "size": 41024
+    },
+    {
+      "path": "classes/local/provenance.php",
+      "sha256": "0b002a2071716893b8429e8a1fc662b07abc4ff6a1747ce2c1302bfeb817a0f6",
+      "size": 28331
+    },
+    {
+      "path": "classes/privacy/provider.php",
+      "sha256": "67dab881725df5c6a7035280e81bb80affb59bba54e659d3b37a3cfc01ff22ad",
+      "size": 33425
+    },
+    {
+      "path": "classes/form/player_profile_form.php",
+      "sha256": "332ac4dc1b28f2204908e4b0e6a59e548faf6d6da3f713932d9ca22018987bf1",
+      "size": 22965
+    },
+    {
+      "path": "classes/form/canon_item_form.php",
+      "sha256": "17510d66104cb1423dfbae3c0ea7abffb82983ffe268428330bca50a20aad9af",
+      "size": 23549
+    },
+    {
+      "path": "classes/form/pathway_form.php",
+      "sha256": "02c54eb1b7447dc267eb06593d071355ac9655ec0a051ed24351a53a75aa2ac7",
+      "size": 25745
+    },
+    {
+      "path": "classes/form/program_form.php",
+      "sha256": "398ac819ab527f8f1654c8f217b8cba51b2975dfc16fd201cb6f61b8b5d46348",
+      "size": 24331
+    },
+    {
+      "path": "classes/task/archive_completed_items.php",
+      "sha256": "57d2fd61280770aae5f7462b2fed52db999deab168017400006d8662f1f600f6",
+      "size": 17800
+    },
+    {
+      "path": "classes/task/sync_pathway_progress.php",
+      "sha256": "32f293bd4036adfc601f4067a2844c4204b52a73600caad91f4059c2ba285790",
+      "size": 24451
+    },
+    {
+      "path": "classes/task/rebuild_player_profiles.php",
+      "sha256": "f8e11269efe35de6b85a08e62d3f9d35ad09455d2d4ca1a4812fc67ed6961e0b",
+      "size": 27300
+    },
+    {
+      "path": "classes/output/dashboard.php",
+      "sha256": "9152e1cc63632e4c47e5793bfb02b93a27fd1c6a1f3b3bcc58277e2b8e5cfc2b",
+      "size": 27710
+    },
+    {
+      "path": "classes/output/faculty_page.php",
+      "sha256": "227f54f952122f9325dec483c01316b4e59f4cdf2a86148fa8eea10c9296ba73",
+      "size": 11882
+    },
+    {
+      "path": "classes/output/renderer.php",
+      "sha256": "e039e0ea12f3e78ba6ef50c261087ef518dfe5659688ed150392d8b301a312e9",
+      "size": 26557
+    },
+    {
+      "path": "classes/output/faculty_faq.php",
+      "sha256": "f85b1168a01b894f7babad8a70986ca82c6152fe20ffa853ae16ae86e49ded84",
+      "size": 5786
+    },
+    {
+      "path": "classes/output/pathway_card.php",
+      "sha256": "1cecbcbd0c3979c69a67651e66ab3fe1300e4f9e6ab18f7d71af15ede4b31149",
+      "size": 19935
+    },
+    {
+      "path": "classes/output/program_card.php",
+      "sha256": "f0df354646ebd1b54520cf4d294ce9d6e0f5fa3a265fcdc9cfad130ddff74de0",
+      "size": 22468
+    },
+    {
+      "path": "classes/output/faculty_dynamic_block.php",
+      "sha256": "b108d9786a30ab488065d21f8118b8644d56b91dacdc7137075185e7758f1279",
+      "size": 14249
+    },
+    {
+      "path": "classes/output/canon_panel.php",
+      "sha256": "ee2df56315d134220478f882095b94e2242d26a94766cb8b079c91636f9330ac",
+      "size": 29485
+    },
+    {
+      "path": "classes/output/faculty_course_card.php",
+      "sha256": "f67b8a78421e04ae048a6a1960ef6ef21ac0462a7d7b832aa08ca45ba6d9c567",
+      "size": 9204
+    },
+    {
+      "path": "classes/output/public_page.php",
+      "sha256": "456abc781fa95905ea6f48a22d7cbd53dbdf788ae740f670b7ec42e037c63ec0",
+      "size": 55945
+    },
+    {
+      "path": "classes/output/faculty_notice.php",
+      "sha256": "13dc84bd552e6237273718a47c255b05105be2fb326fa3a36067d69483678c1f",
+      "size": 8661
+    },
+    {
+      "path": "classes/external/get_pathway_status.php",
+      "sha256": "3032690eec662c486fbaf698fa5187b36b314c17a49705b9c1da5bd3ade7e55f",
+      "size": 23888
+    },
+    {
+      "path": "classes/external/search_public_courses.php",
+      "sha256": "f614fc62928fc334c07a006c358d15f8a606345a009f7638e7473d5d1968760c",
+      "size": 30394
+    },
+    {
+      "path": "classes/external/get_player_dashboard.php",
+      "sha256": "302b7fda21030fde8468f74faa6ea7019b6c4c84cb02ebf00a07a8f1543b8aa2",
+      "size": 38402
+    },
+    {
+      "path": "classes/external/get_faculty_sync_report.php",
+      "sha256": "e0d11dfc0c1cb8261f685e79e16e96e9988587e6274260bfed98271ef981f92d",
+      "size": 22847
+    },
+    {
+      "path": "classes/external/run_atlas_sync_dryrun.php",
+      "sha256": "36b1d43c8aeaa336177708a8b294a269270d99fdabed4f4982556ae7d5321575",
+      "size": 25563
+    },
+    {
+      "path": "classes/external/validate_atlas_voie.php",
+      "sha256": "a115a421fcdc997b369314696fcb4d4a64cb307967b1fee55b9e1050c4d10486",
+      "size": 24442
+    },
+    {
+      "path": "classes/external/validate_faculty_profile.php",
+      "sha256": "bed95792d7da913d4ca70801d74ff01a79453c0879b37f4e1a1065679cb63f41",
+      "size": 22470
+    },
+    {
+      "path": "classes/external/get_programs.php",
+      "sha256": "f645fd92dc2ade21a8eba8652b8bb6859d1b217380950b1ab1d7187fad2dc552",
+      "size": 19780
+    },
+    {
+      "path": "classes/external/get_faculty_public_page.php",
+      "sha256": "17d09eef65dfc9d829937ef6ff8e07764a9cbc692d6bd78bc22529c546e18fab",
+      "size": 18976
+    },
+    {
+      "path": "classes/external/submit_reflection.php",
+      "sha256": "38ba3f967b32ff60fd4a8bc848d2dd25f94b0c8e046ad7870074a1506f630c38",
+      "size": 20859
+    },
+    {
+      "path": "classes/event/canon_item_updated.php",
+      "sha256": "e910c07227a3a7626b3932b39d85c7ddf9a3bef05c8bc3b40e041c751d62d931",
+      "size": 11695
+    },
+    {
+      "path": "classes/event/pathway_created.php",
+      "sha256": "ab962fb7553689af911c177849f74939c592347be8a32a078efd389597d6d3c1",
+      "size": 7519
+    },
+    {
+      "path": "classes/event/faculty_profile_validated.php",
+      "sha256": "7b3a5a4fc4455a09af1cb7caba9fc318bdbd81415ed563387258e7aefb27f8f6",
+      "size": 8012
+    },
+    {
+      "path": "classes/event/faculty_cache_purged.php",
+      "sha256": "227d7ca5a6df995a0de24ca95e8af1ca68aff489c7364f00e9f7d274f40f8fbb",
+      "size": 10756
+    },
+    {
+      "path": "classes/event/pathway_completed.php",
+      "sha256": "f98625569f49786f29ccd687eccbf77e0e954aaa52a1f3a69869909a832dda3f",
+      "size": 9413
+    },
+    {
+      "path": "classes/event/player_profile_updated.php",
+      "sha256": "c477dbc4b70533edabb95bebe6fa360db2c76e712ec9f6fa219a32a7ede013b0",
+      "size": 8880
+    },
+    {
+      "path": "classes/event/faculty_profile_viewed.php",
+      "sha256": "d2810d6f27227cfcea08139918896fff826107f0011833d344f483c37d908615",
+      "size": 5357
+    },
+    {
+      "path": "classes/event/atlas_sync_applied.php",
+      "sha256": "c0de97e82d6a4041c17e4f6726550298d3fcf9220cb7f3d79c1cff01bc35f78e",
+      "size": 11241
+    },
+    {
+      "path": "classes/event/atlas_voie_validated.php",
+      "sha256": "9c97b76fdb7a5b30935d8d55750ad6a94b424d2109a6e844a691e48b5c949b9a",
+      "size": 8252
+    },
+    {
+      "path": "classes/event/atlas_sync_dryrun_completed.php",
+      "sha256": "76d282e8d89164e2f51b251c41939d36343a1c699ed5ce0e834f48bf0d855141",
+      "size": 8824
+    },
+    {
+      "path": "classes/local/visual/voie_signature.php",
+      "sha256": "dee75df91e69c4ffb30dc37c4885521087f6304528ad74906024a9f5240fb7cd",
+      "size": 18037
+    },
+    {
+      "path": "classes/local/atlas/atlas_cache.php",
+      "sha256": "24e061e30fb4de454fee49739478afbd1a7a7f8762df63d373b166b5bbd5327e",
+      "size": 13898
+    },
+    {
+      "path": "classes/local/atlas/voie_slugger.php",
+      "sha256": "50678e0d325dbaca3e51a3e1ef0adfdda1fa78892735613caeffda4fb6094d48",
+      "size": 18890
+    },
+    {
+      "path": "classes/local/atlas/atlas_manifest.php",
+      "sha256": "afa603c108e28e8b15892db661fbcafc6519581d4f8677b6c2572a2db339b604",
+      "size": 16835
+    },
+    {
+      "path": "classes/local/atlas/voie_normalizer.php",
+      "sha256": "76628127662cd6b78fcb888afff526e28ef3818ce12ca2750bfe9d13f5dae162",
+      "size": 20646
+    },
+    {
+      "path": "classes/local/atlas/voie_moodle_mapper.php",
+      "sha256": "b6430d471fb074c130a0b7a9bd924fa714bb193a188fa8fbdc17d03138a6d856",
+      "size": 39081
+    },
+    {
+      "path": "classes/local/atlas/voie_validator.php",
+      "sha256": "2f91bce9b8300e93c1d01c87aceed23e6aa0bf4658130b31e068942f451e0fd2",
+      "size": 31268
+    },
+    {
+      "path": "classes/local/atlas/voie_repository.php",
+      "sha256": "b25b3fccbb43ebb3b58642910eec3fb46c7afa74d245a94cdbea3430e9ee62ec",
+      "size": 21606
+    },
+    {
+      "path": "classes/local/faculty/faculty_repository.php",
+      "sha256": "77110bba409c69d59a9ccae82b99d3c22c9a43c53b530175863ddbd2ec1188cb",
+      "size": 16483
+    },
+    {
+      "path": "classes/local/faculty/faculty_normalizer.php",
+      "sha256": "daaac26cf1cabab6bda80bbcc59e2ee27dca9396587ef78619882f42645f8766",
+      "size": 36027
+    },
+    {
+      "path": "classes/local/faculty/faculty_cache.php",
+      "sha256": "d40f18abf362d55f0aee20e47e038300a4ce57a34e227426d1d505cd6d094a5e",
+      "size": 22625
+    },
+    {
+      "path": "classes/local/faculty/faculty_registry.php",
+      "sha256": "d11347b105498ead7d9ae71832288d5b2de8656d112d45013287c8a26003c4ba",
+      "size": 12878
+    },
+    {
+      "path": "classes/local/faculty/faculty_validator.php",
+      "sha256": "e0a73f55afa6c2c5c9f0e292d6af41c4ed6f53780f678f810685c14252d6cadd",
+      "size": 59038
+    },
+    {
+      "path": "classes/local/faculty/faculty_dynamic_block_provider.php",
+      "sha256": "93347643199488c3f806a6bed4f38caf0d6e5ec480805fbf5d8c49cd29fc3bae",
+      "size": 23086
+    },
+    {
+      "path": "classes/local/faculty/faculty_manifest.php",
+      "sha256": "3da24a98c958b7ca7eb557fba992dd03fee26e7d6bef05c423da55c241f5c339",
+      "size": 19227
+    },
+    {
+      "path": "classes/local/faculty/faculty_page_builder.php",
+      "sha256": "5ff4cdeee9bdd35654bdd9e22a38daff4c65b3a2dff94cb235232790598034f1",
+      "size": 38268
+    },
+    {
+      "path": "classes/local/faculty/faculty_moodle_mapper.php",
+      "sha256": "17d3e6e435ac028963c1e3fc4e3032b1414bd9e71a571a6d56fc780508ebb825",
+      "size": 35490
+    },
+    {
+      "path": "classes/local/public_pages/programs.php",
+      "sha256": "436843b7030aae75c24e81d4dba4c55d4885b7199274186863447f3a59270999",
+      "size": 21864
+    },
+    {
+      "path": "classes/local/public_pages/challenges.php",
+      "sha256": "8f48192e285c342b0f752371bda5938b652a4080374cf63b484ea71ba3351dfb",
+      "size": 4355
+    },
+    {
+      "path": "classes/local/public_pages/about.php",
+      "sha256": "9760c65141f97709ff5d70f9af9acd55cea4ac328c8ec0ebe4a8577ba4f27c65",
+      "size": 6308
+    },
+    {
+      "path": "classes/local/public_pages/integrity.php",
+      "sha256": "0dc2c83a22f9744ffa33347d0169426f424c95c652170ce2b344f86e292fbc5a",
+      "size": 3980
+    },
+    {
+      "path": "classes/local/public_pages/mediatheque.php",
+      "sha256": "e825a3c89f9d6da411fbaf71fba50fae1ae41945f984fe99570406bad316b08b",
+      "size": 7841
+    },
+    {
+      "path": "classes/local/public_pages/home.php",
+      "sha256": "faf4a1d130a8312e9f4c61e6bf99f62e46cc46abadb4fea449b719ea51c386e6",
+      "size": 10558
+    },
+    {
+      "path": "classes/local/public_pages/archives.php",
+      "sha256": "341e157208e701e9e4b45f1308d31d1ef8abf5e3091f2f478089ce33e09be3e2",
+      "size": 4373
+    },
+    {
+      "path": "classes/local/public_pages/contact.php",
+      "sha256": "87300b68a6d1d17dee6722a277c5de00901b1ebbe83931b08b9f8f5527cdf9d7",
+      "size": 4375
+    },
+    {
+      "path": "classes/local/public_pages/courses.php",
+      "sha256": "e56436c434b8e66da8a7478c34f9a7cb7160965ced50710eab66c696ec50b00d",
+      "size": 2998
+    },
+    {
+      "path": "classes/local/public_pages/assemblies.php",
+      "sha256": "1b9489d5465746a64b24f0b515e668efc1343d93f2c85f29664e07cd9814e04f",
+      "size": 4209
+    },
+    {
+      "path": "classes/local/public_pages/news.php",
+      "sha256": "f097cbd4484b7104789ec67b8f111b21c901db489356f3a5c28c91280b149537",
+      "size": 3894
+    },
+    {
+      "path": "classes/local/faculty/dynamic/moodle_forum_provider.php",
+      "sha256": "21399c408faf63c600e9697669d05f7439d9bb178add08c9408fbf1879686df2",
+      "size": 14847
+    },
+    {
+      "path": "classes/local/faculty/dynamic/moodle_calendar_provider.php",
+      "sha256": "546fe932592a3f4761ca210f6774e9b7d5ddcf4df1076cab0e2542a811f24953",
+      "size": 13500
+    },
+    {
+      "path": "classes/local/faculty/dynamic/local_uckk_manual_provider.php",
+      "sha256": "6a9bb7186a60d9a41e92b1091345746a6290c285592c0cab2de109704081385d",
+      "size": 11199
+    },
+    {
+      "path": "classes/local/faculty/dynamic/moodle_category_provider.php",
+      "sha256": "3fa300df80abd507112e55be9142ff670d28b230f8fda74df64670615ba98aa0",
+      "size": 13498
+    },
+    {
+      "path": "classes/local/faculty/dynamic/local_uckk_news_provider.php",
+      "sha256": "98222164cd8245d207d0018e2a567af8178b483e4425b8e90d840b2e1ff49951",
+      "size": 8112
+    },
+    {
+      "path": "classes/local/faculty/dynamic/none_provider.php",
+      "sha256": "f0f5e035d9b73fa80c2ca99b84c0a8b2b10957cde551232c5c5019fc0f544ac5",
+      "size": 2063
+    },
+    {
+      "path": "classes/local/faculty/dynamic/provider_interface.php",
+      "sha256": "edd1708de7188a91f7edbb021035c5957c1a6cf33ea8a50834c9d4c8d1442af1",
+      "size": 2498
+    },
+    {
+      "path": "atlas/voies/voie_ecosysteme_digital_koa.json",
+      "sha256": "c59f9714507b04ac8c9c5d39881a0636b1328fa9a351b2cebdf13fd38a9d0686",
+      "size": 111434
+    },
+    {
+      "path": "atlas/voies/voie_linguistique_architecture_du_sens.json",
+      "sha256": "5de1a2e6ab0c731523607428331be477634f9cb5e2041d72ab830167c5c92aa1",
+      "size": 110553
+    },
+    {
+      "path": "atlas/voies/voie_grand_jeu_social.json",
+      "sha256": "46cbd98326700858645dc5f98ffbccc42b75183d21af0e59099fe459df85870b",
+      "size": 111924
+    },
+    {
+      "path": "atlas/voies/voie_economie.json",
+      "sha256": "31cc386e05cdf8216af4621d55d5ed00fdda688c217ea9433d396a20eae3b9ec",
+      "size": 109910
+    },
+    {
+      "path": "atlas/voies/voie_intervention_sociale_systemes_humains.json",
+      "sha256": "b97e44ae959acd4c225c3bf51f5f2e5fe383688c3c5fc931b2c0155c6bd2777e",
+      "size": 107332
+    },
+    {
+      "path": "atlas/voies/voie_sciences_politiques.json",
+      "sha256": "4ab1c5f54a3cce0fa2919a67a91dd43a8efaa8324c022d0923e7e4c582b28384",
+      "size": 111766
+    },
+    {
+      "path": "atlas/voies/voie_ecologie.json",
+      "sha256": "e59fae685d3b71b52c73f505b95e24263817154f44e6570c335af2987b78ae1c",
+      "size": 115042
+    },
+    {
+      "path": "atlas/voies/voie_metaphysique.json",
+      "sha256": "6b820bb81d4528401af29996c8365ef8ec8fa4135c30996d7bd2e70cc9d3d291",
+      "size": 110952
+    },
+    {
+      "path": "atlas/voies/voie_ia_gouvernable.json",
+      "sha256": "c27528300051646c84b7e90977dbc673b2819f59c4c284baad7c7ee31348c559",
+      "size": 111402
+    },
+    {
+      "path": "atlas/voies/voie_architecture_sociotechnique.json",
+      "sha256": "c5568b2a913b34205881849c6dae3c3e2928a3568ef24c11594644fd264bbe96",
+      "size": 108831
+    },
+    {
+      "path": "tests/behat/faculty_admin_validation.feature",
+      "sha256": "e0430e02470f590fefdf5f58658923743dd72ee62d980a8ce3a220b579eec1f9",
+      "size": 10281
+    },
+    {
+      "path": "tests/behat/faculty_sync_dryrun.feature",
+      "sha256": "8431470745068611b77eb0b715edb62aaf858309ff5bddaf4094917f67b313f4",
+      "size": 10589
+    },
+    {
+      "path": "tests/behat/faculty_public_pages.feature",
+      "sha256": "6a77a3ca2546ebee4f327f5685649c7b89787584faf42359acde532b0445e19a",
+      "size": 4152
+    },
+    {
+      "path": "tests/behat/faculty_dynamic_blocks.feature",
+      "sha256": "653d683b751113d1bc233a80ee483a9b2c0f87371aafb2992ba81d0dc5b55d96",
+      "size": 7554
+    },
+    {
+      "path": "tests/behat/faculty_hidden_pages.feature",
+      "sha256": "be4403087d65b2184c7b7891854690275e334acff4386b6d53ce1b547644c72e",
+      "size": 6555
+    },
+    {
+      "path": "tests/behat/local_uckk.feature",
+      "sha256": "5e2cd101700bc385b31303d038fa0b7f3fcf91f6e6aec1a6edd0be3a815c9960",
+      "size": 8800
+    },
+    {
+      "path": "tests/behat/mediatheque_public_page.feature",
+      "sha256": "27028d9dca215a72031251bede206747293b45956b27b97f09d8241380f6a24c",
+      "size": 3405
+    },
+    {
+      "path": "templates/public/nav.mustache",
+      "sha256": "90233a10447ea5ecc15b33e89518cc881921490fdb4b9f58e18f10b8ab1f2266",
+      "size": 2039
+    },
+    {
+      "path": "templates/public/quicklinks.mustache",
+      "sha256": "940bfdb7e5f3396cc63bad3cfac41939eb736ac365b9efe0bbb6243f777ec207",
+      "size": 1761
+    },
+    {
+      "path": "templates/public/aside.mustache",
+      "sha256": "8f1851ca74cb1c2b889131c64bd8d96cc705a73d34f8557b07d98614c8fe43b4",
+      "size": 1562
+    },
+    {
+      "path": "templates/public/metadata.mustache",
+      "sha256": "574ae8bfa9e9b327357d2338720061f558e03355461626e9ccc328080064efe5",
+      "size": 1657
+    },
+    {
+      "path": "templates/public/cta.mustache",
+      "sha256": "efd6ece777101c6eb6dacbb8bd2dbf956741e77a4c839a9a952ead6bbf3ee8c9",
+      "size": 2059
+    },
+    {
+      "path": "templates/public/sections.mustache",
+      "sha256": "d3d0065023a5ac05ec2a0414a2d9692a8756f4c660ac7fb685c238229af68e5b",
+      "size": 3753
+    },
+    {
+      "path": "templates/public/notices.mustache",
+      "sha256": "6fd2707e4746284f036436c2bd7685d05c6b6c1c647a662830c901b39d0d8510",
+      "size": 2089
+    },
+    {
+      "path": "templates/public/hero.mustache",
+      "sha256": "b55dd0b4a52bb9df6a44c6496a1dbf102588ffd3fc704134f58290599d61f171",
+      "size": 1507
+    },
+    {
+      "path": "templates/public/cards.mustache",
+      "sha256": "c0a4bccd078d4adcbe676fd720c1d7464a3cacd94e64b9dbd8c57e0d05eed7e1",
+      "size": 2934
+    },
+    {
+      "path": "templates/pages/home_feature.mustache",
+      "sha256": "da6d9be8c68eba2a7ca5a18c21dde0dd4edaa129bc40d7aec4e1e85987fc8f67",
+      "size": 6676
+    },
+    {
+      "path": "templates/pages/mediatheque_item.mustache",
+      "sha256": "7dec0fda896b991d747f7c2b9481414f2c3d1add12a4440a888c2a3cd3941f3b",
+      "size": 15018
+    },
+    {
+      "path": "templates/pages/course_explorer.mustache",
+      "sha256": "4ea75806665f42e9444faa9c1a2eed1d1cfd9a5205faced7cfa39d4ea8cc62cf",
+      "size": 10983
+    }
+  ]
+}

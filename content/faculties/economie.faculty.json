@@ -1,0 +1,234 @@
+{
+  "schema_version": "UCKK-FACULTY-0.1",
+  "faculty_id": "faculty_economie",
+  "voie_id": "voie_economie",
+  "slug": "economie",
+  "status": "published",
+  "visibility": "public",
+  "source_atlas": {
+    "file": "voie_economie.json",
+    "schema_version_expected": "UCC-ATLAS-1.0",
+    "sync_mode": "read_only"
+  },
+  "moodle": {
+    "category_id": null,
+    "category_idnumber": "UCKK-EC",
+    "course_prefix": "EC",
+    "public_course_listing": true,
+    "enrolment_visibility": "public_info_only",
+    "hub_course_idnumber": "EC-HUB"
+  },
+  "identity": {
+    "eyebrow": "UCC · Ethikos · Gouverner",
+    "name": "Voie de l’Économie, du travail et de la justice sociale",
+    "short_name": "Économie, travail et justice sociale",
+    "title_symbolique": "Analyste du travail, de la valeur et de la justice",
+    "domain": "Économie sociale et doctrine sociale",
+    "level": "Maîtrise progressive du corpus",
+    "faculty_role": "Explorer travail, propriété, pauvreté, échange, don, justice sociale et responsabilité économique à travers les sources et positions du corpus catholique.",
+    "one_sentence": "Présenter les concepts et désaccords de manière sourcée, sans convertir une tradition sociale en consigne partisane ou programme électoral."
+  },
+  "seo": {
+    "title": "Voie de l’Économie, du travail et de la justice sociale — UCC",
+    "description": "Explorer travail, propriété, pauvreté, échange, don, justice sociale et responsabilité économique à travers les sources et positions du corpus catholique.",
+    "keywords": [
+      "UCC",
+      "Univers-Cité Catho",
+      "Ethikos",
+      "Gouverner",
+      "Économie sociale et doctrine sociale",
+      "Kristal catholique"
+    ]
+  },
+  "hero": {
+    "title": "Voie de l’Économie, du travail et de la justice sociale",
+    "subtitle": "Analyser une question économique en distinguant faits, concepts normatifs, sources doctrinales, options institutionnelles et effets documentés.",
+    "summary": "Cette voie appartient à l’Univers-Cité Catho (UCC) et à la porte Ethikos — Gouverner. Elle explore le Kristal catholique par des cours conceptuels reliés à la Médiathèque et aux évaluations CertifiKation.",
+    "primary_cta": {
+      "label": "Explorer la voie",
+      "target": "#programme"
+    },
+    "secondary_cta": {
+      "label": "Accéder aux cours",
+      "target": "#cours-moodle"
+    }
+  },
+  "navigation": [
+    {
+      "label": "Présentation",
+      "target": "#presentation"
+    },
+    {
+      "label": "Parcours",
+      "target": "#programme"
+    },
+    {
+      "label": "Cours",
+      "target": "#cours-moodle"
+    },
+    {
+      "label": "Projet final",
+      "target": "#projet-final"
+    },
+    {
+      "label": "Éthique",
+      "target": "#ethique"
+    },
+    {
+      "label": "Annonces",
+      "target": "#annonces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presentation",
+      "type": "text",
+      "title": "Question et domaine de la voie",
+      "body": "Explorer travail, propriété, pauvreté, échange, don, justice sociale et responsabilité économique à travers les sources et positions du corpus catholique."
+    },
+    {
+      "id": "programme",
+      "type": "text",
+      "title": "Un parcours aligné sur le Kristal",
+      "body": "Présenter les concepts et désaccords de manière sourcée, sans convertir une tradition sociale en consigne partisane ou programme électoral. Les cours sont des itinéraires pédagogiques dans le même corpus sémantique, et non des silos indépendants."
+    },
+    {
+      "id": "cours",
+      "type": "callout",
+      "title": "Explorer les cours",
+      "body": "Chaque cours articule un concept maître, des thèmes Kristal, des ressources de la Médiathèque, un artefact de maîtrise et des critères de passage."
+    },
+    {
+      "id": "certification",
+      "type": "text",
+      "title": "Lien avec CertifiKation",
+      "body": "Les concepts et sources mobilisés par la voie peuvent alimenter des examens de connaissance, d’explication, d’application et d’argumentation dans CertifiKation."
+    },
+    {
+      "id": "projet-final",
+      "type": "text",
+      "title": "Projet intégrateur",
+      "body": "Le projet final consiste à réaliser : Projet : dossier d’économie sociale catholique."
+    },
+    {
+      "id": "ethique",
+      "type": "notice",
+      "title": "Provenance et responsabilité",
+      "body": "L’UCC distingue les sources, les positions documentées, les interprétations, les niveaux de certitude et les applications. Le Kristal demeure un corpus structuré, non une autorité automatique."
+    }
+  ],
+  "atlas_projection": {
+    "show_definition_courte": true,
+    "show_angle_fondamental": true,
+    "show_competence_centrale": true,
+    "show_seuils_progression": true,
+    "show_courses": true,
+    "show_course_codes": true,
+    "show_concept_maitre": true,
+    "show_concepts_associes": false,
+    "show_artefacts": true,
+    "show_criteres_passage": false,
+    "show_projet_final": true,
+    "show_limites_ethiques": true,
+    "show_relations_intervoies": true,
+    "show_tags": false
+  },
+  "dynamic_blocks": [
+    {
+      "id": "annonces",
+      "type": "announcements",
+      "title": "Annonces de la Voie",
+      "source": {
+        "provider": "moodle_forum",
+        "course_idnumber": "EC-HUB",
+        "forum_name": "Annonces"
+      },
+      "limit": 5,
+      "visibility": "public",
+      "empty_state": "Aucune actualité publique pour « Voie de l’Économie, du travail et de la justice sociale » pour le moment."
+    },
+    {
+      "id": "evenements",
+      "type": "events",
+      "title": "Événements publics",
+      "source": {
+        "provider": "moodle_calendar",
+        "category_idnumber": "UCKK-EC"
+      },
+      "limit": 5,
+      "visibility": "public",
+      "empty_state": "Aucune actualité publique pour « Voie de l’Économie, du travail et de la justice sociale » pour le moment."
+    },
+    {
+      "id": "cours-moodle",
+      "type": "moodle_course_list",
+      "title": "Accéder aux cours",
+      "source": {
+        "provider": "moodle_category",
+        "category_idnumber": "UCKK-EC"
+      },
+      "limit": 10,
+      "visibility": "public",
+      "empty_state": "Aucune actualité publique pour « Voie de l’Économie, du travail et de la justice sociale » pour le moment."
+    }
+  ],
+  "featured_blocks": [
+    {
+      "type": "principle",
+      "title": "Ressources avant promesses",
+      "body": "Toute proposition économique doit rendre visibles ses ressources, ses coûts, ses dépendances, ses bénéficiaires, ses risques de capture et ses conditions de soutenabilité."
+    },
+    {
+      "type": "method",
+      "title": "Lire les flux",
+      "body": "La méthode centrale consiste à cartographier qui contribue, qui capte, qui dépend, qui décide, qui assume le risque et qui peut contester les règles."
+    },
+    {
+      "type": "ethics",
+      "title": "Ne pas transformer l’utilité en exploitation",
+      "body": "La viabilité économique ne suffit pas : un modèle doit aussi rester lisible, contestable, réparable et compatible avec la dignité des personnes concernées."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que propose cette voie?",
+      "answer": "Explorer travail, propriété, pauvreté, échange, don, justice sociale et responsabilité économique à travers les sources et positions du corpus catholique."
+    },
+    {
+      "question": "Comment cette voie utilise-t-elle le Kristal?",
+      "answer": "Chaque cours relie son concept maître à des thèmes du Kristal catholique et conserve la provenance des sources, positions et niveaux de certitude."
+    },
+    {
+      "question": "À quelle porte de Konnaxion appartient-elle?",
+      "answer": "Cette voie relève principalement de Ethikos — Gouverner, tout en restant reliée aux autres voies UCC par les concepts partagés du corpus."
+    },
+    {
+      "question": "Que signifie le projet final?",
+      "answer": "Projet intégrateur de la voie « Économie, travail et justice sociale » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à Ethikos."
+    }
+  ],
+  "contact": {
+    "label": "Continuer l’exploration",
+    "body": "Pour commencer, explorez les cours publics de cette voie, puis suivez les concepts associés dans le Kristal et la Médiathèque UCC.",
+    "email": "",
+    "cta": {
+      "label": "Accéder aux cours",
+      "target": "#cours-moodle"
+    }
+  },
+  "governance": {
+    "owner": "local_uckk",
+    "editorial_status": "approved",
+    "last_reviewed": null,
+    "review_notes": "Profil éditorial UCC. Les identifiants techniques historiques sont conservés pour compatibilité Atlas/Moodle.",
+    "public_claims_guardrails": [
+      "Présenter cette Voie comme un parcours public de savoir, de lecture économique et d’apprentissage ouvert.",
+      "Ne pas afficher de progression, notes ou données privées d’étudiants.",
+      "Ne pas transformer le titre symbolique Architecte d’opportunités en titre professionnel ou statut officiel."
+    ]
+  },
+  "cache": {
+    "enabled": true,
+    "ttl_seconds": 3600
+  }
+}

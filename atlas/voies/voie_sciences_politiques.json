@@ -1,0 +1,3290 @@
+{
+  "schema_version": "UCC-ATLAS-1.0",
+  "voie_id": "voie_sciences_politiques",
+  "code": "SP",
+  "nom": "Voie du Droit, de la politique et du bien commun",
+  "domaine_operatoire": "Droit, institutions et gouvernance",
+  "niveau_vise": "Puissance opératoire",
+  "titre_symbolique": "Analyste du bien commun et des institutions",
+  "parchemin": "Parchemin UCC — Droit, politique et bien commun",
+  "definition_courte": "Étudier autorité, loi, droits, subsidiarité, institutions, guerre, paix et prudence politique à partir du corpus catholique et de cas documentés.",
+  "angle_fondamental": "Distinguer doctrine, histoire, données empiriques, arguments et choix de politique publique; ne jamais transformer le cours en consigne électorale.",
+  "competence_centrale": "Comparer des positions politiques et juridiques documentées, identifier leurs principes et effets, et argumenter sans effacer les incertitudes ni les désaccords.",
+  "seuils_progression": [
+    {
+      "seuil_id": "orientation",
+      "nom": "Orientation",
+      "fonction": "Acquérir le vocabulaire, les repères et les distinctions fondamentales de la voie."
+    },
+    {
+      "seuil_id": "lecture_sources",
+      "nom": "Lecture des sources",
+      "fonction": "Relier concepts, positions et arguments à leur provenance et à leur contexte."
+    },
+    {
+      "seuil_id": "synthese_application",
+      "nom": "Synthèse et application",
+      "fonction": "Construire une synthèse argumentée ou un artefact documenté mobilisant plusieurs parties du corpus."
+    }
+  ],
+  "cours_conceptuels": [
+    {
+      "cours_id": "SP101",
+      "ordre": 1,
+      "nom": "Autorité, légitimité et bien commun",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_autorite_et_bien_commun",
+        "nom": "Autorité et bien commun",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier autorité et bien commun à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier autorité et bien commun aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_politique",
+          "nom": "Politique",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_bien",
+          "nom": "Bien",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "note_deliberation",
+        "nom": "Dossier — Autorité, légitimité et bien commun",
+        "description": "Produire un travail sourcé sur « Autorité, légitimité et bien commun » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:autorite",
+            "urn:theophile:theme:politique",
+            "urn:theophile:theme:bien",
+            "urn:theophile:theme:personne_et_communaute"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP101"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-101",
+      "legacy_course_id": "SP101",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:autorite",
+            "label": "autorite",
+            "role": "core",
+            "assertion_count": 8
+          },
+          {
+            "theme_ref": "urn:theophile:theme:politique",
+            "label": "politique",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:bien",
+            "label": "bien",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A006",
+            "B008",
+            "B015",
+            "D012",
+            "H010",
+            "H011",
+            "H012",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "N002",
+            "P003",
+            "S004",
+            "T003",
+            "T004",
+            "V002",
+            "V006",
+            "V007"
+          ],
+          "source_ids": [
+            "aug_city",
+            "cdf1998",
+            "dce",
+            "dv",
+            "francis_testament",
+            "jn13",
+            "lg",
+            "maritain_person",
+            "mc10",
+            "newman_conscience",
+            "st1005",
+            "th_law"
+          ],
+          "argument_refs": [
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "politique"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "politique"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 84,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 19,
+          "source_count": 12,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Autorité, légitimité et bien commun » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer autorite dans le contexte du cours.",
+          "Analyser des sources et positions reliant autorite à politique, bien.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Autorité, légitimité et bien commun."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:autorite",
+          "urn:theophile:theme:politique",
+          "urn:theophile:theme:bien",
+          "urn:theophile:theme:personne_et_communaute"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q01",
+            "Q38",
+            "Q42",
+            "Q52",
+            "Q53",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G020",
+            "G024",
+            "G034",
+            "G035",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP102",
+      "ordre": 2,
+      "nom": "Loi, loi naturelle et institutions",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_loi_et_institution",
+        "nom": "Loi et institution",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier loi et institution à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier loi et institution aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_loi_naturelle",
+          "nom": "Loi naturelle",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_autorite",
+          "nom": "Autorite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_normative",
+        "nom": "Dossier — Loi, loi naturelle et institutions",
+        "description": "Produire un travail sourcé sur « Loi, loi naturelle et institutions » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:loi",
+            "urn:theophile:theme:loi_naturelle",
+            "urn:theophile:theme:justice",
+            "urn:theophile:theme:autorite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP102"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-102",
+      "legacy_course_id": "SP102",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:loi",
+            "label": "loi",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:loi_naturelle",
+            "label": "loi_naturelle",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:autorite",
+            "label": "autorite",
+            "role": "context",
+            "assertion_count": 8
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B008",
+            "B015",
+            "D012",
+            "H066",
+            "H067",
+            "H068",
+            "H069",
+            "H070",
+            "H071",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "N002",
+            "S004",
+            "V002",
+            "V006",
+            "V007"
+          ],
+          "source_ids": [
+            "cdf1998",
+            "dv",
+            "francis_testament",
+            "jn13",
+            "lg",
+            "mc10",
+            "newman_conscience",
+            "st2090",
+            "st2094",
+            "st3058",
+            "st3061"
+          ],
+          "argument_refs": [
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi",
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi",
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 80,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 19,
+          "source_count": 11,
+          "argument_count": 4,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Loi, loi naturelle et institutions » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer loi dans le contexte du cours.",
+          "Analyser des sources et positions reliant loi à loi naturelle, justice.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Loi, loi naturelle et institutions."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:loi",
+          "urn:theophile:theme:loi_naturelle",
+          "urn:theophile:theme:justice",
+          "urn:theophile:theme:autorite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q38",
+            "Q01",
+            "Q36",
+            "Q39",
+            "Q52"
+          ],
+          "argument_ids": [
+            "G020",
+            "G018",
+            "G021",
+            "G034"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP103",
+      "ordre": 3,
+      "nom": "Subsidiarité, solidarité et corps intermédiaires",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_subsidiarite",
+        "nom": "Subsidiarité",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier subsidiarité à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier subsidiarité aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_justice_sociale",
+          "nom": "Justice sociale",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "cas_gouvernance",
+        "nom": "Dossier — Subsidiarité, solidarité et corps intermédiaires",
+        "description": "Produire un travail sourcé sur « Subsidiarité, solidarité et corps intermédiaires » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:subsidiarite",
+            "urn:theophile:theme:personne_et_communaute",
+            "urn:theophile:theme:justice_sociale",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP103"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-103",
+      "legacy_course_id": "SP103",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:subsidiarite",
+            "label": "subsidiarite",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice_sociale",
+            "label": "justice_sociale",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H049",
+            "H050",
+            "H051",
+            "H126",
+            "H127",
+            "H128",
+            "H129",
+            "H130",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "H227",
+            "H228",
+            "H229",
+            "H230"
+          ],
+          "source_ids": [
+            "ambrose",
+            "chrysostom",
+            "maritain_person",
+            "qa",
+            "st2006"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G025",
+              "title": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q43",
+              "question": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 76,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 16,
+          "source_count": 5,
+          "argument_count": 6,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Subsidiarité, solidarité et corps intermédiaires » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer subsidiarite dans le contexte du cours.",
+          "Analyser des sources et positions reliant subsidiarite à personne et communaute, justice sociale.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Subsidiarité, solidarité et corps intermédiaires."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:subsidiarite",
+          "urn:theophile:theme:personne_et_communaute",
+          "urn:theophile:theme:justice_sociale",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q37",
+            "Q40",
+            "Q42",
+            "Q43",
+            "Q50",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G019",
+            "G022",
+            "G024",
+            "G025",
+            "G032",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP104",
+      "ordre": 4,
+      "nom": "Droits, liberté religieuse et pluralisme",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_droits_et_liberte",
+        "nom": "Droits et liberté",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier droits et liberté à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier droits et liberté aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_liberte",
+          "nom": "Liberte",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_religions",
+          "nom": "Religions",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "memo_droit",
+        "nom": "Dossier — Droits, liberté religieuse et pluralisme",
+        "description": "Produire un travail sourcé sur « Droits, liberté religieuse et pluralisme » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:droits_et_paix",
+            "urn:theophile:theme:liberte",
+            "urn:theophile:theme:religions",
+            "urn:theophile:theme:justice"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP104"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-104",
+      "legacy_course_id": "SP104",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:droits_et_paix",
+            "label": "droits_et_paix",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:liberte",
+            "label": "liberte",
+            "role": "context",
+            "assertion_count": 6
+          },
+          {
+            "theme_ref": "urn:theophile:theme:religions",
+            "label": "religions",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A001",
+            "B023",
+            "H037",
+            "H038",
+            "H039",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H231",
+            "H232",
+            "H233",
+            "H234",
+            "H235",
+            "V009",
+            "V014",
+            "V015"
+          ],
+          "source_ids": [
+            "aug_grace",
+            "dh",
+            "ga5",
+            "na",
+            "pt",
+            "st1083",
+            "st3058",
+            "st3061"
+          ],
+          "argument_refs": [
+            {
+              "id": "G036",
+              "title": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "droits_et_paix",
+                "liberte",
+                "religions"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "droits_et_paix",
+                "justice"
+              ]
+            },
+            {
+              "id": "G011",
+              "title": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "G026",
+              "title": "Les peuples non chrétiens possèdent-ils des droits ?",
+              "matched_themes": [
+                "droits_et_paix"
+              ]
+            },
+            {
+              "id": "G027",
+              "title": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "droits_et_paix"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q54",
+              "question": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "droits_et_paix",
+                "liberte",
+                "religions"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "droits_et_paix",
+                "justice"
+              ]
+            },
+            {
+              "id": "Q07",
+              "question": "Augustin nie-t-il toute liberté humaine ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "Q29",
+              "question": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "Q44",
+              "question": "Les peuples non chrétiens possèdent-ils des droits ?",
+              "matched_themes": [
+                "droits_et_paix"
+              ]
+            },
+            {
+              "id": "Q45",
+              "question": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "droits_et_paix"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 79,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 18,
+          "source_count": 8,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Droits, liberté religieuse et pluralisme » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer droits et paix dans le contexte du cours.",
+          "Analyser des sources et positions reliant droits et paix à liberte, religions.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Droits, liberté religieuse et pluralisme."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:droits_et_paix",
+          "urn:theophile:theme:liberte",
+          "urn:theophile:theme:religions",
+          "urn:theophile:theme:justice"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q54",
+            "Q39",
+            "Q07",
+            "Q29",
+            "Q44",
+            "Q45"
+          ],
+          "argument_ids": [
+            "G036",
+            "G021",
+            "G011",
+            "G026",
+            "G027"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP105",
+      "ordre": 5,
+      "nom": "Représentation, participation et décision collective",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_participation_politique",
+        "nom": "Participation politique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier participation politique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier participation politique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_autorite",
+          "nom": "Autorite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_prudence",
+          "nom": "Prudence",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_parties_prenantes",
+        "nom": "Dossier — Représentation, participation et décision collective",
+        "description": "Produire un travail sourcé sur « Représentation, participation et décision collective » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:politique",
+            "urn:theophile:theme:autorite",
+            "urn:theophile:theme:prudence",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP105"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-105",
+      "legacy_course_id": "SP105",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:politique",
+            "label": "politique",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:autorite",
+            "label": "autorite",
+            "role": "context",
+            "assertion_count": 8
+          },
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A006",
+            "B008",
+            "B015",
+            "D012",
+            "H049",
+            "H050",
+            "H051",
+            "H074",
+            "H075",
+            "H076",
+            "N002",
+            "P003",
+            "S004",
+            "T003",
+            "T004",
+            "V002",
+            "V006",
+            "V007"
+          ],
+          "source_ids": [
+            "aug_city",
+            "cdf1998",
+            "dce",
+            "dv",
+            "francis_testament",
+            "jn13",
+            "lg",
+            "mc10",
+            "newman_conscience",
+            "st2006",
+            "st3047",
+            "th_law"
+          ],
+          "argument_refs": [
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "politique"
+              ]
+            },
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "politique"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 82,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 18,
+          "source_count": 12,
+          "argument_count": 5,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Représentation, participation et décision collective » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer politique dans le contexte du cours.",
+          "Analyser des sources et positions reliant politique à autorite, prudence.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Représentation, participation et décision collective."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:politique",
+          "urn:theophile:theme:autorite",
+          "urn:theophile:theme:prudence",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q01",
+            "Q36",
+            "Q37",
+            "Q38",
+            "Q52",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G018",
+            "G019",
+            "G020",
+            "G034",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP106",
+      "ordre": 6,
+      "nom": "Église, État et institutions publiques",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_religion_et_institutions",
+        "nom": "Religion et institutions",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier religion et institutions à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier religion et institutions aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_religions",
+          "nom": "Religions",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_autorite",
+          "nom": "Autorite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_loi",
+          "nom": "Loi",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "comparaison_institutions",
+        "nom": "Dossier — Église, État et institutions publiques",
+        "description": "Produire un travail sourcé sur « Église, État et institutions publiques » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:politique",
+            "urn:theophile:theme:religions",
+            "urn:theophile:theme:autorite",
+            "urn:theophile:theme:loi"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP106"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-106",
+      "legacy_course_id": "SP106",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:politique",
+            "label": "politique",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:religions",
+            "label": "religions",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:autorite",
+            "label": "autorite",
+            "role": "context",
+            "assertion_count": 8
+          },
+          {
+            "theme_ref": "urn:theophile:theme:loi",
+            "label": "loi",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A006",
+            "B008",
+            "B015",
+            "D012",
+            "H066",
+            "H067",
+            "H068",
+            "N002",
+            "P003",
+            "S004",
+            "T003",
+            "T004",
+            "V002",
+            "V006",
+            "V007",
+            "V014",
+            "V015"
+          ],
+          "source_ids": [
+            "aug_city",
+            "cdf1998",
+            "dce",
+            "dv",
+            "francis_testament",
+            "jn13",
+            "lg",
+            "mc10",
+            "na",
+            "newman_conscience",
+            "st2090",
+            "th_law"
+          ],
+          "argument_refs": [
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi",
+                "politique"
+              ]
+            },
+            {
+              "id": "G034",
+              "title": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "G036",
+              "title": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "religions"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi",
+                "politique"
+              ]
+            },
+            {
+              "id": "Q01",
+              "question": "Tous les propos d’un pape sont-ils des dogmes ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q52",
+              "question": "Comment une tradition peut-elle développer ses doctrines ?",
+              "matched_themes": [
+                "autorite"
+              ]
+            },
+            {
+              "id": "Q54",
+              "question": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "religions"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 78,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 17,
+          "source_count": 12,
+          "argument_count": 4,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Église, État et institutions publiques » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer politique dans le contexte du cours.",
+          "Analyser des sources et positions reliant politique à religions, autorite.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Église, État et institutions publiques."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:politique",
+          "urn:theophile:theme:religions",
+          "urn:theophile:theme:autorite",
+          "urn:theophile:theme:loi"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q38",
+            "Q01",
+            "Q52",
+            "Q54",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G020",
+            "G034",
+            "G036",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP107",
+      "ordre": 7,
+      "nom": "Colonisation, pouvoir et réception historique",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_pouvoir_et_colonisation",
+        "nom": "Pouvoir et colonisation",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier pouvoir et colonisation à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier pouvoir et colonisation aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_reception",
+          "nom": "Reception",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_dignite",
+          "nom": "Dignite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_historique",
+        "nom": "Dossier — Colonisation, pouvoir et réception historique",
+        "description": "Produire un travail sourcé sur « Colonisation, pouvoir et réception historique » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:politique_et_colonisation",
+            "urn:theophile:theme:reception",
+            "urn:theophile:theme:justice",
+            "urn:theophile:theme:dignite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP107"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-107",
+      "legacy_course_id": "SP107",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:politique_et_colonisation",
+            "label": "politique_et_colonisation",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:reception",
+            "label": "reception",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "E005",
+            "E006",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H153",
+            "H154",
+            "H155",
+            "H156",
+            "H157"
+          ],
+          "source_ids": [
+            "nyssa",
+            "st3058",
+            "st3061",
+            "teilhard_warning",
+            "vitoria"
+          ],
+          "argument_refs": [
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G026",
+              "title": "Les peuples non chrétiens possèdent-ils des droits ?",
+              "matched_themes": [
+                "politique_et_colonisation"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q09",
+              "question": "François a-t-il réhabilité toute la pensée de Teilhard ?",
+              "matched_themes": [
+                "reception"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q44",
+              "question": "Les peuples non chrétiens possèdent-ils des droits ?",
+              "matched_themes": [
+                "politique_et_colonisation"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 60,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 16,
+          "source_count": 5,
+          "argument_count": 2,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Colonisation, pouvoir et réception historique » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer politique et colonisation dans le contexte du cours.",
+          "Analyser des sources et positions reliant politique et colonisation à reception, justice.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Colonisation, pouvoir et réception historique."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:politique_et_colonisation",
+          "urn:theophile:theme:reception",
+          "urn:theophile:theme:justice",
+          "urn:theophile:theme:dignite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q09",
+            "Q39",
+            "Q44"
+          ],
+          "argument_ids": [
+            "G021",
+            "G026"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP108",
+      "ordre": 8,
+      "nom": "Guerre, paix et non-violence",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_guerre_et_paix",
+        "nom": "Guerre et paix",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier guerre et paix à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier guerre et paix aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_paix",
+          "nom": "Paix",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_non_violence",
+          "nom": "Non violence",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_prudence",
+          "nom": "Prudence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "cas_ethique",
+        "nom": "Dossier — Guerre, paix et non-violence",
+        "description": "Produire un travail sourcé sur « Guerre, paix et non-violence » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:guerre_et_paix",
+            "urn:theophile:theme:paix",
+            "urn:theophile:theme:non_violence",
+            "urn:theophile:theme:prudence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP108"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-108",
+      "legacy_course_id": "SP108",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:guerre_et_paix",
+            "label": "guerre_et_paix",
+            "role": "core",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:paix",
+            "label": "paix",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:non_violence",
+            "label": "non_violence",
+            "role": "context",
+            "assertion_count": 2
+          },
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "F010",
+            "H072",
+            "H073",
+            "H074",
+            "H075",
+            "H076",
+            "H221",
+            "H222"
+          ],
+          "source_ids": [
+            "day",
+            "ft",
+            "st3040",
+            "st3047"
+          ],
+          "argument_refs": [
+            {
+              "id": "G027",
+              "title": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "guerre_et_paix",
+                "non_violence",
+                "paix"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q45",
+              "question": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "guerre_et_paix",
+                "non_violence",
+                "paix"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "partial",
+        "coverage_score": 45,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 8,
+          "source_count": 4,
+          "argument_count": 2,
+          "evaluation_case_count": 2
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Guerre, paix et non-violence » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer guerre et paix dans le contexte du cours.",
+          "Analyser des sources et positions reliant guerre et paix à paix, non violence.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Guerre, paix et non-violence."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:guerre_et_paix",
+          "urn:theophile:theme:paix",
+          "urn:theophile:theme:non_violence",
+          "urn:theophile:theme:prudence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q45",
+            "Q36"
+          ],
+          "argument_ids": [
+            "G027",
+            "G018"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP109",
+      "ordre": 9,
+      "nom": "Désaccord politique, prudence et conscience",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_prudence_politique",
+        "nom": "Prudence politique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier prudence politique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier prudence politique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_conscience",
+          "nom": "Conscience",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_liberte",
+          "nom": "Liberte",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "note_prudence",
+        "nom": "Dossier — Désaccord politique, prudence et conscience",
+        "description": "Produire un travail sourcé sur « Désaccord politique, prudence et conscience » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:prudence",
+            "urn:theophile:theme:conscience",
+            "urn:theophile:theme:liberte",
+            "urn:theophile:theme:responsabilite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP109"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-109",
+      "legacy_course_id": "SP109",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:conscience",
+            "label": "conscience",
+            "role": "context",
+            "assertion_count": 9
+          },
+          {
+            "theme_ref": "urn:theophile:theme:liberte",
+            "label": "liberte",
+            "role": "context",
+            "assertion_count": 6
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A001",
+            "B023",
+            "F007",
+            "H037",
+            "H038",
+            "H039",
+            "H049",
+            "H050",
+            "H051",
+            "H074",
+            "H075",
+            "H076",
+            "N001",
+            "N003",
+            "P007",
+            "T001",
+            "T002",
+            "V009",
+            "V010",
+            "V011",
+            "V012"
+          ],
+          "source_ids": [
+            "al",
+            "aug_grace",
+            "dh",
+            "ga5",
+            "gs",
+            "newman_conscience",
+            "st1083",
+            "st2006",
+            "st3047",
+            "th_conscience",
+            "vs"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "conscience",
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G036",
+              "title": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "conscience",
+                "liberte"
+              ]
+            },
+            {
+              "id": "G011",
+              "title": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "conscience",
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q54",
+              "question": "La liberté religieuse signifie-t-elle que toutes les croyances sont vraies ?",
+              "matched_themes": [
+                "conscience",
+                "liberte"
+              ]
+            },
+            {
+              "id": "Q05",
+              "question": "Suivre sa conscience rend-il toujours un acte bon ?",
+              "matched_themes": [
+                "conscience"
+              ]
+            },
+            {
+              "id": "Q07",
+              "question": "Augustin nie-t-il toute liberté humaine ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            },
+            {
+              "id": "Q14",
+              "question": "Amoris laetitia supprime-t-elle les normes morales ?",
+              "matched_themes": [
+                "conscience"
+              ]
+            },
+            {
+              "id": "Q29",
+              "question": "La providence laisse-t-elle une place à la liberté ?",
+              "matched_themes": [
+                "liberte"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 83,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 21,
+          "source_count": 11,
+          "argument_count": 4,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Désaccord politique, prudence et conscience » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer prudence dans le contexte du cours.",
+          "Analyser des sources et positions reliant prudence à conscience, liberte.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Désaccord politique, prudence et conscience."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:prudence",
+          "urn:theophile:theme:conscience",
+          "urn:theophile:theme:liberte",
+          "urn:theophile:theme:responsabilite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q37",
+            "Q54",
+            "Q05",
+            "Q07",
+            "Q14",
+            "Q29"
+          ],
+          "argument_ids": [
+            "G019",
+            "G036",
+            "G011",
+            "G018"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "SP110",
+      "ordre": 10,
+      "nom": "Projet : dossier de gouvernance et bien commun",
+      "concept_maitre": {
+        "concept_id": "ucc_sp_dossier_de_gouvernance",
+        "nom": "Dossier de gouvernance",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier dossier de gouvernance à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier dossier de gouvernance aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "sp_subsidiarite",
+          "nom": "Subsidiarite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "sp_critique_des_preuves",
+          "nom": "Critique des preuves",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_gouvernance",
+        "nom": "Dossier — Projet : dossier de gouvernance et bien commun",
+        "description": "Produire un travail sourcé sur « Projet : dossier de gouvernance et bien commun » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:politique",
+            "urn:theophile:theme:subsidiarite",
+            "urn:theophile:theme:justice",
+            "urn:theophile:theme:critique_des_preuves"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KonnectED",
+            "KeenKonnect"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "SP110"
+        }
+      ],
+      "ucc_course_id": "UCC-GOV-110",
+      "legacy_course_id": "SP110",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KonnectED",
+        "KeenKonnect"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:politique",
+            "label": "politique",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:subsidiarite",
+            "label": "subsidiarite",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:critique_des_preuves",
+            "label": "critique_des_preuves",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "A006",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H135",
+            "H136",
+            "H137",
+            "H227",
+            "H228",
+            "H229",
+            "H230",
+            "H269",
+            "H270",
+            "P003",
+            "T003",
+            "T004"
+          ],
+          "source_ids": [
+            "anselm_reply",
+            "aug_city",
+            "dce",
+            "gaunilo",
+            "qa",
+            "st3058",
+            "st3061",
+            "th_law"
+          ],
+          "argument_refs": [
+            {
+              "id": "G005",
+              "title": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "critique_des_preuves"
+              ]
+            },
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "politique"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G025",
+              "title": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q23",
+              "question": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "critique_des_preuves"
+              ]
+            },
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "politique"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q43",
+              "question": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "politique"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 79,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 18,
+          "source_count": 8,
+          "argument_count": 5,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Projet : dossier de gouvernance et bien commun » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer politique dans le contexte du cours.",
+          "Analyser des sources et positions reliant politique à subsidiarite, justice.",
+          "Produire un travail propre à la voie « Voie du Droit, de la politique et du bien commun » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Projet : dossier de gouvernance et bien commun."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:politique",
+          "urn:theophile:theme:subsidiarite",
+          "urn:theophile:theme:justice",
+          "urn:theophile:theme:critique_des_preuves"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q23",
+            "Q38",
+            "Q39",
+            "Q43",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G005",
+            "G020",
+            "G021",
+            "G025",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    }
+  ],
+  "projet_final": {
+    "type": "projet_integrateur_ucc",
+    "nom": "Projet : dossier de gouvernance et bien commun",
+    "description": "Projet intégrateur de la voie « Droit, politique et bien commun » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à Ethikos.",
+    "livrables": [
+      "Carte des concepts Kristal mobilisés",
+      "Bibliographie ou corpus de sources",
+      "Dossier argumenté ou artefact principal",
+      "Note de provenance et limites",
+      "Réflexion sur les liens avec les autres voies UCC"
+    ]
+  },
+  "limites_ethiques": [
+    "Ne pas présenter une interprétation comme un fait établi sans source suffisante.",
+    "Distinguer explicitement doctrine, opinion, reconstruction, hypothèse et contexte historique lorsque la distinction est pertinente.",
+    "Respecter la dignité, la vie privée et les limites professionnelles des personnes et institutions étudiées.",
+    "Ne pas inférer l’appartenance religieuse d’une personne contemporaine sans source publique appropriée.",
+    "Conserver la provenance et les limites du corpus au lieu de transformer le Kristal en autorité automatique."
+  ],
+  "relations_intervoies": [
+    {
+      "voie_id": "voie_economie",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans Ethikos."
+    },
+    {
+      "voie_id": "voie_metaphysique",
+      "relation_type": "pont_corpus",
+      "description": "Pont transversal par les concepts partagés du Kristal catholique."
+    }
+  ],
+  "tags": [
+    "ucc",
+    "univers-cite-catho",
+    "ethikos",
+    "gouverner",
+    "droit_institutions_et_gouvernance",
+    "ucc-v1",
+    "gov"
+  ],
+  "statut": "Voie UCC",
+  "ucc_voie_id": "ucc:voie:droit-politique-bien-commun",
+  "ucc_code": "GOV",
+  "legacy_identity": {
+    "voie_id": "voie_sciences_politiques",
+    "code": "SP",
+    "category_idnumber": "UCKK-SP",
+    "compatibility_status": "supported_alias"
+  },
+  "domain_id": "ethikos",
+  "primary_surface": "Ethikos",
+  "related_surfaces": [
+    "KonnectED",
+    "KeenKonnect"
+  ],
+  "universe": "ucc",
+  "kristal_contract": {
+    "corpus_id": "corpus-catholique-theophile-v0.2.1",
+    "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+    "artifact_status": "working",
+    "schema_version": "1.0",
+    "binding": "read_only_semantic_projection",
+    "authority_note": "Le Kristal fournit les références sémantiques et la provenance; UCC/UCKK demeure autorité pédagogique et Moodle demeure surface d’exécution."
+  },
+  "corpus_readiness": {
+    "method": "UCC-COVERAGE-1.0",
+    "average_score": 74.6,
+    "minimum_score": 45,
+    "maximum_score": 84,
+    "course_levels": {
+      "strong": 8,
+      "developed": 1,
+      "partial": 1
+    }
+  },
+  "version": "1.0.0"
+}

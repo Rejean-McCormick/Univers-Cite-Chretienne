@@ -1,0 +1,225 @@
+{
+  "schema_version": "UCKK-FACULTY-0.1",
+  "faculty_id": "faculty_ia_gouvernable",
+  "voie_id": "voie_ia_gouvernable",
+  "slug": "ia-gouvernable",
+  "status": "published",
+  "visibility": "public",
+  "source_atlas": {
+    "file": "voie_ia_gouvernable.json",
+    "schema_version_expected": "UCC-ATLAS-1.0",
+    "sync_mode": "read_only"
+  },
+  "moodle": {
+    "category_id": null,
+    "category_idnumber": "UCKK-IA",
+    "course_prefix": "IA",
+    "public_course_listing": true,
+    "enrolment_visibility": "public_info_only",
+    "hub_course_idnumber": "IA-HUB"
+  },
+  "identity": {
+    "eyebrow": "UCC · KeenKonnect · Servir",
+    "name": "Voie de l’Éducation, des universités et de la transmission",
+    "short_name": "Éducation, universités et transmission",
+    "title_symbolique": "Bâtisseur de lieux de transmission",
+    "domain": "Éducation et enseignement",
+    "level": "Maîtrise progressive du corpus",
+    "faculty_role": "Explorer l’éducation comme œuvre de transmission : écoles, universités, formation, recherche, accès au savoir et responsabilités institutionnelles.",
+    "one_sentence": "Relier les finalités éducatives à la dignité de la personne, aux sources, aux méthodes et aux conditions concrètes d’accès."
+  },
+  "seo": {
+    "title": "Voie de l’Éducation, des universités et de la transmission — UCC",
+    "description": "Explorer l’éducation comme œuvre de transmission : écoles, universités, formation, recherche, accès au savoir et responsabilités institutionnelles.",
+    "keywords": [
+      "UCC",
+      "Univers-Cité Catho",
+      "KeenKonnect",
+      "Servir",
+      "Éducation et enseignement",
+      "Kristal catholique"
+    ]
+  },
+  "hero": {
+    "title": "Voie de l’Éducation, des universités et de la transmission",
+    "subtitle": "Documenter, comparer et concevoir des dispositifs éducatifs catholiques sans confondre affiliation, qualité pédagogique et autorité doctrinale.",
+    "summary": "Cette voie appartient à l’Univers-Cité Catho (UCC) et à la porte KeenKonnect — Servir. Elle explore le Kristal catholique par des cours conceptuels reliés à la Médiathèque et aux évaluations CertifiKation.",
+    "primary_cta": {
+      "label": "Explorer la voie",
+      "target": "#programme"
+    },
+    "secondary_cta": {
+      "label": "Accéder aux cours",
+      "target": "#cours-moodle"
+    }
+  },
+  "navigation": [
+    {
+      "label": "Présentation",
+      "target": "#presentation"
+    },
+    {
+      "label": "Parcours",
+      "target": "#programme"
+    },
+    {
+      "label": "Cours",
+      "target": "#cours-moodle"
+    },
+    {
+      "label": "Projet final",
+      "target": "#projet-final"
+    },
+    {
+      "label": "Éthique",
+      "target": "#ethique"
+    },
+    {
+      "label": "Annonces",
+      "target": "#annonces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presentation",
+      "type": "text",
+      "title": "Question et domaine de la voie",
+      "body": "Explorer l’éducation comme œuvre de transmission : écoles, universités, formation, recherche, accès au savoir et responsabilités institutionnelles."
+    },
+    {
+      "id": "programme",
+      "type": "text",
+      "title": "Un parcours aligné sur le Kristal",
+      "body": "Relier les finalités éducatives à la dignité de la personne, aux sources, aux méthodes et aux conditions concrètes d’accès. Les cours sont des itinéraires pédagogiques dans le même corpus sémantique, et non des silos indépendants."
+    },
+    {
+      "id": "cours",
+      "type": "callout",
+      "title": "Explorer les cours",
+      "body": "Chaque cours articule un concept maître, des thèmes Kristal, des ressources de la Médiathèque, un artefact de maîtrise et des critères de passage."
+    },
+    {
+      "id": "certification",
+      "type": "text",
+      "title": "Lien avec CertifiKation",
+      "body": "Les concepts et sources mobilisés par la voie peuvent alimenter des examens de connaissance, d’explication, d’application et d’argumentation dans CertifiKation."
+    },
+    {
+      "id": "projet-final",
+      "type": "text",
+      "title": "Projet intégrateur",
+      "body": "Le projet final consiste à réaliser : Projet : cartographie mondiale des œuvres éducatives catholiques."
+    },
+    {
+      "id": "ethique",
+      "type": "notice",
+      "title": "Provenance et responsabilité",
+      "body": "L’UCC distingue les sources, les positions documentées, les interprétations, les niveaux de certitude et les applications. Le Kristal demeure un corpus structuré, non une autorité automatique."
+    }
+  ],
+  "atlas_projection": {
+    "show_definition_courte": true,
+    "show_angle_fondamental": true,
+    "show_competence_centrale": true,
+    "show_seuils_progression": true,
+    "show_courses": true,
+    "show_course_codes": true,
+    "show_concept_maitre": true,
+    "show_concepts_associes": false,
+    "show_artefacts": true,
+    "show_criteres_passage": false,
+    "show_projet_final": true,
+    "show_limites_ethiques": true,
+    "show_relations_intervoies": true,
+    "show_tags": false
+  },
+  "dynamic_blocks": [
+    {
+      "id": "annonces",
+      "type": "announcements",
+      "title": "Annonces de la voie",
+      "source": {
+        "provider": "moodle_forum",
+        "course_idnumber": "IA-HUB",
+        "forum_name": "Annonces"
+      },
+      "limit": 5,
+      "visibility": "public",
+      "empty_state": "Aucune actualité publique pour « Voie de l’Éducation, des universités et de la transmission » pour le moment."
+    },
+    {
+      "id": "cours-moodle",
+      "type": "moodle_course_list",
+      "title": "Accéder aux cours",
+      "source": {
+        "provider": "moodle_category",
+        "category_idnumber": "UCKK-IA"
+      },
+      "limit": 10,
+      "visibility": "public",
+      "empty_state": "Aucune actualité publique pour « Voie de l’Éducation, des universités et de la transmission » pour le moment."
+    }
+  ],
+  "featured_blocks": [
+    {
+      "type": "principle",
+      "title": "L’IA comme atelier",
+      "body": "L’IA sert à écrire, concevoir, illustrer, coder, documenter, reformuler, comparer, simuler, prototyper et produire. Elle ne reçoit pas le contrôle du système, de la décision ou de la responsabilité."
+    },
+    {
+      "type": "method",
+      "title": "Passer de la sortie au livrable",
+      "body": "Une réponse d’IA n’est qu’un matériau brut. La méthode consiste à la relire, la tester, la corriger, la situer, la comparer, l’intégrer et la transformer en production humaine vérifiable."
+    },
+    {
+      "type": "ethics",
+      "title": "Ne pas déléguer l’autorité",
+      "body": "kOA n’utilise pas l’IA pour remplacer le jugement humain. L’IA peut accélérer la production, mais la responsabilité, la décision et l’interprétation demeurent humaines."
+    },
+    {
+      "type": "principle",
+      "title": "Produire des preuves de travail",
+      "body": "Un bon usage de l’IA laisse des traces : intention, contexte, prompts, choix, corrections, vérifications, sources, limites, versions et décisions humaines."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que propose cette voie?",
+      "answer": "Explorer l’éducation comme œuvre de transmission : écoles, universités, formation, recherche, accès au savoir et responsabilités institutionnelles."
+    },
+    {
+      "question": "Comment cette voie utilise-t-elle le Kristal?",
+      "answer": "Chaque cours relie son concept maître à des thèmes du Kristal catholique et conserve la provenance des sources, positions et niveaux de certitude."
+    },
+    {
+      "question": "À quelle porte de Konnaxion appartient-elle?",
+      "answer": "Cette voie relève principalement de KeenKonnect — Servir, tout en restant reliée aux autres voies UCC par les concepts partagés du corpus."
+    },
+    {
+      "question": "Que signifie le projet final?",
+      "answer": "Projet intégrateur de la voie « Éducation, universités et transmission » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à KeenKonnect."
+    }
+  ],
+  "contact": {
+    "label": "Contact",
+    "body": "Pour commencer, explorez les cours publics de cette voie, puis suivez les concepts associés dans le Kristal et la Médiathèque UCC.",
+    "email": "",
+    "cta": {
+      "label": "Voir les annonces",
+      "target": "#annonces"
+    }
+  },
+  "governance": {
+    "owner": "local_uckk",
+    "editorial_status": "approved",
+    "last_reviewed": null,
+    "review_notes": "Profil éditorial UCC. Les identifiants techniques historiques sont conservés pour compatibilité Atlas/Moodle.",
+    "public_claims_guardrails": [
+      "Présenter l’IA comme outil de production, jamais comme autorité finale, sujet de gouvernance autonome ou instance de contrôle."
+    ]
+  },
+  "cache": {
+    "enabled": true,
+    "ttl_seconds": 3600
+  }
+}

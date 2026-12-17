@@ -1,0 +1,46 @@
+{
+  "schema_version": "UCC-CHALLENGES-1.0",
+  "universe": "ucc",
+  "items": [
+    {
+      "title": "Lire une œuvre à travers le Kristal",
+      "status": "open",
+      "kind": "Défi Kreative",
+      "summary": "Choisir une œuvre artistique ou littéraire, identifier les concepts UCC qu’elle mobilise et documenter l’interprétation avec des sources distinctes des hypothèses.",
+      "proofs": ["Œuvre identifiée et contextualisée", "Concepts Kristal référencés", "Sources documentées", "Interprétation et limites explicites"],
+      "assembly": "Assemblée Kreative",
+      "archive": "Portfolio UCC",
+      "url": ""
+    },
+    {
+      "title": "Reconstruire une controverse",
+      "status": "open",
+      "kind": "Défi KonnectED",
+      "summary": "Reconstruire une question du corpus en séparant sources, positions, arguments, objections, niveau de certitude et points encore ouverts.",
+      "proofs": ["Question formulée", "Positions et sources Kristal", "Argument et objection reconstruits", "Incertitudes conservées"],
+      "assembly": "Assemblée KonnectED",
+      "archive": "Dossier de connaissance UCC",
+      "url": ""
+    },
+    {
+      "title": "Documenter une œuvre de service",
+      "status": "open",
+      "kind": "Défi KeenKonnect",
+      "summary": "Étudier une institution catholique de service — école, université, clinique, hôpital ou œuvre sociale — sans confondre affiliation documentée et jugement sur sa pratique.",
+      "proofs": ["Identité et localisation sourcées", "Affiliation documentée", "Services et populations décrits", "Concepts UCC reliés sans inférence abusive"],
+      "assembly": "Assemblée KeenKonnect",
+      "archive": "Atlas des œuvres UCC",
+      "url": ""
+    },
+    {
+      "title": "Délibérer un cas de gouvernance",
+      "status": "open",
+      "kind": "Défi Ethikos",
+      "summary": "Analyser un cas institutionnel en distinguant faits, normes, doctrine, interprétations, options de décision et conséquences, sans transformer l’exercice en consigne politique.",
+      "proofs": ["Faits et sources séparés", "Concepts normatifs identifiés", "Options et objections comparées", "Décision argumentée et limites reconnues"],
+      "assembly": "Assemblée Ethikos",
+      "archive": "Dossier de délibération UCC",
+      "url": ""
+    }
+  ]
+}

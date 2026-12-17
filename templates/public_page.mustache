@@ -1,0 +1,480 @@
+{{!
+    This file is part of UCKK-Moodle.
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    any later version.
+
+    UCKK-Moodle adapts Moodle as the pedagogical campus of the
+    Univers-Cité Catho.
+}}
+
+{{!
+    @template local_uckk/public_page
+
+    Public institutional page shell for local_uckk.
+
+    This template is the single visual contract for the public UCKK pages:
+    Accueil, À propos, Voies, Cours, Défis, Assemblées, Intégrité,
+    Archives, Médiathèque, Actualités and Contact.
+
+    It is intentionally render-only.
+
+    It must not:
+    - query or mutate the database;
+    - decide visibility or permissions;
+    - validate challenges, archives or assemblies;
+    - assign roles, badges, levels or parchments;
+    - publish institutional recognition;
+    - decide integrity cases;
+    - create authoritative canon.
+
+    Official context contract:
+    {
+        "uniqid": "local-uckk-public-page-abc123",
+        "slug": "about",
+        "component": "local_uckk",
+        "pagetype": "institutional",
+        "ispublic": true,
+        "classes": "local-uckk local-uckk-public-page local-uckk-public-page--about local-uckk-public-page--layout-wide local-uckk-public-page--with-aside",
+        "layout": "wide",
+        "navigationlayout": "singleline",
+        "layoutclasses": "local-uckk-public-layout local-uckk-public-layout--wide",
+        "shellclasses": "local-uckk-public-shell local-uckk-public-shell--wide",
+        "bodyclasses": "local-uckk-public-body local-uckk-public-body--wide local-uckk-public-body--with-aside",
+        "mainclasses": "local-uckk-public-main local-uckk-public-main--wide local-uckk-public-main--with-aside",
+        "asideclasses": "local-uckk-public-aside local-uckk-public-aside--wide",
+        "hasaside": true,
+
+        "railclasses": "local-uckk-public-rail local-uckk-public-rail--wide",
+        "headerclasses": "local-uckk-public-header local-uckk-public-header--wide",
+        "heroclasses": "local-uckk-public-hero local-uckk-public-hero--wide local-uckk-public-hero--with-aside",
+        "contentclasses": "local-uckk-public-content local-uckk-public-content--wide local-uckk-public-content--with-aside",
+        "asideinnerclasses": "local-uckk-public-aside__inner local-uckk-public-aside__inner--wide",
+        "typographyclasses": "local-uckk-public-typography local-uckk-public-typography--institutional",
+        "sectiongridclasses": "local-uckk-public-section-grid local-uckk-public-section-grid--wide",
+        "cardgridclasses": "local-uckk-public-card-grid local-uckk-public-card-grid--wide",
+        "designversion": "2026-layout-v2",
+        "fontstrategy": "libre-baskerville-primary-eb-garamond-accent",
+
+        "eyebrow": "Cité-école expérimentale",
+        "title": "Univers-Cité Catho",
+        "subtitle": "Campus Moodle public",
+        "summary": "Présentation publique de l’Univers-Cité Catho.",
+        "hasnavigation": true,
+        "navigationclasses": "local-uckk-public-nav local-uckk-public-nav--singleline",
+        "navigation": [
+            {
+                "key": "home",
+                "label": "Accueil",
+                "url": "https://example.test/local/uckk/index.php",
+                "active": true,
+                "classes": "local-uckk-public-nav__link is-active",
+                "itemclasses": "local-uckk-public-nav__item local-uckk-public-nav__item--active",
+                "ariacurrent": "page",
+                "hasariacurrent": true
+            }
+        ],
+
+        "hasquicklinks": true,
+        "quicklinks": [
+            {
+                "label": "Voies",
+                "description": "Explorer les parcours UCC.",
+                "url": "https://example.test/local/uckk/programs.php",
+                "hasdescription": true,
+                "hasurl": true
+            }
+        ],
+
+        "hassections": true,
+        "sections": [
+            {
+                "eyebrow": "Repère",
+                "title": "Pourquoi cette page existe",
+                "body": "Clarifier le rôle public de la cité-école.",
+                "hasitems": false,
+                "hascards": false,
+                "classes": "local-uckk-public-section"
+            }
+        ],
+
+        "hascards": true,
+        "cardsheading": "Repères publics",
+        "cards": [
+            {
+                "title": "Défis King Klown",
+                "body": "Épreuves publiques ou internes orientées vers preuves, apprentissage et archive.",
+                "url": "https://example.test/local/uckk/challenges.php",
+                "actionlabel": "Consulter",
+                "hasaction": true
+            }
+        ],
+
+        "has_course_explorer": true,
+        "course_explorer_id": "local-uckk-course-explorer-abc123",
+
+        "has_mediatheque_explorer": true,
+        "mediatheque_explorer_id": "local-uckk-mediatheque-explorer-abc123",
+        "mediatheque_initial_state_json": "{\"cmid\":0,\"archiveid\":0,\"query\":\"\",\"filters\":{},\"page\":1,\"perpage\":12,\"sort\":\"relevance\"}",
+        "has_mediatheque_item": false,
+        "mediatheque_item": {},
+        "mediatheque_item_payload": {},
+        "has_mediatheque_item_error": false,
+        "mediatheque_item_error": "",
+        "mediatheque_item_back_url": "/local/uckk/mediatheque.php",
+        "mediatheque_item_requested_uuid": "",
+        "mediatheque_item_requested_type": "media",
+
+        "hasmetadata": true,
+        "metadata": [
+            {
+                "label": "Statut",
+                "value": "Page publique"
+            }
+        ],
+
+        "hascta": true,
+        "cta": {
+            "title": "Participer",
+            "body": "Proposer une contribution, un défi, une correction ou une archive.",
+            "url": "https://example.test/local/uckk/contact.php",
+            "actionlabel": "Contacter UCC",
+            "label": "Contacter UCC",
+            "hasaction": true,
+            "classes": "btn btn-primary local-uckk-public-cta__link"
+        }
+    }
+}}
+
+<div
+    id="{{uniqid}}"
+    class="{{classes}}"
+    data-region="local-uckk-public-page"
+    data-component="{{component}}"
+    data-page-slug="{{slug}}"
+    data-page-type="{{pagetype}}"
+    data-layout="{{layout}}"
+    data-navigation-layout="{{navigationlayout}}"
+    data-has-aside="{{#hasaside}}true{{/hasaside}}{{^hasaside}}false{{/hasaside}}"
+    {{#ispublic}}data-public="true"{{/ispublic}}
+>
+    <div class="local-uckk-public-shell" data-region="local-uckk-public-shell">
+        {{#hasnavigation}}
+            <nav
+                class="{{navigationclasses}}"
+                aria-label="Navigation publique UCC"
+                data-region="local-uckk-public-navigation"
+            >
+                <div class="local-uckk-public-nav__viewport">
+                    <ul class="local-uckk-public-nav__list" role="list">
+                        {{#navigation}}
+                            <li class="{{itemclasses}}">
+                                <a
+                                    class="{{classes}}"
+                                    href="{{url}}"
+                                    data-nav-key="{{key}}"
+                                    data-nav-active="{{#active}}true{{/active}}{{^active}}false{{/active}}"
+                                    {{#hasariacurrent}}aria-current="{{ariacurrent}}"{{/hasariacurrent}}
+                                >
+                                    <span class="local-uckk-public-nav__label">
+                                        {{label}}
+                                    </span>
+                                </a>
+                            </li>
+                        {{/navigation}}
+                    </ul>
+                </div>
+            </nav>
+        {{/hasnavigation}}
+
+        <header
+            class="local-uckk-public-hero"
+            data-region="local-uckk-public-hero"
+            aria-labelledby="{{uniqid}}-title"
+        >
+            <div class="local-uckk-public-hero__content">
+                {{#eyebrow}}
+                    <p class="local-uckk-public-eyebrow">
+                        {{eyebrow}}
+                    </p>
+                {{/eyebrow}}
+
+                <h1 id="{{uniqid}}-title" class="local-uckk-public-title">
+                    {{title}}
+                </h1>
+
+                {{#subtitle}}
+                    <p class="local-uckk-public-subtitle">
+                        {{subtitle}}
+                    </p>
+                {{/subtitle}}
+
+                {{#summary}}
+                    <p class="local-uckk-public-summary">
+                        {{summary}}
+                    </p>
+                {{/summary}}
+            </div>
+        </header>
+
+        {{#hasquicklinks}}
+            <section
+                class="local-uckk-public-section local-uckk-public-section--quicklinks"
+                aria-labelledby="{{uniqid}}-quicklinks-title"
+                data-region="local-uckk-public-quicklinks"
+            >
+                <h2 id="{{uniqid}}-quicklinks-title" class="local-uckk-public-section__title">
+                    <span class="local-uckk-public-section__title-text">
+                        Repères rapides
+                    </span>
+                </h2>
+
+                <div class="local-uckk-public-card-grid local-uckk-public-card-grid--quicklinks">
+                    {{#quicklinks}}
+                        <a class="local-uckk-public-card local-uckk-public-card--quicklink" href="{{url}}">
+                            <span class="local-uckk-public-card__title">
+                                {{label}}
+                            </span>
+
+                            {{#description}}
+                                <span class="local-uckk-public-card__body">
+                                    {{description}}
+                                </span>
+                            {{/description}}
+                        </a>
+                    {{/quicklinks}}
+                </div>
+            </section>
+        {{/hasquicklinks}}
+
+        <div class="{{bodyclasses}}" data-region="local-uckk-public-body">
+            <main class="{{mainclasses}}" data-region="local-uckk-public-main">
+                {{#hassections}}
+                    {{#sections}}
+                        <section
+                            class="{{classes}}"
+                            data-region="local-uckk-public-section"
+                        >
+                            {{#eyebrow}}
+                                <p class="local-uckk-public-section__eyebrow">
+                                    {{eyebrow}}
+                                </p>
+                            {{/eyebrow}}
+
+                            {{#title}}
+                                <h2 class="local-uckk-public-section__title">
+                                    <span class="local-uckk-public-section__title-text">
+                                        {{title}}
+                                    </span>
+                                </h2>
+                            {{/title}}
+
+                            {{#body}}
+                                <p class="local-uckk-public-section__body">
+                                    {{body}}
+                                </p>
+                            {{/body}}
+
+                            {{#hasitems}}
+                                <div class="local-uckk-public-card-grid local-uckk-public-section__items">
+                                    {{#items}}
+                                        <article class="{{classes}}">
+                                            <div class="local-uckk-public-card__content">
+                                                {{#eyebrow}}
+                                                    <p class="local-uckk-public-card__eyebrow">
+                                                        {{eyebrow}}
+                                                    </p>
+                                                {{/eyebrow}}
+
+                                                {{#title}}
+                                                    <h3 class="local-uckk-public-card__title">
+                                                        {{#url}}
+                                                            <a class="local-uckk-public-card__title-link" href="{{url}}">
+                                                                {{title}}
+                                                            </a>
+                                                        {{/url}}
+                                                        {{^url}}
+                                                            {{title}}
+                                                        {{/url}}
+                                                    </h3>
+                                                {{/title}}
+
+                                                {{#body}}
+                                                    <p class="local-uckk-public-card__body">
+                                                        {{body}}
+                                                    </p>
+                                                {{/body}}
+                                            </div>
+
+                                            {{#hasaction}}
+                                                <p class="local-uckk-public-card__action">
+                                                    <a class="local-uckk-public-card__action-link" href="{{url}}">
+                                                        {{actionlabel}}
+                                                    </a>
+                                                </p>
+                                            {{/hasaction}}
+                                        </article>
+                                    {{/items}}
+                                </div>
+                            {{/hasitems}}
+                        </section>
+                    {{/sections}}
+                {{/hassections}}
+
+                {{#has_course_explorer}}
+                    {{> local_uckk/pages/course_explorer }}
+                {{/has_course_explorer}}
+
+                {{#has_mediatheque_item}}
+                    {{> local_uckk/pages/mediatheque_item }}
+                {{/has_mediatheque_item}}
+
+                {{#has_mediatheque_item_error}}
+                    {{> local_uckk/pages/mediatheque_item }}
+                {{/has_mediatheque_item_error}}
+
+                {{^has_mediatheque_item}}
+                    {{^has_mediatheque_item_error}}
+                        {{#has_mediatheque_explorer}}
+                            {{> local_uckk/pages/mediatheque_explorer }}
+                        {{/has_mediatheque_explorer}}
+                    {{/has_mediatheque_item_error}}
+                {{/has_mediatheque_item}}
+
+                {{#hascards}}
+                    <section
+                        class="local-uckk-public-section local-uckk-public-section--cards"
+                        aria-labelledby="{{uniqid}}-cards-title"
+                        data-region="local-uckk-public-cards"
+                    >
+                        <h2 id="{{uniqid}}-cards-title" class="local-uckk-public-section__title">
+                            <span class="local-uckk-public-section__title-text">
+                                {{cardsheading}}
+                            </span>
+                        </h2>
+
+                        <div class="local-uckk-public-card-grid">
+                            {{#cards}}
+                                <article class="{{classes}}">
+                                    <div class="local-uckk-public-card__content">
+                                        {{#eyebrow}}
+                                            <p class="local-uckk-public-card__eyebrow">
+                                                {{eyebrow}}
+                                            </p>
+                                        {{/eyebrow}}
+
+                                        {{#title}}
+                                            <h3 class="local-uckk-public-card__title">
+                                                {{#url}}
+                                                    <a href="{{url}}">
+                                                        {{title}}
+                                                    </a>
+                                                {{/url}}
+                                                {{^url}}
+                                                    {{title}}
+                                                {{/url}}
+                                            </h3>
+                                        {{/title}}
+
+                                        {{#body}}
+                                            <p class="local-uckk-public-card__body">
+                                                {{body}}
+                                            </p>
+                                        {{/body}}
+                                    </div>
+
+                                    {{#hasaction}}
+                                        <p class="local-uckk-public-card__action">
+                                            <a class="local-uckk-public-card__action-link" href="{{url}}">
+                                                {{actionlabel}}
+                                            </a>
+                                        </p>
+                                    {{/hasaction}}
+                                </article>
+                            {{/cards}}
+                        </div>
+                    </section>
+                {{/hascards}}
+            </main>
+
+            {{#hasaside}}
+                <aside
+                    class="{{asideclasses}}"
+                    data-region="local-uckk-public-aside"
+                    aria-label="Repères institutionnels"
+                >
+                    <div class="local-uckk-public-aside__inner">
+                        {{#hasmetadata}}
+                            <section
+                                class="local-uckk-public-section local-uckk-public-section--metadata"
+                                aria-labelledby="{{uniqid}}-metadata-title"
+                            >
+                                <h2 id="{{uniqid}}-metadata-title" class="local-uckk-public-section__title">
+                                    <span class="local-uckk-public-section__title-text">
+                                        Statut de la page
+                                    </span>
+                                </h2>
+
+                                <dl class="local-uckk-public-meta">
+                                    {{#metadata}}
+                                        <div class="local-uckk-public-meta__item">
+                                            <dt class="local-uckk-public-meta__label">
+                                                {{label}}
+                                            </dt>
+                                            <dd class="local-uckk-public-meta__value">
+                                                {{value}}
+                                            </dd>
+                                        </div>
+                                    {{/metadata}}
+                                </dl>
+                            </section>
+                        {{/hasmetadata}}
+
+                        {{#hascta}}
+                            {{#cta}}
+                                <section class="local-uckk-public-cta">
+                                    {{#title}}
+                                        <h2 class="local-uckk-public-cta__title">
+                                            {{title}}
+                                        </h2>
+                                    {{/title}}
+
+                                    {{#body}}
+                                        <p class="local-uckk-public-cta__body">
+                                            {{body}}
+                                        </p>
+                                    {{/body}}
+
+                                    {{#url}}
+                                        <p class="local-uckk-public-cta__action">
+                                            <a
+                                                class="{{#classes}}{{classes}}{{/classes}}{{^classes}}btn btn-primary local-uckk-public-cta__link{{/classes}}"
+                                                href="{{url}}"
+                                            >
+                                                <span class="local-uckk-public-cta__link-label">
+                                                    {{#actionlabel}}
+                                                        {{actionlabel}}
+                                                    {{/actionlabel}}
+                                                    {{^actionlabel}}
+                                                        {{#label}}
+                                                            {{label}}
+                                                        {{/label}}
+                                                        {{^label}}
+                                                            Continuer
+                                                        {{/label}}
+                                                    {{/actionlabel}}
+                                                </span>
+                                            </a>
+                                        </p>
+                                    {{/url}}
+                                </section>
+                            {{/cta}}
+                        {{/hascta}}
+                    </div>
+                </aside>
+            {{/hasaside}}
+        </div>
+    </div>
+</div>

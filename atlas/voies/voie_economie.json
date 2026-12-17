@@ -1,0 +1,3207 @@
+{
+  "schema_version": "UCC-ATLAS-1.0",
+  "voie_id": "voie_economie",
+  "code": "EC",
+  "nom": "Voie de l’Économie, du travail et de la justice sociale",
+  "domaine_operatoire": "Économie sociale et doctrine sociale",
+  "niveau_vise": "Puissance opératoire",
+  "titre_symbolique": "Analyste du travail, de la valeur et de la justice",
+  "parchemin": "Parchemin UCC — Économie, travail et justice sociale",
+  "definition_courte": "Explorer travail, propriété, pauvreté, échange, don, justice sociale et responsabilité économique à travers les sources et positions du corpus catholique.",
+  "angle_fondamental": "Présenter les concepts et désaccords de manière sourcée, sans convertir une tradition sociale en consigne partisane ou programme électoral.",
+  "competence_centrale": "Analyser une question économique en distinguant faits, concepts normatifs, sources doctrinales, options institutionnelles et effets documentés.",
+  "seuils_progression": [
+    {
+      "seuil_id": "orientation",
+      "nom": "Orientation",
+      "fonction": "Acquérir le vocabulaire, les repères et les distinctions fondamentales de la voie."
+    },
+    {
+      "seuil_id": "lecture_sources",
+      "nom": "Lecture des sources",
+      "fonction": "Relier concepts, positions et arguments à leur provenance et à leur contexte."
+    },
+    {
+      "seuil_id": "synthese_application",
+      "nom": "Synthèse et application",
+      "fonction": "Construire une synthèse argumentée ou un artefact documenté mobilisant plusieurs parties du corpus."
+    }
+  ],
+  "cours_conceptuels": [
+    {
+      "cours_id": "EC101",
+      "ordre": 1,
+      "nom": "Travail, dignité et vocation professionnelle",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_dignite_du_travail",
+        "nom": "Dignité du travail",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier dignité du travail à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier dignité du travail aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_travail_et_justice",
+          "nom": "Travail et justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_dignite",
+          "nom": "Dignite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_personnalisme",
+          "nom": "Personnalisme",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "note_deliberation",
+        "nom": "Dossier — Travail, dignité et vocation professionnelle",
+        "description": "Produire un travail sourcé sur « Travail, dignité et vocation professionnelle » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:travail",
+            "urn:theophile:theme:travail_et_justice",
+            "urn:theophile:theme:dignite",
+            "urn:theophile:theme:personnalisme"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC101"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-101",
+      "legacy_course_id": "EC101",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:travail",
+            "label": "travail",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:travail_et_justice",
+            "label": "travail_et_justice",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personnalisme",
+            "label": "personnalisme",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H223",
+            "H224",
+            "H225",
+            "H226",
+            "H265",
+            "H266",
+            "H267",
+            "H268",
+            "P013",
+            "P014",
+            "S003"
+          ],
+          "source_ids": [
+            "francis_testament",
+            "le",
+            "mounier",
+            "nyssa",
+            "rn"
+          ],
+          "argument_refs": [
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "travail_et_justice"
+              ]
+            },
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "travail_et_justice"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "travail_et_justice"
+              ]
+            },
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "travail_et_justice"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personnalisme"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 62,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 15,
+          "source_count": 5,
+          "argument_count": 3,
+          "evaluation_case_count": 3
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Travail, dignité et vocation professionnelle » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer travail dans le contexte du cours.",
+          "Analyser des sources et positions reliant travail à travail et justice, dignite.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Travail, dignité et vocation professionnelle."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:travail",
+          "urn:theophile:theme:travail_et_justice",
+          "urn:theophile:theme:dignite",
+          "urn:theophile:theme:personnalisme"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q40",
+            "Q41",
+            "Q42"
+          ],
+          "argument_ids": [
+            "G022",
+            "G023",
+            "G024"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC102",
+      "ordre": 2,
+      "nom": "Propriété, usage et responsabilité",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_propriete_responsable",
+        "nom": "Propriété responsable",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier propriété responsable à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier propriété responsable aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_loi_naturelle",
+          "nom": "Loi naturelle",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_normative",
+        "nom": "Dossier — Propriété, usage et responsabilité",
+        "description": "Produire un travail sourcé sur « Propriété, usage et responsabilité » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:propriete",
+            "urn:theophile:theme:responsabilite",
+            "urn:theophile:theme:justice",
+            "urn:theophile:theme:loi_naturelle"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC102"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-102",
+      "legacy_course_id": "EC102",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:propriete",
+            "label": "propriete",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:loi_naturelle",
+            "label": "loi_naturelle",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H049",
+            "H050",
+            "H051",
+            "H069",
+            "H070",
+            "H071",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H085",
+            "H086",
+            "H087"
+          ],
+          "source_ids": [
+            "st2006",
+            "st2094",
+            "st3058",
+            "st3061",
+            "st3066"
+          ],
+          "argument_refs": [
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "propriete"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi_naturelle"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "propriete"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 71,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 14,
+          "source_count": 5,
+          "argument_count": 5,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Propriété, usage et responsabilité » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer propriete dans le contexte du cours.",
+          "Analyser des sources et positions reliant propriete à responsabilite, justice.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Propriété, usage et responsabilité."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:propriete",
+          "urn:theophile:theme:responsabilite",
+          "urn:theophile:theme:justice",
+          "urn:theophile:theme:loi_naturelle"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q36",
+            "Q37",
+            "Q38",
+            "Q39",
+            "Q40"
+          ],
+          "argument_ids": [
+            "G018",
+            "G019",
+            "G020",
+            "G021",
+            "G022"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC103",
+      "ordre": 3,
+      "nom": "Économie, don et réciprocité",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_economie_et_don",
+        "nom": "Économie et don",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier économie et don à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier économie et don aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_economie",
+          "nom": "Economie",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_amour",
+          "nom": "Amour",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "cas_gouvernance",
+        "nom": "Dossier — Économie, don et réciprocité",
+        "description": "Produire un travail sourcé sur « Économie, don et réciprocité » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:economie_et_don",
+            "urn:theophile:theme:economie",
+            "urn:theophile:theme:amour",
+            "urn:theophile:theme:justice"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC103"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-103",
+      "legacy_course_id": "EC103",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:economie_et_don",
+            "label": "economie_et_don",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:amour",
+            "label": "amour",
+            "role": "context",
+            "assertion_count": 6
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B003",
+            "B009",
+            "B016",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092",
+            "H240",
+            "H241",
+            "H242",
+            "H243",
+            "P001",
+            "P002",
+            "S010"
+          ],
+          "source_ids": [
+            "cv",
+            "dce",
+            "jn13",
+            "lc10",
+            "mt5",
+            "st3058",
+            "st3061",
+            "st3077",
+            "st3078",
+            "teresa"
+          ],
+          "argument_refs": [
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "G025",
+              "title": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "G027",
+              "title": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "G031",
+              "title": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "amour"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q11",
+              "question": "La contemplation dispense-t-elle d’agir ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "Q43",
+              "question": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "Q45",
+              "question": "La guerre peut-elle être juste ?",
+              "matched_themes": [
+                "amour"
+              ]
+            },
+            {
+              "id": "Q49",
+              "question": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "strong",
+        "coverage_score": 86,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 20,
+          "source_count": 10,
+          "argument_count": 6,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Économie, don et réciprocité » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer economie et don dans le contexte du cours.",
+          "Analyser des sources et positions reliant economie et don à economie, amour.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Économie, don et réciprocité."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:economie_et_don",
+          "urn:theophile:theme:economie",
+          "urn:theophile:theme:amour",
+          "urn:theophile:theme:justice"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q11",
+            "Q39",
+            "Q41",
+            "Q43",
+            "Q45",
+            "Q49"
+          ],
+          "argument_ids": [
+            "G021",
+            "G023",
+            "G025",
+            "G027",
+            "G031",
+            "G032"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC104",
+      "ordre": 4,
+      "nom": "Marchés, échange et contrat",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_echange_et_contrat",
+        "nom": "Échange et contrat",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier échange et contrat à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier échange et contrat aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_propriete",
+          "nom": "Propriete",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_loi",
+          "nom": "Loi",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "memo_droit",
+        "nom": "Dossier — Marchés, échange et contrat",
+        "description": "Produire un travail sourcé sur « Marchés, échange et contrat » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:economie",
+            "urn:theophile:theme:propriete",
+            "urn:theophile:theme:loi",
+            "urn:theophile:theme:justice"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC104"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-104",
+      "legacy_course_id": "EC104",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:propriete",
+            "label": "propriete",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:loi",
+            "label": "loi",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H066",
+            "H067",
+            "H068",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H085",
+            "H086",
+            "H087",
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092"
+          ],
+          "source_ids": [
+            "st2090",
+            "st3058",
+            "st3061",
+            "st3066",
+            "st3077",
+            "st3078"
+          ],
+          "argument_refs": [
+            {
+              "id": "G020",
+              "title": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "propriete"
+              ]
+            },
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q38",
+              "question": "Qu’est-ce qui rend une loi juste ?",
+              "matched_themes": [
+                "loi"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "propriete"
+              ]
+            },
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 69,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 16,
+          "source_count": 6,
+          "argument_count": 4,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Marchés, échange et contrat » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer economie dans le contexte du cours.",
+          "Analyser des sources et positions reliant economie à propriete, loi.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Marchés, échange et contrat."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:economie",
+          "urn:theophile:theme:propriete",
+          "urn:theophile:theme:loi",
+          "urn:theophile:theme:justice"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q38",
+            "Q39",
+            "Q40",
+            "Q41"
+          ],
+          "argument_ids": [
+            "G020",
+            "G021",
+            "G022",
+            "G023"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC105",
+      "ordre": 5,
+      "nom": "Pauvreté, redistribution et justice sociale",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_justice_sociale",
+        "nom": "Justice sociale",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier justice sociale à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier justice sociale aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_justice_sociale",
+          "nom": "Justice sociale",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_economie",
+          "nom": "Economie",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_dignite",
+          "nom": "Dignite",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "analyse_parties_prenantes",
+        "nom": "Dossier — Pauvreté, redistribution et justice sociale",
+        "description": "Produire un travail sourcé sur « Pauvreté, redistribution et justice sociale » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:pauvrete",
+            "urn:theophile:theme:justice_sociale",
+            "urn:theophile:theme:economie",
+            "urn:theophile:theme:dignite"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC105"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-105",
+      "legacy_course_id": "EC105",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:pauvrete",
+            "label": "pauvrete",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice_sociale",
+            "label": "justice_sociale",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:dignite",
+            "label": "dignite",
+            "role": "context",
+            "assertion_count": 4
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B001",
+            "B006",
+            "B028",
+            "F009",
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092",
+            "H120",
+            "H121",
+            "H122",
+            "H123",
+            "H126",
+            "H127",
+            "H128",
+            "H129",
+            "H130",
+            "S001"
+          ],
+          "source_ids": [
+            "ambrose",
+            "chrysostom",
+            "francis_testament",
+            "ft",
+            "jc2",
+            "mc10",
+            "mt5",
+            "nyssa",
+            "st3077",
+            "st3078"
+          ],
+          "argument_refs": [
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q13",
+              "question": "Chaque chrétien doit-il vendre tous ses biens ?",
+              "matched_themes": [
+                "pauvrete"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 74,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 19,
+          "source_count": 10,
+          "argument_count": 3,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Pauvreté, redistribution et justice sociale » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer pauvrete dans le contexte du cours.",
+          "Analyser des sources et positions reliant pauvrete à justice sociale, economie.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Pauvreté, redistribution et justice sociale."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:pauvrete",
+          "urn:theophile:theme:justice_sociale",
+          "urn:theophile:theme:economie",
+          "urn:theophile:theme:dignite"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q13",
+            "Q40",
+            "Q41",
+            "Q50"
+          ],
+          "argument_ids": [
+            "G022",
+            "G023",
+            "G032"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC106",
+      "ordre": 6,
+      "nom": "Entreprise, coopération et corps intermédiaires",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_entreprise_et_cooperation",
+        "nom": "Entreprise et coopération",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier entreprise et coopération à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier entreprise et coopération aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_subsidiarite",
+          "nom": "Subsidiarite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_economie",
+          "nom": "Economie",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "comparaison_institutions",
+        "nom": "Dossier — Entreprise, coopération et corps intermédiaires",
+        "description": "Produire un travail sourcé sur « Entreprise, coopération et corps intermédiaires » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:travail",
+            "urn:theophile:theme:subsidiarite",
+            "urn:theophile:theme:personne_et_communaute",
+            "urn:theophile:theme:economie"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC106"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-106",
+      "legacy_course_id": "EC106",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:travail",
+            "label": "travail",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:subsidiarite",
+            "label": "subsidiarite",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "H227",
+            "H228",
+            "H229",
+            "H230",
+            "P013",
+            "P014",
+            "S003"
+          ],
+          "source_ids": [
+            "francis_testament",
+            "le",
+            "maritain_person",
+            "qa",
+            "st3077",
+            "st3078"
+          ],
+          "argument_refs": [
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G025",
+              "title": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q43",
+              "question": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "subsidiarite"
+              ]
+            },
+            {
+              "id": "Q53",
+              "question": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 69,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 16,
+          "source_count": 6,
+          "argument_count": 4,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Entreprise, coopération et corps intermédiaires » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer travail dans le contexte du cours.",
+          "Analyser des sources et positions reliant travail à subsidiarite, personne et communaute.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Entreprise, coopération et corps intermédiaires."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:travail",
+          "urn:theophile:theme:subsidiarite",
+          "urn:theophile:theme:personne_et_communaute",
+          "urn:theophile:theme:economie"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q41",
+            "Q42",
+            "Q43",
+            "Q53"
+          ],
+          "argument_ids": [
+            "G023",
+            "G024",
+            "G025",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC107",
+      "ordre": 7,
+      "nom": "Finance, dette et responsabilité",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_responsabilite_financiere",
+        "nom": "Responsabilité financière",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier responsabilité financière à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier responsabilité financière aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_justice",
+          "nom": "Justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_prudence",
+          "nom": "Prudence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_historique",
+        "nom": "Dossier — Finance, dette et responsabilité",
+        "description": "Produire un travail sourcé sur « Finance, dette et responsabilité » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:economie",
+            "urn:theophile:theme:responsabilite",
+            "urn:theophile:theme:justice",
+            "urn:theophile:theme:prudence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC107"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-107",
+      "legacy_course_id": "EC107",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice",
+            "label": "justice",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H049",
+            "H050",
+            "H051",
+            "H074",
+            "H075",
+            "H076",
+            "H077",
+            "H078",
+            "H079",
+            "H080",
+            "H081",
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092"
+          ],
+          "source_ids": [
+            "st2006",
+            "st3047",
+            "st3058",
+            "st3061",
+            "st3077",
+            "st3078"
+          ],
+          "argument_refs": [
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G021",
+              "title": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q39",
+              "question": "La justice exige-t-elle de donner la même chose à tous ?",
+              "matched_themes": [
+                "justice"
+              ]
+            },
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 69,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 16,
+          "source_count": 6,
+          "argument_count": 4,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Finance, dette et responsabilité » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer economie dans le contexte du cours.",
+          "Analyser des sources et positions reliant economie à responsabilite, justice.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Finance, dette et responsabilité."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:economie",
+          "urn:theophile:theme:responsabilite",
+          "urn:theophile:theme:justice",
+          "urn:theophile:theme:prudence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q36",
+            "Q37",
+            "Q39",
+            "Q41"
+          ],
+          "argument_ids": [
+            "G018",
+            "G019",
+            "G021",
+            "G023"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC108",
+      "ordre": 8,
+      "nom": "Communs, philanthropie et œuvres",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_ressources_communes",
+        "nom": "Ressources communes",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier ressources communes à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier ressources communes aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_personne_et_communaute",
+          "nom": "Personne et communaute",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_mission",
+          "nom": "Mission",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_justice_sociale",
+          "nom": "Justice sociale",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "cas_ethique",
+        "nom": "Dossier — Communs, philanthropie et œuvres",
+        "description": "Produire un travail sourcé sur « Communs, philanthropie et œuvres » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:economie_et_don",
+            "urn:theophile:theme:personne_et_communaute",
+            "urn:theophile:theme:mission",
+            "urn:theophile:theme:justice_sociale"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC108"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-108",
+      "legacy_course_id": "EC108",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:economie_et_don",
+            "label": "economie_et_don",
+            "role": "core",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:personne_et_communaute",
+            "label": "personne_et_communaute",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:mission",
+            "label": "mission",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:justice_sociale",
+            "label": "justice_sociale",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "B032",
+            "H126",
+            "H127",
+            "H128",
+            "H129",
+            "H130",
+            "H183",
+            "H184",
+            "H185",
+            "H186",
+            "H240",
+            "H241",
+            "H242",
+            "H243"
+          ],
+          "source_ids": [
+            "ambrose",
+            "chrysostom",
+            "cv",
+            "maritain_person",
+            "mt28"
+          ],
+          "argument_refs": [
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G024",
+              "title": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "G025",
+              "title": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "G031",
+              "title": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "G032",
+              "title": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "G035",
+              "title": "L’amour est-il désir, don ou amitié ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q15",
+              "question": "Les évangiles racontent-ils la résurrection de façon identique ?",
+              "matched_themes": [
+                "mission"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            },
+            {
+              "id": "Q42",
+              "question": "La société existe-t-elle pour la personne ou l’inverse ?",
+              "matched_themes": [
+                "personne_et_communaute"
+              ]
+            },
+            {
+              "id": "Q43",
+              "question": "Qui doit décider : l’individu, l’association ou l’État ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "Q49",
+              "question": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "economie_et_don"
+              ]
+            },
+            {
+              "id": "Q50",
+              "question": "La contemplation éloigne-t-elle de la vie concrète ?",
+              "matched_themes": [
+                "justice_sociale"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 74,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 14,
+          "source_count": 5,
+          "argument_count": 6,
+          "evaluation_case_count": 6
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Communs, philanthropie et œuvres » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer economie et don dans le contexte du cours.",
+          "Analyser des sources et positions reliant economie et don à personne et communaute, mission.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Communs, philanthropie et œuvres."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:economie_et_don",
+          "urn:theophile:theme:personne_et_communaute",
+          "urn:theophile:theme:mission",
+          "urn:theophile:theme:justice_sociale"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q15",
+            "Q40",
+            "Q42",
+            "Q43",
+            "Q49",
+            "Q50"
+          ],
+          "argument_ids": [
+            "G022",
+            "G024",
+            "G025",
+            "G031",
+            "G032",
+            "G035"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC109",
+      "ordre": 9,
+      "nom": "Technique, plateformes et transformation du travail",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_travail_et_technique",
+        "nom": "Travail et technique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier travail et technique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier travail et technique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_progres",
+          "nom": "Progres",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_responsabilite",
+          "nom": "Responsabilite",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_economie",
+          "nom": "Economie",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "note_prudence",
+        "nom": "Dossier — Technique, plateformes et transformation du travail",
+        "description": "Produire un travail sourcé sur « Technique, plateformes et transformation du travail » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:travail",
+            "urn:theophile:theme:progres",
+            "urn:theophile:theme:responsabilite",
+            "urn:theophile:theme:economie"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC109"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-109",
+      "legacy_course_id": "EC109",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:travail",
+            "label": "travail",
+            "role": "core",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:progres",
+            "label": "progres",
+            "role": "context",
+            "assertion_count": 1
+          },
+          {
+            "theme_ref": "urn:theophile:theme:responsabilite",
+            "label": "responsabilite",
+            "role": "context",
+            "assertion_count": 3
+          },
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "context",
+            "assertion_count": 5
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H049",
+            "H050",
+            "H051",
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092",
+            "P004",
+            "P013",
+            "P014",
+            "S003"
+          ],
+          "source_ids": [
+            "francis_testament",
+            "le",
+            "ss",
+            "st2006",
+            "st3077",
+            "st3078"
+          ],
+          "argument_refs": [
+            {
+              "id": "G019",
+              "title": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "G031",
+              "title": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "G038",
+              "title": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "progres"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q10",
+              "question": "Le progrès technique garantit-il le progrès spirituel ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "Q37",
+              "question": "Faut-il toujours suivre sa conscience ?",
+              "matched_themes": [
+                "responsabilite"
+              ]
+            },
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie"
+              ]
+            },
+            {
+              "id": "Q49",
+              "question": "Le progrès technique suffit-il à faire progresser l’humanité ?",
+              "matched_themes": [
+                "progres"
+              ]
+            },
+            {
+              "id": "Q56",
+              "question": "L’histoire possède-t-elle un sens garanti ?",
+              "matched_themes": [
+                "progres"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 67,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 12,
+          "source_count": 6,
+          "argument_count": 4,
+          "evaluation_case_count": 5
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Technique, plateformes et transformation du travail » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer travail dans le contexte du cours.",
+          "Analyser des sources et positions reliant travail à progres, responsabilite.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Technique, plateformes et transformation du travail."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:travail",
+          "urn:theophile:theme:progres",
+          "urn:theophile:theme:responsabilite",
+          "urn:theophile:theme:economie"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q10",
+            "Q37",
+            "Q41",
+            "Q49",
+            "Q56"
+          ],
+          "argument_ids": [
+            "G019",
+            "G023",
+            "G031",
+            "G038"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    },
+    {
+      "cours_id": "EC110",
+      "ordre": 10,
+      "nom": "Projet : dossier d’économie sociale catholique",
+      "concept_maitre": {
+        "concept_id": "ucc_ec_dossier_economique",
+        "nom": "Dossier économique",
+        "type": "concept_maitre",
+        "definition_courte": "Cadre UCC pour étudier dossier économique à partir de sources, positions et distinctions documentées.",
+        "fonction_pedagogique": "Relier dossier économique aux thèmes Kristal pertinents, à leur provenance et à leurs contextes d’interprétation."
+      },
+      "concepts_associes": [
+        {
+          "concept_id": "ec_travail_et_justice",
+          "nom": "Travail et justice",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_critique_des_preuves",
+          "nom": "Critique des preuves",
+          "type": "concept_associe",
+          "notions_fines": []
+        },
+        {
+          "concept_id": "ec_prudence",
+          "nom": "Prudence",
+          "type": "concept_associe",
+          "notions_fines": []
+        }
+      ],
+      "artefact_maitrise": {
+        "type": "dossier_gouvernance",
+        "nom": "Dossier — Projet : dossier d’économie sociale catholique",
+        "description": "Produire un travail sourcé sur « Projet : dossier d’économie sociale catholique » adapté au domaine Ethikos, avec références Kristal, ressources de la Médiathèque, contexte, distinctions, limites et provenance."
+      },
+      "criteres_passage": [
+        "Maîtriser les distinctions conceptuelles explicitement visées par le cours.",
+        "Fonder les affirmations documentaires sur des sources traçables et distinguer citation, interprétation et reconstruction.",
+        "Traiter au moins une objection, limite ou alternative pertinente sans la caricaturer.",
+        "Produire l’artefact demandé dans le format attendu de la voie et expliciter sa provenance."
+      ],
+      "relations": [
+        {
+          "type": "kristal_alignment",
+          "corpus_id": "corpus-catholique-theophile-v0.2.1",
+          "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+          "theme_refs": [
+            "urn:theophile:theme:economie",
+            "urn:theophile:theme:travail_et_justice",
+            "urn:theophile:theme:critique_des_preuves",
+            "urn:theophile:theme:prudence"
+          ]
+        },
+        {
+          "type": "konnaxion_surface",
+          "primary": "Ethikos",
+          "related": [
+            "KeenKonnect",
+            "KonnectED"
+          ]
+        },
+        {
+          "type": "legacy_alias",
+          "course_id": "EC110"
+        }
+      ],
+      "ucc_course_id": "UCC-ECO-110",
+      "legacy_course_id": "EC110",
+      "domain_id": "ethikos",
+      "primary_surface": "Ethikos",
+      "related_surfaces": [
+        "KeenKonnect",
+        "KonnectED"
+      ],
+      "kristal_alignment": {
+        "corpus_id": "corpus-catholique-theophile-v0.2.1",
+        "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+        "themes": [
+          {
+            "theme_ref": "urn:theophile:theme:economie",
+            "label": "economie",
+            "role": "core",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:travail_et_justice",
+            "label": "travail_et_justice",
+            "role": "context",
+            "assertion_count": 4
+          },
+          {
+            "theme_ref": "urn:theophile:theme:critique_des_preuves",
+            "label": "critique_des_preuves",
+            "role": "context",
+            "assertion_count": 5
+          },
+          {
+            "theme_ref": "urn:theophile:theme:prudence",
+            "label": "prudence",
+            "role": "context",
+            "assertion_count": 3
+          }
+        ],
+        "evidence": {
+          "position_ids": [
+            "H074",
+            "H075",
+            "H076",
+            "H088",
+            "H089",
+            "H090",
+            "H091",
+            "H092",
+            "H135",
+            "H136",
+            "H137",
+            "H223",
+            "H224",
+            "H225",
+            "H226",
+            "H269",
+            "H270"
+          ],
+          "source_ids": [
+            "anselm_reply",
+            "gaunilo",
+            "rn",
+            "st3047",
+            "st3077",
+            "st3078"
+          ],
+          "argument_refs": [
+            {
+              "id": "G023",
+              "title": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie",
+                "travail_et_justice"
+              ]
+            },
+            {
+              "id": "G005",
+              "title": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "critique_des_preuves"
+              ]
+            },
+            {
+              "id": "G018",
+              "title": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "G022",
+              "title": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "travail_et_justice"
+              ]
+            }
+          ],
+          "evaluation_refs": [
+            {
+              "id": "Q41",
+              "question": "Un contrat accepté est-il nécessairement équitable ?",
+              "matched_themes": [
+                "economie",
+                "travail_et_justice"
+              ]
+            },
+            {
+              "id": "Q23",
+              "question": "Peut-on démontrer Dieu à partir de son concept ?",
+              "matched_themes": [
+                "critique_des_preuves"
+              ]
+            },
+            {
+              "id": "Q36",
+              "question": "Comment juger quand la règle générale ne suffit pas ?",
+              "matched_themes": [
+                "prudence"
+              ]
+            },
+            {
+              "id": "Q40",
+              "question": "La propriété privée est-elle un droit absolu ?",
+              "matched_themes": [
+                "travail_et_justice"
+              ]
+            }
+          ]
+        }
+      },
+      "corpus_readiness": {
+        "level": "developed",
+        "coverage_score": 71,
+        "method": "UCC-COVERAGE-1.0",
+        "metrics": {
+          "theme_count": 4,
+          "assertion_count": 17,
+          "source_count": 6,
+          "argument_count": 4,
+          "evaluation_case_count": 4
+        },
+        "interpretation": "Mesure de couverture documentaire du cours dans ce state Kristal; ne mesure ni vérité, ni qualité doctrinale, ni reconnaissance ecclésiale."
+      },
+      "learning_design": {
+        "question_directrice": "Comment comprendre et travailler « Projet : dossier d’économie sociale catholique » à partir du corpus sourcé sans confondre source, interprétation et jugement?",
+        "objectifs": [
+          "Définir et distinguer economie dans le contexte du cours.",
+          "Analyser des sources et positions reliant economie à travail et justice, critique des preuves.",
+          "Produire un travail propre à la voie « Voie de l’Économie, du travail et de la justice sociale » en conservant provenance, limites et objections pertinentes."
+        ],
+        "sequence": [
+          {
+            "step": 1,
+            "label": "Orienter",
+            "activity": "Carte initiale des concepts et du vocabulaire Kristal."
+          },
+          {
+            "step": 2,
+            "label": "Lire",
+            "activity": "Lecture guidée de sources et positions représentatives."
+          },
+          {
+            "step": 3,
+            "label": "Comparer",
+            "activity": "Analyse d’au moins deux positions, contextes ou applications distincts."
+          },
+          {
+            "step": 4,
+            "label": "Produire",
+            "activity": "Réalisation de l’artefact de maîtrise : Dossier — Projet : dossier d’économie sociale catholique."
+          },
+          {
+            "step": 5,
+            "label": "Évaluer",
+            "activity": "Épreuve CertifiKation alignée sur les concepts et preuves du cours."
+          }
+        ],
+        "resource_policy": {
+          "required_roles": [
+            "source",
+            "primary"
+          ],
+          "optional_roles": [
+            "context",
+            "counterpoint"
+          ],
+          "provenance_required": true
+        }
+      },
+      "mediatheque_contract": {
+        "concept_refs": [
+          "urn:theophile:theme:economie",
+          "urn:theophile:theme:travail_et_justice",
+          "urn:theophile:theme:critique_des_preuves",
+          "urn:theophile:theme:prudence"
+        ],
+        "preferred_roles": [
+          "primary",
+          "source",
+          "context",
+          "counterpoint"
+        ],
+        "scope_policy": "Préserver les contraintes temporelles, géographiques, linguistiques et communautaires lorsqu’elles existent.",
+        "authority": "Le manifeste Médiathèque UCC est autorité sur la ressource; Kristal fournit l’ancrage sémantique."
+      },
+      "assessment_blueprint": {
+        "provider": "CertifiKation",
+        "version": "UCC-CERT-1.0",
+        "competencies": [
+          "identifier",
+          "expliquer",
+          "appliquer",
+          "argumenter"
+        ],
+        "item_types": [
+          "distinction normative",
+          "cas de délibération",
+          "justification sourcée distinguant doctrine, faits et choix publics"
+        ],
+        "evidence_refs": {
+          "evaluation_case_ids": [
+            "Q41",
+            "Q23",
+            "Q36",
+            "Q40"
+          ],
+          "argument_ids": [
+            "G023",
+            "G005",
+            "G018",
+            "G022"
+          ]
+        },
+        "pass_rule": {
+          "minimum_percent": 70,
+          "mandatory": "La compétence provenance/sources doit être réussie; aucune erreur de statut documentaire explicitement signalée comme critique ne peut être compensée par la moyenne."
+        },
+        "generation_policy": "Les items générés doivent rester vérifiables contre le state Kristal épinglé et ne pas transformer une reconstruction éditoriale en doctrine ou en fait."
+      }
+    }
+  ],
+  "projet_final": {
+    "type": "projet_integrateur_ucc",
+    "nom": "Projet : dossier d’économie sociale catholique",
+    "description": "Projet intégrateur de la voie « Économie, travail et justice sociale » : produire un artefact sourcé qui relie le Kristal catholique, la Médiathèque UCC et une application ou exploration correspondant à Ethikos.",
+    "livrables": [
+      "Carte des concepts Kristal mobilisés",
+      "Bibliographie ou corpus de sources",
+      "Dossier argumenté ou artefact principal",
+      "Note de provenance et limites",
+      "Réflexion sur les liens avec les autres voies UCC"
+    ]
+  },
+  "limites_ethiques": [
+    "Ne pas présenter une interprétation comme un fait établi sans source suffisante.",
+    "Distinguer explicitement doctrine, opinion, reconstruction, hypothèse et contexte historique lorsque la distinction est pertinente.",
+    "Respecter la dignité, la vie privée et les limites professionnelles des personnes et institutions étudiées.",
+    "Ne pas inférer l’appartenance religieuse d’une personne contemporaine sans source publique appropriée.",
+    "Conserver la provenance et les limites du corpus au lieu de transformer le Kristal en autorité automatique."
+  ],
+  "relations_intervoies": [
+    {
+      "voie_id": "voie_sciences_politiques",
+      "relation_type": "meme_domaine_konnaxion",
+      "description": "Voie complémentaire dans Ethikos."
+    },
+    {
+      "voie_id": "voie_metaphysique",
+      "relation_type": "pont_corpus",
+      "description": "Pont transversal par les concepts partagés du Kristal catholique."
+    }
+  ],
+  "tags": [
+    "ucc",
+    "univers-cite-catho",
+    "ethikos",
+    "gouverner",
+    "economie_sociale_et_doctrine_sociale",
+    "ucc-v1",
+    "eco"
+  ],
+  "statut": "Voie UCC",
+  "ucc_voie_id": "ucc:voie:economie-travail",
+  "ucc_code": "ECO",
+  "legacy_identity": {
+    "voie_id": "voie_economie",
+    "code": "EC",
+    "category_idnumber": "UCKK-EC",
+    "compatibility_status": "supported_alias"
+  },
+  "domain_id": "ethikos",
+  "primary_surface": "Ethikos",
+  "related_surfaces": [
+    "KeenKonnect",
+    "KonnectED"
+  ],
+  "universe": "ucc",
+  "kristal_contract": {
+    "corpus_id": "corpus-catholique-theophile-v0.2.1",
+    "state_id": "sha256:5b5f48af42f5644d4d8817138c08f4f228832b364decd18cd830d0ad99a6ed93",
+    "artifact_status": "working",
+    "schema_version": "1.0",
+    "binding": "read_only_semantic_projection",
+    "authority_note": "Le Kristal fournit les références sémantiques et la provenance; UCC/UCKK demeure autorité pédagogique et Moodle demeure surface d’exécution."
+  },
+  "corpus_readiness": {
+    "method": "UCC-COVERAGE-1.0",
+    "average_score": 71.2,
+    "minimum_score": 62,
+    "maximum_score": 86,
+    "course_levels": {
+      "developed": 9,
+      "strong": 1
+    }
+  },
+  "version": "1.0.0"
+}
